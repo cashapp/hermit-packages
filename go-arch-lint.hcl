@@ -3,7 +3,7 @@ binaries = ["go-arch-lint"]
 source = "https://github.com/fe3dback/go-arch-lint/releases/download/v${version}/go-arch-lint_${version}_${os}_${arch}.tar.gz"
 
 version "1.11.4" "1.11.5" "1.11.6" "1.11.7" "1.11.9" "1.12.0" "1.13.0" "1.14.0"
-        "1.15.0" "1.16.0" "1.17.0" "1.18.0" "1.19.0" "1.19.1" "1.19.2" {
+        "1.15.0" "1.16.0" "1.17.0" "1.18.0" "1.19.0" "1.19.1" "1.19.2" "1.19.3" {
   auto-version {
     github-release = "fe3dback/go-arch-lint"
   }
@@ -70,4 +70,8 @@ sha256sums = {
   "https://github.com/fe3dback/go-arch-lint/releases/download/v1.19.2/go-arch-lint_1.19.2_linux_arm64.tar.gz": "41f6dea32cfe0cc03ffe5fd1cf7cfb4137f1fe8f183ae0a9139bf96d1bd1a6bf",
   "https://github.com/fe3dback/go-arch-lint/releases/download/v1.19.2/go-arch-lint_1.19.2_darwin_arm64.tar.gz": "b5a63ead2d0b04b2e70ea4ac51d4bdab65c47d1d7c0907009ff3741c590a4251",
   "https://github.com/fe3dback/go-arch-lint/releases/download/v1.19.2/go-arch-lint_1.19.2_darwin_amd64.tar.gz": "e2d8e398b41d2b4232bb58cf7d15379438b74a011e0fc51f7931aea2f9beb633",
+  "https://github.com/fe3dback/go-arch-lint/releases/download/v1.19.3/go-arch-lint_1.19.3_darwin_arm64.tar.gz": "0d70bf4b06b06ff73a9f54a528890b4f006dc1c79365e2511ed554ea3cbdbff8",
+  "https://github.com/fe3dback/go-arch-lint/releases/download/v1.19.3/go-arch-lint_1.19.3_darwin_amd64.tar.gz": "b30d8b1542016eba7b5c11f4499e7122a585c937f92df91320fb3c25288fb481",
+  "https://github.com/fe3dback/go-arch-lint/releases/download/v1.19.3/go-arch-lint_1.19.3_linux_amd64.tar.gz": "fe51282173046a0f2d6f97a5d54505bef7e85fbb2090d411e74cbc8a31182db5",
+  "https://github.com/fe3dback/go-arch-lint/releases/download/v1.19.3/go-arch-lint_1.19.3_linux_arm64.tar.gz": "8addd2e70e254520e164ddf63cd690bdd40bb57f797199ceac684ffe1ca4e72a",
 }
