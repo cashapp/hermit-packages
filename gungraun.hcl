@@ -9,7 +9,7 @@ platform "linux" {
   source = "https://github.com/gungraun/gungraun/releases/download/v${version}/gungraun-runner-v${version}-${xarch}-unknown-linux-gnu.tar.gz"
 }
 
-version "0.19.4" "0.20.0" {
+version "0.19.4" "0.20.0" "0.20.1" {
   auto-version {
     github-release = "gungraun/gungraun"
   }
@@ -20,4 +20,6 @@ sha256sums = {
   "https://github.com/gungraun/gungraun/releases/download/v0.19.4/gungraun-runner-v0.19.4-x86_64-unknown-linux-gnu.tar.gz": "f88194dac725ef0599b2812396518e9bd74aadaf75f5baf78df91ddb9eec67d3",
   "https://github.com/gungraun/gungraun/releases/download/v0.20.0/gungraun-runner-v0.20.0-x86_64-unknown-linux-gnu.tar.gz": "b3b39d4243e43597512a1f79016a1f38cbf90e5869c0c2535fe4097c69ed91aa",
   "https://github.com/gungraun/gungraun/releases/download/v0.20.0/gungraun-runner-v0.20.0-aarch64-unknown-linux-gnu.tar.gz": "30ddf6737e486d1d3c11746eb603d8a228afeb1614dcf84ebe9ee1442f59d2f3",
+  "https://github.com/gungraun/gungraun/releases/download/v0.20.1/gungraun-runner-v0.20.1-aarch64-unknown-linux-gnu.tar.gz": "8cc48dc9e2e62e5547cb644955da342d81ee05d3fd4fedb4a125776f1ae3caad",
+  "https://github.com/gungraun/gungraun/releases/download/v0.20.1/gungraun-runner-v0.20.1-x86_64-unknown-linux-gnu.tar.gz": "4acaa0b2ff3fc4ea30270d10f48c5db940986f13677d769efed40da9f0823522",
 }
