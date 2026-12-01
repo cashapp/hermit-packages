@@ -35,7 +35,7 @@ version "0.27.4" "0.27.5" "0.27.7" "0.27.8" "0.27.9" "0.28.0" "0.28.1" "0.28.2"
         "0.31.0" "0.31.2" "0.31.3" "0.31.4" "0.32.0" "0.32.1" "0.32.2" "0.33.0" "0.33.1"
         "0.34.1" "0.34.2" "1.0.0" "1.1.3" "1.1.4" "1.1.5" "1.1.7" "1.1.8" "1.1.11" "1.1.15"
         "1.1.16" "1.2.2" "1.3.3" "1.4.3" "1.5.4" "1.6.7" "1.6.8" "1.6.9" "1.6.12" "1.6.13"
-        "1.6.14" "1.6.15" "2.0.0" "2.0.1" "2.0.2" "2.0.3" "2.0.4" "2.0.6" "2.0.8" {
+        "1.6.14" "1.6.15" "2.0.0" "2.0.1" "2.0.2" "2.0.3" "2.0.4" "2.0.6" "2.0.8" "2.0.9" {
   auto-version {
     github-release = "openziti/ziti"
   }
@@ -207,4 +207,7 @@ sha256sums = {
   "https://github.com/openziti/ziti/releases/download/v2.0.8/ziti-darwin-amd64-2.0.8.tar.gz": "03391bae69af298974a2f7bfc3faaed5f06a61f0133a1b5b12dc17569d224cfa",
   "https://github.com/openziti/ziti/releases/download/v2.0.8/ziti-linux-arm64-2.0.8.tar.gz": "e689a68f34d32ba929841473c5b9f3f8328355bdd9b612cfc83f9564aeaa0508",
   "https://github.com/openziti/ziti/releases/download/v2.0.8/ziti-linux-amd64-2.0.8.tar.gz": "cf016a9fa19124f1932c1d73435e68e398bae15d6d5c3fef9688a22df61f7aba",
+  "https://github.com/openziti/ziti/releases/download/v2.0.9/ziti-linux-arm64-2.0.9.tar.gz": "cf25f187320ee0d2c30f210c73c69e3b9d8b16ca9f4d58bf383b817afe1d15d1",
+  "https://github.com/openziti/ziti/releases/download/v2.0.9/ziti-darwin-amd64-2.0.9.tar.gz": "4844a461f422ef056368b9fc0c3efee812d64130ac7f11633e879fa7e1cf6f7e",
+  "https://github.com/openziti/ziti/releases/download/v2.0.9/ziti-linux-amd64-2.0.9.tar.gz": "630b08e9ae6a3d0e2d95397983fd53794edc4b1f413efbcd03b50869f1fd3c7c",
 }
