@@ -4,7 +4,8 @@ test = "happy --version"
 sha256-source = "https://github.com/thnxdev/happy/releases/download/v${version}/happy-${version}-checksums.txt"
 source = "https://github.com/thnxdev/happy/releases/download/v${version}/happy-${version}-${os}-${arch}.tar.gz"
 
-version "0.0.1" "0.0.2" "0.0.3" "0.1.0" "0.1.1" "0.1.2" "0.1.3" "0.1.4" "0.1.5" "0.1.6" {
+version "0.0.1" "0.0.2" "0.0.3" "0.1.0" "0.1.1" "0.1.2" "0.1.3" "0.1.4" "0.1.5" "0.1.6"
+        "0.1.7" {
   auto-version {
     github-release = "thnxdev/happy"
   }
@@ -51,4 +52,8 @@ sha256sums = {
   "https://github.com/thnxdev/happy/releases/download/v0.1.6/happy-0.1.6-darwin-amd64.tar.gz": "cd3204223a5e21f9e9ef8089e2e435691ce6067487db4353018bab20f7e905a1",
   "https://github.com/thnxdev/happy/releases/download/v0.1.6/happy-0.1.6-darwin-arm64.tar.gz": "523053ee951855f923435260a17cad78c004609aa15c31268ebce573dc416579",
   "https://github.com/thnxdev/happy/releases/download/v0.1.6/happy-0.1.6-linux-amd64.tar.gz": "ce0b52d164d019664b2362ab888b2cc5b1f817d037e74dcf79f7677c2413d79b",
+  "https://github.com/thnxdev/happy/releases/download/v0.1.7/happy-0.1.7-linux-arm64.tar.gz": "d346e4b5ecaaff29797c645cfa6a18cf58c1918456bae9a69de8780bee8093a8",
+  "https://github.com/thnxdev/happy/releases/download/v0.1.7/happy-0.1.7-linux-amd64.tar.gz": "f594e8a0e62c162446b32f89aad21086e874bedcdb43ba821d8a6ad62f5eefd4",
+  "https://github.com/thnxdev/happy/releases/download/v0.1.7/happy-0.1.7-darwin-amd64.tar.gz": "f8a5e8d95ed5c2643f7ac80db9c212f431c473550a1cf5097b0020012eb13ef0",
+  "https://github.com/thnxdev/happy/releases/download/v0.1.7/happy-0.1.7-darwin-arm64.tar.gz": "de8f4c62e6205f8381d8ec3937770f4a63acf51ae7204f307dc54a848f72778b",
 }

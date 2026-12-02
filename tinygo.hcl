@@ -17,7 +17,7 @@ version "0.23.0" "0.24.0" "0.25.0" "0.26.0" "0.27.0" "0.28.1" "0.29.0" "0.30.0" 
 
 version "0.31.0" "0.31.1" "0.31.2" "0.32.0" "0.33.0" "0.34.0" "0.35.0" "0.36.0"
         "0.37.0" "0.38.0" "0.39.0" "0.40.0" "0.40.1" "0.41.0" "0.41.1" "0.42.0" "0.43.0"
-        "0.44.0" {
+        "0.44.0" "0.45.0" {
   auto-version {
     github-release = "tinygo-org/tinygo"
   }
@@ -112,4 +112,8 @@ sha256sums = {
   "https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.darwin-amd64.tar.gz": "405b8241e20825cd3e7267706eb27c4f40fe372f3548a4d7f80ef2eb640957a7",
   "https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.darwin-arm64.tar.gz": "696a37db149c2c37ed0da96cc1f2cca2630fca0c4dd19823a2a481c9b4a6a748",
   "https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.linux-amd64.tar.gz": "ed0f45543a49ff2a99120a5a1b8814a0750e1fda1a66f8e2a0a172576134aaf9",
+  "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-amd64.tar.gz": "a8557e525b8b125b02ca52b6ece5ec3bd9bda8e6d9a04321a3b3a9c5c82bc8a8",
+  "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.darwin-arm64.tar.gz": "3feb25a3f5c0a9f95351724bd587611ff80fba29a6e26100d777ff8fe5c513a7",
+  "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.darwin-amd64.tar.gz": "75b73c69374a6a71b2e21dedd5d244bb3a8c2fd680c3df2fa5c2576319501979",
+  "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-arm64.tar.gz": "20884c786bd891a6dc7f195d9fd71ddf2a9554039a039d9d5b986667cfb81576",
 }

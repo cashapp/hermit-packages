@@ -8,7 +8,7 @@ test = "op --version"
 version "2.20.0" "2.21.0" "2.22.0" "2.23.0" "2.24.0" "2.25.0" "2.25.1" "2.26.0"
         "2.26.1" "2.27.0" "2.28.0" "2.28.0" "2.29.0" "2.30.3" "2.31.0" "2.31.1" "2.32.0"
         "2.32.1" "2.33.0" "2.33.1" "2.34.0" "2.34.1" "2.35.0" "2.38.1" "2.39.0" "2.40.0"
-        "2.41.0" "2.41.1" "2.42.0" {
+        "2.41.0" "2.41.1" "2.42.0" "2.43.0" {
   auto-version {
     html {
       url = "https://app-updates.agilebits.com/product_history/CLI2"
@@ -130,4 +130,8 @@ sha256sums = {
   "https://cache.agilebits.com/dist/1P/op2/pkg/v2.42.0/op_linux_arm64_v2.42.0.zip": "e56c379fabafb393ce699258e484694abe464870fb41f35ce1b5c3f17868ba61",
   "https://cache.agilebits.com/dist/1P/op2/pkg/v2.42.0/op_darwin_arm64_v2.42.0.zip": "216e86c6db491c752ccb7819b3b1851cc8456ea015a1f7c8a58dd103ef0a474e",
   "https://cache.agilebits.com/dist/1P/op2/pkg/v2.42.0/op_darwin_amd64_v2.42.0.zip": "917b0d2b41de3d943bb6562331275c43c4b525af6b003eade06248905ddd62b0",
+  "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_darwin_amd64_v2.43.0.zip": "6ca833956fc1a7f87e957f94285557205f97e0cd741bc0bd8e3cc9e60f24ea7e",
+  "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_darwin_arm64_v2.43.0.zip": "daa3d58fd20852a40607c1f0f7b4e1cc982c266e0894568d7ac3fdc8e70b9a3e",
+  "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_linux_arm64_v2.43.0.zip": "1c346b87679da8e9457a0a2895501c5a3b9289f00f3bfdfdfdffd485eddf9857",
+  "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_linux_amd64_v2.43.0.zip": "bf8618bc435d44f024459f31c7e6c55f7497dcc4f05caf0168c59edd1facc751",
 }

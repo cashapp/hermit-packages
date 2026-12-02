@@ -87,7 +87,7 @@ version "22.0.0" "22.1.0" "22.2.0" "22.3.0" "22.4.0" "22.4.1" "22.5.0" "22.5.1"
 }
 
 version "24.10.0" "24.11.0" "24.11.1" "24.12.0" "24.13.0" "24.13.1" "24.14.0"
-        "24.14.1" "24.15.0" "24.21.0" "24.22.0" "24.22.1" "24.22.2" "24.22.3" {
+        "24.14.1" "24.15.0" "24.21.0" "24.22.0" "24.22.1" "24.22.2" "24.22.3" "24.23.0" {
   auto-version {
     github-release = "nodejs/node"
     ignore-invalid-versions = true
@@ -97,7 +97,7 @@ version "24.10.0" "24.11.0" "24.11.1" "24.12.0" "24.13.0" "24.13.1" "24.14.0"
 
 version "26.0.0" "26.1.0" "26.2.0" "26.3.0" "26.3.1" "26.4.0" "26.5.0" "26.5.1"
         "26.6.0" "26.7.0" "26.8.0" "26.8.1" "26.8.2" "26.9.0" "26.10.0" "26.11.0" "26.11.1"
-        "26.12.0" "26.12.1" "26.13.0" "26.13.1" {
+        "26.12.0" "26.12.1" "26.13.0" "26.13.1" "26.14.0" {
   auto-version {
     github-release = "nodejs/node"
     ignore-invalid-versions = true
@@ -1011,4 +1011,12 @@ sha256sums = {
   "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-arm64.tar.gz": "80a330b35415382878df18d41afbd106ea89bfb3be0087d6608e289a14c5cc7d",
   "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-x64.tar.gz": "82bb96078a24ca50b9c9a38f2379e6be6d87171fcd400fc14c8934b3bce96e2f",
   "https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-arm64.tar.gz": "261af2af250dfd7e9f25cf151d1b2713a0adf8f10a9ad116c4947f68627affe8",
+  "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
+  "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-arm64.tar.gz": "bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd",
+  "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-arm64.tar.gz": "fceeebf57c1f4f18aa6aa92114e60e3a55fa8a31210fffac52a2886b24a957c6",
+  "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-x64.tar.gz": "fea7684ed898b204119a840a8283e7062eb61c5a185c1965996d2ebfc36ef666",
+  "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz": "beb83702da2b17cef03a9b714ece776ccdc4cc424c21d6403e4f5d12d9a74ce8",
+  "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz": "a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f34341c",
+  "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz": "1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe",
+  "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.gz": "206121672327663b8b41d73a3a72bd412f4e5d336aad55cbdb3abe4af06787c7",
 }

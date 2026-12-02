@@ -31,7 +31,8 @@ version "2.7.2" "3.0.1" "3.1.0" "3.2.0" "3.3.0" "3.4.0" "3.5.0" "3.6.0" "3.7.0" 
         "4.128.2" "4.130.2" "4.131.1" "4.134.0" "4.135.2" "4.137.0" "4.140.0" "4.148.4"
         "4.155.3" "4.161.0" "4.162.0" "4.166.0" "4.169.2" "4.171.2" "4.179.1" "4.184.1"
         "4.191.1" "4.191.5" "4.195.11" "4.211.0" "4.213.0" "4.214.0" "4.214.1" "4.215.0"
-        "4.216.0" "4.216.4" "4.216.7" "4.217.1" "4.218.1" "4.218.2" "4.218.4" "4.218.5" {
+        "4.216.0" "4.216.4" "4.216.7" "4.217.1" "4.218.1" "4.218.2" "4.218.4" "4.218.5"
+        "4.218.9" {
   auto-version {
     // tuist/tuist releases many other components (server@, xcresult-processor-image@, ...), so
     // `releases/latest` and the last 200 releases no longer contain a CLI release.
@@ -275,4 +276,5 @@ sha256sums = {
   "https://github.com/tuist/tuist/releases/download/4.218.2/tuist.zip": "3d1c06e7e5a393b73926702b6b6745c5b73adc8d41dd4efe1926e6a03cbd3332",
   "https://github.com/tuist/tuist/releases/download/4.218.4/tuist.zip": "b34fd5135a7b5b6af04d6667148fcf0fd9bfaf60fea2cb8a15bc8fe84cda9812",
   "https://github.com/tuist/tuist/releases/download/4.218.5/tuist.zip": "5a5431cadf2c276ed559f4cacc38748128307d224d3472bbef04e546c8952d39",
+  "https://github.com/tuist/tuist/releases/download/4.218.9/tuist.zip": "a7f04bc156a4d143dcadfc53c222852f58b700bc54bb06738d226a90c81f2c39",
 }

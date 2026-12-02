@@ -34,7 +34,7 @@ version "3.0.12" "3.0.14" "3.0.15" "3.0.16" "3.0.17" "3.0.18" "3.1.0" "3.1.2" "3
         "3.17.0" "3.17.1" "3.17.2" "3.17.3" "3.17.4" "3.17.5" "3.17.6" "3.17.7" "3.17.8"
         "3.17.10" "3.17.11" "3.17.12" "3.17.13" "3.17.14" "3.17.15" "3.17.16" "3.18.0" "3.18.2"
         "3.18.3" "3.18.4" "3.19.1" "3.20.0" "3.20.1" "3.20.4" "3.20.5" "3.20.7" "3.20.8"
-        "3.20.10" "3.20.13" "3.21.1" {
+        "3.20.10" "3.20.13" "3.21.1" "3.22.0" {
   auto-version {
     github-release = "fossas/fossa-cli"
   }
@@ -517,4 +517,6 @@ sha256sums = {
   "https://github.com/fossas/fossa-cli/releases/download/v3.20.13/fossa_3.20.13_linux_amd64.zip": "b7390930c1edf30d6a5bd777a856fe45f71ceefed63389d47f9f61d50451a10c",
   "https://github.com/fossas/fossa-cli/releases/download/v3.21.1/fossa_3.21.1_linux_amd64.zip": "2277c17692f459c0486f18c33544deae6add4e2912b1cafa8b18a7eb85a8a7dc",
   "https://github.com/fossas/fossa-cli/releases/download/v3.21.1/fossa_3.21.1_darwin_amd64.zip": "99149d019af638fa10f2eb429b345457cb18762238a80167a11b04d42e6c236c",
+  "https://github.com/fossas/fossa-cli/releases/download/v3.22.0/fossa_3.22.0_darwin_amd64.zip": "4d2e67f183b53be1a7377be384e90c8a102289bf82e9ccac35c173ed18ad72ce",
+  "https://github.com/fossas/fossa-cli/releases/download/v3.22.0/fossa_3.22.0_linux_amd64.zip": "e98f94283caa8a5027200f1add2a4cb665e68dc4f08056240ed6d410405d9499",
 }

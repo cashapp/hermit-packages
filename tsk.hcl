@@ -4,7 +4,8 @@ source = "https://github.com/alecthomas/tsk/releases/download/v${version}/tsk-${
 sha256-source = "https://github.com/alecthomas/tsk/releases/download/v${version}/checksums.txt"
 
 version "0.1.0" "0.2.0" "0.10.0" "0.11.0" "0.12.0" "0.12.1" "0.13.0" "0.14.0" "0.15.2"
-        "0.16.0" "0.16.1" "0.17.0" "0.17.1" "0.17.3" "0.18.0" "0.19.0" "0.19.1" "0.20.0" {
+        "0.16.0" "0.16.1" "0.17.0" "0.17.1" "0.17.3" "0.18.0" "0.19.0" "0.19.1" "0.20.0"
+        "0.21.0" {
   auto-version {
     github-release = "alecthomas/tsk"
   }
@@ -83,4 +84,8 @@ sha256sums = {
   "https://github.com/alecthomas/tsk/releases/download/v0.20.0/tsk-darwin-amd64.tar.gz": "823f5571e1d705c5ff16485d1231bf5987fbb6ae0d3d8df4331460f35fe8a39e",
   "https://github.com/alecthomas/tsk/releases/download/v0.20.0/tsk-darwin-arm64.tar.gz": "e41beec9f976be25f1c152f7372469099dfa901bcd21a8650e7300e3a1ddd299",
   "https://github.com/alecthomas/tsk/releases/download/v0.20.0/tsk-linux-arm64.tar.gz": "fd9454772ae0a957e08124cb1c6c36fedf440e11106ec18d3a1c4c17d359d8ec",
+  "https://github.com/alecthomas/tsk/releases/download/v0.21.0/tsk-darwin-arm64.tar.gz": "d0f42fc67d4b7362a0183bf91d29c770f70ccd96229b22c05ee3098fac0b799e",
+  "https://github.com/alecthomas/tsk/releases/download/v0.21.0/tsk-linux-amd64.tar.gz": "b77dbd0f39300dd067e6f01502aca797b80cfdacfdb11594cf336a3013285f45",
+  "https://github.com/alecthomas/tsk/releases/download/v0.21.0/tsk-darwin-amd64.tar.gz": "8efcb8c46f3985a0f726716864b708ebccad394c277554bed5ebc49379153591",
+  "https://github.com/alecthomas/tsk/releases/download/v0.21.0/tsk-linux-arm64.tar.gz": "5e94ded1647fc889c3ea8b652e7c3a5c7b87e89da18372522860b75a22098ffe",
 }

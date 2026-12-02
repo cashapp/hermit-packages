@@ -6,7 +6,7 @@ source = "https://storage.googleapis.com/nelm-tuf/targets/releases/${version}/${
 version "1.1.1" "1.1.5" "1.2.0" "1.2.1" "1.2.2" "1.3.0" "1.4.0" "1.4.1" "1.5.0" "1.6.0"
         "1.7.0" "1.7.2" "1.8.0" "1.9.0" "1.10.0" "1.11.0" "1.12.0" "1.12.1" "1.12.2" "1.13.1"
         "1.13.2" "1.14.1" "1.16.1" "1.16.2" "1.18.0" "1.19.1" "1.20.1" "1.21.0" "1.22.0"
-        "1.23.2" "1.24.0" "1.25.3" "1.26.2" "1.27.2" "1.29.0" "1.30.4" {
+        "1.23.2" "1.24.0" "1.25.3" "1.26.2" "1.27.2" "1.29.0" "1.30.4" "2.4.0" {
   auto-version {
     github-release = "werf/nelm"
   }
@@ -157,4 +157,8 @@ sha256sums = {
   "https://storage.googleapis.com/nelm-tuf/targets/releases/1.30.4/darwin-amd64/bin/nelm": "14bf8753f653cb3f7642b15329ad141bc58440ae5d02eab717f3e373e082d533",
   "https://storage.googleapis.com/nelm-tuf/targets/releases/1.30.4/darwin-arm64/bin/nelm": "edd7c462a15d50d1f5eae8d918cf0bacd86735a59f0e4b393ad7294e8af9e732",
   "https://storage.googleapis.com/nelm-tuf/targets/releases/1.30.4/linux-amd64/bin/nelm": "56150c09a4f13d02860041eace0a17ffe7d0d0530728eafd386b4dfc956e749d",
+  "https://storage.googleapis.com/nelm-tuf/targets/releases/2.4.0/linux-amd64/bin/nelm": "9fb906809309bbea535250738263c5bab4cda90e52b6d17d037b8037c0295009",
+  "https://storage.googleapis.com/nelm-tuf/targets/releases/2.4.0/darwin-amd64/bin/nelm": "c754ea7726c300ea62a33dfddc11932a6d3a589e90a46639ded8d5c2bc1d9e05",
+  "https://storage.googleapis.com/nelm-tuf/targets/releases/2.4.0/linux-arm64/bin/nelm": "499f4d2b4c9d71e5fec5928f4621a1c0616886466bcb0e074e4a94c5dd0cd4bd",
+  "https://storage.googleapis.com/nelm-tuf/targets/releases/2.4.0/darwin-arm64/bin/nelm": "cce02c22e620c4bdf65c53aba1bf2751a69a46bba1c0e0ca4587f2dbc8456079",
 }
