@@ -8,6 +8,9 @@ vars = {
   "os_": "${os}",
   "arch_": "${arch}",
 }
+env = {
+  "DOTNET_ROOT": "${root}",
+}
 
 platform "darwin" {
   vars = {
@@ -481,6 +484,10 @@ version "7.0.102" {
   }
 }
 
+version "8.0.428" "10.0.404" {
+  source = "https://builds.dotnet.microsoft.com/dotnet/Sdk/${version}/dotnet-sdk-${version}-${os_}-${arch_}.tar.gz"
+}
+
 sha256sums = {
   "https://download.visualstudio.microsoft.com/download/pr/da2b7ceb-4248-4d0b-ba7f-7f60c3e704b6/fa7a19c67639e0bff34cdd93e303d431/dotnet-sdk-6.0.100-preview.2.21155.3-osx-x64.tar.gz": "287935025f030980a3d95e9e4574853c886cbf48010a576fceb1a35137eb61b8",
   "https://download.visualstudio.microsoft.com/download/pr/37b33b92-1f3e-4f72-a636-d82fd01bb725/792c44980047c5c77a8a07916db87783/dotnet-sdk-6.0.100-preview.2.21155.3-osx-arm64.tar.gz": "e6302fc6e70d2725d3b693adb77157aaf32793a132495d425ce5585f1d84e7f8",
@@ -554,6 +561,14 @@ sha256sums = {
   "https://download.visualstudio.microsoft.com/download/pr/06c4ee8e-bf2c-4e46-ab1c-e14dd72311c1/f7bc6c9677eaccadd1d0e76c55d361ea/dotnet-sdk-6.0.301-linux-arm64.tar.gz": "562462991b120ce07c114668566db1d8a222b1c9821608dc30df2bfd4ed2d0e5",
   "https://download.visualstudio.microsoft.com/download/pr/33389348-a7d7-41ae-850f-ec46d3ca9612/36bad11f948b05a4fa9faac93c35e574/dotnet-sdk-6.0.302-linux-arm64.tar.gz": "eefcb70438113652d2f732bb21dfc1e9b9d442151a2d8881c94fd04905333645",
   "https://download.visualstudio.microsoft.com/download/pr/901f7928-5479-4d32-a9e5-ba66162ca0e4/d00b935ec4dc79a27f5bde00712ed3d7/dotnet-sdk-6.0.400-linux-arm64.tar.gz": "30fc02f6c0aa9b7b049aa6eec4292c6029a5bf323f50e99fae55292b25154a73",
+  "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-osx-x64.tar.gz": "6f6baf285598e2383a5dcd4e03f4559ba838e8b0bf1616ac1a776f66c026e871",
+  "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-x64.tar.gz": "6f8b64ef9644b11bcab6748ebfec088d2ae4868df26204bb2354c3ada0f09cbe",
+  "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-arm64.tar.gz": "37fc9f2c95e02162d11dd5c9994c9bb2a12c5317b1a1a129ee5968205cc94285",
+  "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-osx-arm64.tar.gz": "4ce04ab524f2e176506a7dbaf72020f5198af032a8cf685573de3fa9c2bf236b",
+  "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-osx-arm64.tar.gz": "acf7ebe726a030fa3d2bd03b06196971bd9ef123c579b9345d380bc0ef0d4e44",
+  "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-linux-x64.tar.gz": "c0610757a818fde4b960d27a0ac421f273068a05dc5ec7abafc01dbf84e9cb4d",
+  "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-osx-x64.tar.gz": "43975ff4e35960556072da9300f4a77bc8dfa2dbe688b8812af32861a47069d5",
+  "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-linux-arm64.tar.gz": "dcc820a4277ab6bb3f648c609d86f2a7912ba9a3d166545e7b95dff419c12f0f",
 }
 // # curl https://dotnetcli.blob.core.windows.net/dotnet/release-metadata/6.0/releases.json | \
 // #     jq '.releases | .[] | .sdk | 
