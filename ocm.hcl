@@ -19,7 +19,7 @@ version "0.3.0" "0.4.0-rc.1" "0.4.0-rc.2" "0.4.0" "0.5.0-rc.1" "0.5.0" "0.6.0-rc
 }
 
 version "0.8.0" "0.12.0" "0.13.0" "0.14.0" "0.15.0" "0.16.0" "0.17.0" "0.19.0"
-        "0.19.1" "0.21.0" "0.22.1" "0.23.0" "0.24.0" "0.25.0" {
+        "0.19.1" "0.21.0" "0.22.1" "0.23.0" "0.24.0" "0.25.0" "0.26.0" {
   auto-version {
     github-release = "open-component-model/open-component-model"
   }
@@ -122,4 +122,8 @@ sha256sums = {
   "https://github.com/open-component-model/open-component-model/releases/download/v0.25.0/ocm-linux-amd64": "070480990e27bf65d07c3a86f21d3f64b2e78a687e6b740cabad75e1b2b35f5a",
   "https://github.com/open-component-model/open-component-model/releases/download/v0.25.0/ocm-darwin-arm64": "7f8fb2910b28323635694400d9c4f57b5a057a1ab53750dd0bcbd949624605e2",
   "https://github.com/open-component-model/open-component-model/releases/download/v0.25.0/ocm-linux-arm64": "dd5b19d87a99797f793da1de2aaa1d7b3cc5b039088cf89c9596c0c34ecdabd0",
+  "https://github.com/open-component-model/open-component-model/releases/download/v0.26.0/ocm-linux-arm64": "70feeb1934a20502fa388fdd1a0f44e132770ad29622b8364e4c5a454423f0a7",
+  "https://github.com/open-component-model/open-component-model/releases/download/v0.26.0/ocm-linux-amd64": "8c163a8d3e047eedffa915440a3d1423166dd33edca650e82d1dfe8df25a83ac",
+  "https://github.com/open-component-model/open-component-model/releases/download/v0.26.0/ocm-darwin-amd64": "1396a6353af281023445196c977813a571259d178835e7b78149a352d0b24513",
+  "https://github.com/open-component-model/open-component-model/releases/download/v0.26.0/ocm-darwin-arm64": "1c41a725e31b1fda54670b5587947de1379064e8bc6f771cac23087a5ce3d17d",
 }

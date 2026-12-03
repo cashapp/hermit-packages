@@ -11,7 +11,7 @@ version "1.0.0" "1.1.0" "1.2.0" "1.3.1" "1.4.0" "1.4.1" "1.5.0" "1.6.0" "1.6.1" 
         "1.7.1" "1.8.0" "1.8.1" "1.9.0" "1.8.2" "1.9.2" "1.10.0" "1.11.0" "1.11.1" "1.12.0"
         "1.11.2" "1.13.0" "1.14.0" "1.15.0" "1.16.0" "1.16.1" "1.17.0" "1.18.0" "1.19.0"
         "1.19.1" "1.19.2" "1.19.3" "1.19.4" "1.19.5" "1.19.6" "1.20.0" "1.21.0" "1.22.0"
-        "1.22.1" "1.23.0" "1.24.0" {
+        "1.22.1" "1.23.0" "1.24.0" "1.24.1" {
   source = "https://github.com/knative/client/releases/download/knative-v${version}/kn-${os}-${arch}"
   sha256-source = "https://github.com/knative/client/releases/download/knative-v${version}/checksums.txt"
 
@@ -197,4 +197,8 @@ sha256sums = {
   "https://github.com/knative/client/releases/download/knative-v1.24.0/kn-linux-arm64": "b71ac9498ac6035bd859c5b1f49c92721c8f087cb6cf38eb10e7c19c43a90719",
   "https://github.com/knative/client/releases/download/knative-v1.24.0/kn-linux-amd64": "7a69805deda57ff45e3f48aac5d1b0f0b258bc3a85ec2d033770a6e3d38af777",
   "https://github.com/knative/client/releases/download/knative-v1.24.0/kn-darwin-arm64": "2d1d24f247d2a9c5116337e8002921db38f33f28765ce0a2ff37fdce16df63c0",
+  "https://github.com/knative/client/releases/download/knative-v1.24.1/kn-linux-amd64": "aa8e220c14cf9b8665cf1e51f9e61693609024da7f30b53614492fc08a0ed750",
+  "https://github.com/knative/client/releases/download/knative-v1.24.1/kn-linux-arm64": "838ce120f18d7bc7254902ed50d558d1150660a738736588a2c40ab8adcad58f",
+  "https://github.com/knative/client/releases/download/knative-v1.24.1/kn-darwin-arm64": "f6dc7e901e0fed783670170b2ce90106e3e7fc5d31ce43ba5ea713ef2e0ab6a3",
+  "https://github.com/knative/client/releases/download/knative-v1.24.1/kn-darwin-amd64": "8be276f9aa820d45efff2e3117f0b95e301975fdfe387a22d0b8057788d7e315",
 }

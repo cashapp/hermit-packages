@@ -31,7 +31,7 @@ version "1.0.2" "1.0.11" "1.1.0" "1.1.1" "1.1.2" "1.1.3" "1.1.4" "1.1.5" "1.1.6"
         "1.13.5" "1.14.0" "1.14.1" "1.14.2" "1.14.3" "1.14.4" "1.14.5" "1.14.6" "1.14.7"
         "1.14.8" "1.14.9" "1.15.0" "1.15.1" "1.15.2" "1.15.3" "1.15.4" "1.15.5" "1.15.6"
         "1.15.7" "1.15.8" "1.15.9" "1.16.0" "1.16.1" "1.16.2" "1.16.3" "1.16.4" "1.16.5"
-        "1.16.6" "1.17.0" "1.17.1" "1.17.2" {
+        "1.16.6" "1.17.0" "1.17.1" "1.17.2" "1.17.3" {
   auto-version {
     github-release = "hashicorp/terraform"
   }
@@ -564,4 +564,8 @@ sha256sums = {
   "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_darwin_amd64.zip": "66b472dcc36cf770d83757ed4d002c476174842c05c68637b40a7e99519cf3e1",
   "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_arm64.zip": "858e08c181a76b6b223e8c767a8e983922eebe2d062db949a2de66ce040c368c",
   "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_amd64.zip": "e6f16b2f0b137ee5729caa8c4e79a3bae4ee261acd198a1fcfa8584a6296605b",
+  "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_linux_amd64.zip": "c020da3e2b9e6ab1484119034bfe4233aa2b1669fc10e2455edded020ccd0510",
+  "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_darwin_amd64.zip": "f5dc415ff9368b0856f3c97c90191bf4715f9f9cfcbd6e9c9926515cd1f9f2c4",
+  "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_linux_arm64.zip": "f776c79bfd8ab9c2ddef36a2a2c27b8b44f9cd0ab56f7e6ce1e39e5884a985db",
+  "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_darwin_arm64.zip": "1ec818694f4905a016f34daf131ea6e8a058d1c8fb031eca3b63a19d1f22d184",
 }

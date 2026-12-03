@@ -15,7 +15,7 @@ source = "https://github.com/bytecodealliance/wit-bindgen/releases/download/v${v
 
 version "0.43.0" "0.44.0" "0.45.0" "0.45.1" "0.46.0" "0.47.0" "0.48.0" "0.48.1"
         "0.49.0" "0.50.0" "0.51.0" "0.52.0" "0.53.0" "0.53.1" "0.54.0" "0.55.0" "0.56.0"
-        "0.57.1" "0.58.0" "0.59.0" "0.60.0" "0.61.0" "0.61.1" "0.62.0" "0.63.0" {
+        "0.57.1" "0.58.0" "0.59.0" "0.60.0" "0.61.0" "0.61.1" "0.62.0" "0.63.0" "0.64.0" {
   auto-version {
     github-release = "bytecodealliance/wit-bindgen"
   }
@@ -122,4 +122,8 @@ sha256sums = {
   "https://github.com/bytecodealliance/wit-bindgen/releases/download/v0.63.0/wit-bindgen-0.63.0-x86_64-macos.tar.gz": "d566ac4d3313bf6b524da3f85e82edc165374fb688255f16ddae4bf06aa1bfc2",
   "https://github.com/bytecodealliance/wit-bindgen/releases/download/v0.63.0/wit-bindgen-0.63.0-aarch64-macos.tar.gz": "cccbf4b17e00c11b020b389ddfcd4d3a214bc072295566263fc8b358b336815a",
   "https://github.com/bytecodealliance/wit-bindgen/releases/download/v0.63.0/wit-bindgen-0.63.0-aarch64-linux.tar.gz": "1f9b4fb9f3af15374e2a2d026f6a1fcd8b48f37655f59f48a32cb421e169cbe4",
+  "https://github.com/bytecodealliance/wit-bindgen/releases/download/v0.64.0/wit-bindgen-0.64.0-aarch64-macos.tar.gz": "c078aa30c3b81652450ca96b44d8043bb3f20910224429506b3de4172b56a889",
+  "https://github.com/bytecodealliance/wit-bindgen/releases/download/v0.64.0/wit-bindgen-0.64.0-aarch64-linux.tar.gz": "c32aa86a34146e68ab3585eb95ed6eee3c7ceb94b60849ee08ffb1c80ec88adf",
+  "https://github.com/bytecodealliance/wit-bindgen/releases/download/v0.64.0/wit-bindgen-0.64.0-x86_64-linux.tar.gz": "ae58fb92f6ceecff1d602105f18ef6e7c4f2f9f4e27125467057e8b9fe6c22d4",
+  "https://github.com/bytecodealliance/wit-bindgen/releases/download/v0.64.0/wit-bindgen-0.64.0-x86_64-macos.tar.gz": "bc7700b9c6f61522a94e0aacdb1760e681d7c623b44e32c5aec76fc56167e440",
 }

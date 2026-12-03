@@ -16,7 +16,7 @@ version "3.7.3" "3.8.0" "3.9.2" "3.10.0" "3.11.0" "3.12.0" "3.12.1" "3.13.0" "3.
         "3.35.0" "3.35.1" "3.36.0" "3.37.0" "3.37.1" "3.37.2" "3.38.0" "3.39.0" "3.39.1"
         "3.39.2" "3.40.0" "3.40.1" "3.41.0" "3.42.1" "3.43.2" "3.43.3" "3.44.0" "3.44.1"
         "3.45.3" "3.45.4" "3.45.5" "3.46.2" "3.46.3" "3.46.4" "3.47.0" "3.48.0" "3.49.0"
-        "3.49.1" "3.50.0" "3.51.1" "3.52.0" "3.53.1" "3.54.0" {
+        "3.49.1" "3.50.0" "3.51.1" "3.52.0" "3.53.1" "3.54.0" "3.55.0" {
   auto-version {
     github-release = "go-task/task"
   }
@@ -310,4 +310,8 @@ sha256sums = {
   "https://github.com/go-task/task/releases/download/v3.54.0/task_linux_arm64.tar.gz": "d7189d439d4a6058e39e1b2acd7c8b27acd4856691b408f23b242e4294e1df5b",
   "https://github.com/go-task/task/releases/download/v3.54.0/task_darwin_arm64.tar.gz": "12a69fcf37bb8d5bc9150c44f9a936775b73e59ff044c2c245232f198c135637",
   "https://github.com/go-task/task/releases/download/v3.54.0/task_linux_amd64.tar.gz": "680859dbb4d881a9c72d4d9a8f510825450849af8567deacd7302c01124416fb",
+  "https://github.com/go-task/task/releases/download/v3.55.0/task_linux_amd64.tar.gz": "82ed42072d958476ee5da1619366bcc6bff06cc567eb1403e83be3b03a21dd03",
+  "https://github.com/go-task/task/releases/download/v3.55.0/task_linux_arm64.tar.gz": "6dadcfe592c04b1ac4cbb3175cf4388a61e01359ce699164a2ddf441a50d36db",
+  "https://github.com/go-task/task/releases/download/v3.55.0/task_darwin_amd64.tar.gz": "c52b69cddb55a495197a70926ec39c115fbeda60c018fafa50f14f931bab7088",
+  "https://github.com/go-task/task/releases/download/v3.55.0/task_darwin_arm64.tar.gz": "d6629cdfda5a490e4290e8cba9641c12fe50c7a821689462fc76a1b83ade4c82",
 }

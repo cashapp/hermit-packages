@@ -20,7 +20,7 @@ version "1.7.8" "1.8.5" "1.9.3" "1.9.5" "1.10.2" "1.10.3" "1.9.7" "1.11.0" "1.9.
         "1.23.2" "1.23.3" "1.24.0" "1.24.1" "1.24.2" "1.24.3" "1.25.0" "1.25.1" "1.25.2"
         "1.26.0" "1.26.1" "1.26.2" "1.26.3" "1.27.0" "1.27.1" "1.27.2" "1.27.3" "1.28.0"
         "1.28.1" "1.28.2" "1.28.3" "1.29.0" "1.29.1" "1.29.2" "1.30.0" "1.30.1" "1.30.2"
-        "1.30.3" "1.30.4" "1.31.0" "1.31.1" "1.31.2" "1.31.3" "1.31.4" "1.32.0" {
+        "1.30.3" "1.30.4" "1.31.0" "1.31.1" "1.31.2" "1.31.3" "1.31.4" "1.32.0" "1.32.1" {
   auto-version {
     github-release = "istio/istio"
   }
@@ -321,4 +321,7 @@ sha256sums = {
   "https://github.com/istio/istio/releases/download/1.32.0/istioctl-1.32.0-linux-arm64.tar.gz": "6ddfad272f4faa34ef5177e568b7473de2b17ac0464668aea93bf8a450fbbc8a",
   "https://github.com/istio/istio/releases/download/1.32.0/istioctl-1.32.0-linux-amd64.tar.gz": "4771175dec92527cd90ddc7edb3b3abcb32ca2f3bc32b31aa31e0b12ad36f897",
   "https://github.com/istio/istio/releases/download/1.32.0/istioctl-1.32.0-osx.tar.gz": "898e7463d5930f5aaebc720d5ceca59b45164e07907f4269583371f96ad3cd96",
+  "https://github.com/istio/istio/releases/download/1.32.1/istioctl-1.32.1-osx.tar.gz": "922da5b24395925c05bd87d34cd0cdfd15d0bedca892fa0e64f64b0385196670",
+  "https://github.com/istio/istio/releases/download/1.32.1/istioctl-1.32.1-linux-amd64.tar.gz": "a658dc3b11cfcf765f4c7511a4be6783330825d19c16c2d518cdba6d7d9575ad",
+  "https://github.com/istio/istio/releases/download/1.32.1/istioctl-1.32.1-linux-arm64.tar.gz": "9c11f8c9a162582ad7c1216949e20e56fb6467e9a7b627e0f36dafbd63f59cd0",
 }

@@ -23,7 +23,7 @@ on "unpack" {
 }
 
 version "0.0.1" "0.2.0" "0.4.0" "0.5.0" "0.6.0" "0.7.0" "0.8.0" "0.9.0" "0.9.1" "0.9.2"
-        "0.9.3" "0.10.0" "0.11.0" {
+        "0.9.3" "0.10.0" "0.11.0" "0.10.1" {
   auto-version {
     github-release = "alecthomas/proctor"
   }
@@ -82,4 +82,8 @@ sha256sums = {
   "https://github.com/alecthomas/proctor/releases/download/v0.11.0/proctor-aarch64-unknown-linux-gnu.bz2": "11661fe27f16038f0d1c4712dffc0a0f96a2e4c727b8530d30d6b4f717c13f7c",
   "https://github.com/alecthomas/proctor/releases/download/v0.11.0/proctor-x86_64-unknown-linux-gnu.bz2": "186eb4a4c90e24e80b27897dce8e7fc6d49a871770856d9c71196b08065c5ff6",
   "https://github.com/alecthomas/proctor/releases/download/v0.11.0/proctor-x86_64-apple-darwin.bz2": "eb7b5e843b26df83f391cf906f4baef4012b289bc43bfbba8b4a6423ca309689",
+  "https://github.com/alecthomas/proctor/releases/download/v0.10.1/proctor-aarch64-apple-darwin.bz2": "12d90f6c6e04929a76b48656cc9151a155b6e84bfd947b8ae8e113ddc3d39a78",
+  "https://github.com/alecthomas/proctor/releases/download/v0.10.1/proctor-x86_64-unknown-linux-gnu.bz2": "0e1f0f9ae3e50fb9320e40deb9128adb4c638e571be2e100d05a3b0b59e1f19d",
+  "https://github.com/alecthomas/proctor/releases/download/v0.10.1/proctor-aarch64-unknown-linux-gnu.bz2": "deb2ad0ac92ea01522fce5aeeb34ec9a984b8b2e81b8e8aa4fe32d3fd756fcbd",
+  "https://github.com/alecthomas/proctor/releases/download/v0.10.1/proctor-x86_64-apple-darwin.bz2": "9a48061f0ec097002fd2f1b6d0ea1fb32950f6add4b9efbda3ae3b026e4aa801",
 }

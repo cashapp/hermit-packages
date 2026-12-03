@@ -16,7 +16,7 @@ version "1.11.1" "1.11.2" "1.11.3" "1.11.4" "1.11.5" "1.12.0" "1.12.1" "1.12.2"
         "1.18.2" "1.19.0" "1.19.1" "1.19.2" "1.20.0" "1.20.1" "1.20.2" "1.20.3" "1.20.4"
         "1.20.5" "1.20.6" "1.21.0" "1.21.1" "1.21.2" "1.21.3" "1.21.4" "1.21.5" "1.22.0"
         "1.22.1" "1.22.2" "1.22.3" "1.22.4" "1.22.5" "1.22.6" "1.22.7" "2.0.0" "2.0.1" "2.0.2"
-        "2.0.3" "2.0.4" "2.1.0" {
+        "2.0.3" "2.0.4" "2.1.0" "2.1.1" {
   auto-version {
     github-release = "hashicorp/consul"
   }
@@ -293,4 +293,8 @@ sha256sums = {
   "https://releases.hashicorp.com/consul/2.1.0/consul_2.1.0_linux_arm64.zip": "eb34b81592e25eadb3fbc553afb2036004dcd316d99a1a8e40a177fde4e0e537",
   "https://releases.hashicorp.com/consul/2.1.0/consul_2.1.0_darwin_arm64.zip": "236d6a579c5fcfb065f416bd3a296ad199a1116c2667481bffdfdc60a5e61468",
   "https://releases.hashicorp.com/consul/2.1.0/consul_2.1.0_linux_amd64.zip": "a9c9cdf1ed93bd29a9671b02e5433131f3f777bab16c076fcef712a2820bfe33",
+  "https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_linux_arm64.zip": "9cd72f44d1bbaad083f84f2cb99fa96d00bc53bfc8a84c45b5b963a776a2ef56",
+  "https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_linux_amd64.zip": "af7da1643d57c7283c6c87a38de587a29ee81d2e6d96596e5afd3234e5d5be60",
+  "https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_darwin_amd64.zip": "35cc5605dfa97e796b6195944b0be1f7b39571a9b89f5159b36224a50d33c25e",
+  "https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_darwin_arm64.zip": "f8ab4b38edbabb4fe789491e007711122d47a4ef3c60f81cf1d82f3ce071bad2",
 }
