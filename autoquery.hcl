@@ -4,7 +4,7 @@ test = "autoquery --version"
 sha256-source = "https://github.com/thnxdev/autoquery/releases/download/v${version}/autoquery-${version}-checksums.txt"
 source = "https://github.com/thnxdev/autoquery/releases/download/v${version}/autoquery-${version}-${os}-${arch}.tar.gz"
 
-version "1.0.0" "1.1.0" {
+version "1.0.0" "1.1.0" "1.2.0" {
   auto-version {
     github-release = "thnxdev/autoquery"
   }
@@ -19,4 +19,8 @@ sha256sums = {
   "https://github.com/thnxdev/autoquery/releases/download/v1.1.0/autoquery-1.1.0-darwin-arm64.tar.gz": "51983625370061dc327fbc7932284160ca55c95340e446f32d7f490729367c8c",
   "https://github.com/thnxdev/autoquery/releases/download/v1.1.0/autoquery-1.1.0-linux-arm64.tar.gz": "51f0dfeac7a8840263c744c2083d0275da8f7b1b3b3189d0a9020f97c16a46e2",
   "https://github.com/thnxdev/autoquery/releases/download/v1.1.0/autoquery-1.1.0-linux-amd64.tar.gz": "facfd8af099cc9fa05c05bb966da06133240efae311a72d97bfceee51cef902c",
+  "https://github.com/thnxdev/autoquery/releases/download/v1.2.0/autoquery-1.2.0-linux-amd64.tar.gz": "4d3c4002a48a47f34128f1f2bba2fc8749f5afb9fca2e042f77680b82644c3e5",
+  "https://github.com/thnxdev/autoquery/releases/download/v1.2.0/autoquery-1.2.0-darwin-arm64.tar.gz": "26f7761c4bada9433c1c55337bfca305d407dbbfc4cd1b9c42118c121c729ee5",
+  "https://github.com/thnxdev/autoquery/releases/download/v1.2.0/autoquery-1.2.0-darwin-amd64.tar.gz": "690842511525bbc4a556ec4efea40428b8ac474192d8bb2585497c000225c2a3",
+  "https://github.com/thnxdev/autoquery/releases/download/v1.2.0/autoquery-1.2.0-linux-arm64.tar.gz": "8113a0b8c5111d9c7fdff40f3643eedb206ef57b7b84051ae74c764170cb548a",
 }

@@ -17,7 +17,8 @@ platform "darwin" "amd64" {
 version "108" {
 }
 
-version "121" "122" "123" "124" "125" "126" "127" "128" "129" "130" "131" "132" "133" {
+version "121" "122" "123" "124" "125" "126" "127" "128" "129" "130" "131" "132" "133"
+        "134.a" {
   auto-version {
     github-release = "WebAssembly/binaryen"
     version-pattern = "version_(.*)"
@@ -80,4 +81,8 @@ sha256sums = {
   "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-x86_64-linux.tar.gz": "2dc9c7813f5375db93d96ead4b78222fcc3e2677bbb832297af4797782a37489",
   "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-aarch64-linux.tar.gz": "89c07ea56faf38d0fbecf36ca8ec0721756716185f265b568e133d427f299bf8",
   "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-x86_64-macos.tar.gz": "13a9b90be775c6389ce3d1f879cb8627bea56708ba8c122983941d53a8199b95",
+  "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-x86_64-linux.tar.gz": "1d36402f83ccef82f7d53ed5cc4a1f55b73b4e9e141e469397cdcdc33d46f6dd",
+  "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-x86_64-macos.tar.gz": "d79456af91d338282f04bce729445c84da569442b91fb1f0eab2c94175ed99ac",
+  "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-aarch64-linux.tar.gz": "9dee1c7735f4aaff2a18bd62b6087147f49dff66e709de436ffa7560a208c4df",
+  "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-arm64-macos.tar.gz": "59b85a599916ea2956cf2cd83d7daf26911b3aa695c2102bb1daf39b818d732c",
 }

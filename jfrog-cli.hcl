@@ -20,7 +20,7 @@ version "2.72.2" "2.73.2" "2.73.3" "2.74.0" "2.74.1" "2.75.0" "2.75.1" "2.76.0"
         "2.103.0" "2.104.1" "2.105.0" "2.106.0" "2.107.0" "2.108.0" "2.109.0" "2.111.0"
         "2.112.0" "2.113.0" "2.115.0" "2.116.0" "2.117.0" "2.119.0" "2.120.0" "2.121.0"
         "2.122.0" "2.123.0" "2.124.0" "2.126.0" "2.127.0" "2.128.0" "2.129.0" "2.130.0"
-        "2.131.0" "2.132.0" "2.133.0" "2.134.0" {
+        "2.131.0" "2.132.0" "2.133.0" "2.134.0" "2.136.0" {
   auto-version {
     github-release = "jfrog/jfrog-cli"
   }
@@ -243,4 +243,7 @@ sha256sums = {
   "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.134.0/jfrog-cli-linux-arm64/jf": "47f7fe6dc6a4ad2ec7eb33ee85069928a6da15ca09b192cf694cea7ef69565d5",
   "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.134.0/jfrog-cli-linux-amd64/jf": "e0a1043e6f799a52cd93d0c96c1dfe7cf96ccbfd51204bb4b13bc0950bc5521e",
   "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.134.0/jfrog-cli-mac-arm64/jf": "202babe8b5e53a2014679790bb63f7dfa1fe5e78e16726915fdfc7638b852ed6",
+  "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.136.0/jfrog-cli-mac-arm64/jf": "95fa7e0cd7029cc839f87e6f73eceae351e1305d92da01fa2e176ab3a6a4bd9d",
+  "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.136.0/jfrog-cli-linux-amd64/jf": "cd9c2a50e05dc9dbfa9d72bdebeddb79b8cfa867707f062cf89885e38351023a",
+  "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.136.0/jfrog-cli-linux-arm64/jf": "281991e47776fdaff1ecfe456f4f8fba8b7127ff53ca6b5a75bc746ebb4a3af4",
 }

@@ -15,7 +15,7 @@ platform "darwin" {
   }
 }
 
-version "1.216.0" "1.259.0" "1.260.0" "1.261.0" "1.262.0" "1.263.0" {
+version "1.216.0" "1.259.0" "1.260.0" "1.261.0" "1.262.0" "1.263.0" "1.264.0" {
   auto-version {
     github-release = "bytecodealliance/wasm-tools"
   }
@@ -46,4 +46,8 @@ sha256sums = {
   "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-aarch64-macos.tar.gz": "b568f04746a699c4068b8d751779b60b501cf2cab6d259a3bc973eb5eeb1f62b",
   "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-x86_64-macos.tar.gz": "909061aba8c069aeed8cb0933e50973a9c8e869bbd6a7819176b49871a338424",
   "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-aarch64-linux.tar.gz": "773b5e6bf957f0d93a9a337c9c5fc4c35509706301a80799f57a76fa367fd1ca",
+  "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-macos.tar.gz": "e020bcf6662325d98a3d95ada4650e8195aad2e466458b08d967b75ca02e8192",
+  "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-linux.tar.gz": "cd8f0476b2cf39b5ea938b1617cfd26b288323049ba623db111b49da718fd4a1",
+  "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-aarch64-linux.tar.gz": "1646cc35fb7c740c466595608588ee82e98b09f46b3976c6c79340c942df5bda",
+  "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-aarch64-macos.tar.gz": "d62e818727b3ee2d7c90835ab8cf6f0c5aea3eb14e02ea883dc8332b8ee6a3f1",
 }

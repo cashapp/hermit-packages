@@ -12,7 +12,7 @@ on "unpack" {
 
 version "3.6.1" "3.7.0" "3.8.0" "3.9.0" "3.9.1" "3.10.0" "3.10.1" "3.11.0" "3.12.1"
         "3.13.0" "3.14.0" "3.15.0" "3.16.0" "3.16.1" "3.16.2" "3.16.3" "3.16.4" "3.16.5"
-        "3.16.6" "3.16.7" "3.16.8" "3.17.0" "3.17.1" "3.17.3" {
+        "3.16.6" "3.16.7" "3.16.8" "3.17.0" "3.17.1" "3.17.3" "3.18.0" {
   auto-version {
     github-release = "buildkite/terminal-to-html"
   }
@@ -115,4 +115,8 @@ sha256sums = {
   "https://github.com/buildkite/terminal-to-html/releases/download/v3.17.3/terminal-to-html-3.17.3-linux-arm64.gz": "4e9ea7922b6dde8db7536cb74e55b812bd02c8d49be2be52a08711d22b4e4162",
   "https://github.com/buildkite/terminal-to-html/releases/download/v3.17.3/terminal-to-html-3.17.3-darwin-arm64.gz": "c26525d10c301c3daaf7648ef4601819b3f3a52acf3431a09f3a32f8ba81eb26",
   "https://github.com/buildkite/terminal-to-html/releases/download/v3.17.3/terminal-to-html-3.17.3-darwin-amd64.gz": "c962898dec52f689a0292db8fa98456584da91d90df8130a7bc7bf4a3062804d",
+  "https://github.com/buildkite/terminal-to-html/releases/download/v3.18.0/terminal-to-html-3.18.0-linux-arm64.gz": "7af63a86c5180ee4706f878ddc09ab181b53a1c4f03c8b6ec62be9e8a6d9c28f",
+  "https://github.com/buildkite/terminal-to-html/releases/download/v3.18.0/terminal-to-html-3.18.0-darwin-amd64.gz": "45e324fc762dfd5ab27239b4653645fe0b2daa6788e00d72ceed5df2efbdcf0c",
+  "https://github.com/buildkite/terminal-to-html/releases/download/v3.18.0/terminal-to-html-3.18.0-linux-amd64.gz": "ea4b71d9af1f10f67fce790f32fb5829f07a29d48aeb86f2104c9a6ff15ad420",
+  "https://github.com/buildkite/terminal-to-html/releases/download/v3.18.0/terminal-to-html-3.18.0-darwin-arm64.gz": "1e4e15d61a70966f19c8882853a7d2f22a3beb5f471a1015dc8239f97de61636",
 }

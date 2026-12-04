@@ -29,7 +29,7 @@ version "8.125.29" "8.130.48" "8.131.17" "8.132.43" "8.136.37" "8.146.12" "8.148
         "8.687.75" "8.691.19" "8.692.16" "8.694.53" "8.695.32" "8.696.20" "8.699.8" "8.700.24"
         "8.702.91" "8.703.17" "8.707.16" "8.709.19" "8.719.5" "8.730.36" "8.733.3" "8.736.12"
         "8.738.17" "8.748.3" "8.750.13" "8.751.13" "8.753.16" "8.763.13" "8.778.45" "8.781.11"
-        "8.788.13" "8.796.11" {
+        "8.788.13" "8.796.11" "8.797.12" {
   auto-version {
     github-release = "vespa-engine/vespa"
     version-pattern = "v(.*)"
@@ -836,4 +836,8 @@ sha256sums = {
   "https://github.com/vespa-engine/vespa/releases/download/v8.796.11/vespa-cli_8.796.11_darwin_amd64.tar.gz": "c749630a5ad45672d969d19dd238b84a1b093d1a47659aeddc5083e342d0f1d1",
   "https://github.com/vespa-engine/vespa/releases/download/v8.796.11/vespa-cli_8.796.11_darwin_arm64.tar.gz": "10d90996fef325656e3881b3789eecba9cc29a816e01b21b84ad336420f2cf68",
   "https://github.com/vespa-engine/vespa/releases/download/v8.796.11/vespa-cli_8.796.11_linux_arm64.tar.gz": "f7074bae70c569df9a47693c519eb6f815a45b8db2b7ab0a847ee35ee48f43b5",
+  "https://github.com/vespa-engine/vespa/releases/download/v8.797.12/vespa-cli_8.797.12_darwin_arm64.tar.gz": "d279a2cebf7a696d7c3713fffd615e4cfae0d24d024ce4143def28001ba61f04",
+  "https://github.com/vespa-engine/vespa/releases/download/v8.797.12/vespa-cli_8.797.12_linux_amd64.tar.gz": "6960ddea6efcbc876e085635745bfea729628e6a81ed4bb907a80b730fd1f01c",
+  "https://github.com/vespa-engine/vespa/releases/download/v8.797.12/vespa-cli_8.797.12_linux_arm64.tar.gz": "3c3cd78da669f552a1cf4b72bf34588b01f76a309aed7ff3bbd46dfae9c84b3e",
+  "https://github.com/vespa-engine/vespa/releases/download/v8.797.12/vespa-cli_8.797.12_darwin_amd64.tar.gz": "1c7602dd0da83b1ae8ad1bd5bd37fd91f15584d0187a40ce0aabb35026ab3d06",
 }

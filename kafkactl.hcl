@@ -6,7 +6,7 @@ version "1.24.0" "2.0.0" "2.0.1" "2.1.0" "2.2.0" "2.2.1" "2.3.0" "2.4.0" "2.5.0"
         "3.0.0" "3.0.1" "3.0.2" "3.0.3" "3.1.0" "3.2.0" "3.3.0" "3.4.0" "3.5.1" "4.0.0" "5.0.2"
         "5.0.5" "5.0.6" "5.1.0" "5.2.0" "5.3.0" "5.4.0" "5.5.0" "5.6.0" "5.7.0" "5.8.0" "5.9.0"
         "5.10.0" "5.10.1" "5.11.0" "5.11.1" "5.12.0" "5.12.1" "5.13.0" "5.14.0" "5.15.0"
-        "5.16.0" "5.17.0" "5.17.1" "5.18.0" "5.19.0" "5.20.0" "5.21.0" {
+        "5.16.0" "5.17.0" "5.17.1" "5.18.0" "5.19.0" "5.20.0" "5.21.0" "5.22.0" {
   auto-version {
     github-release = "deviceinsight/kafkactl"
   }
@@ -201,4 +201,8 @@ sha256sums = {
   "https://github.com/deviceinsight/kafkactl/releases/download/v5.21.0/kafkactl_5.21.0_darwin_amd64.tar.gz": "3592de8ec0a67683ce3db3893f7ae24ce9a7c221758e34c0e5d94579fb6c4305",
   "https://github.com/deviceinsight/kafkactl/releases/download/v5.21.0/kafkactl_5.21.0_linux_arm64.tar.gz": "5a73f5e5480956771b9c46bb85c78010e732075fa58ebda8d21ef6666e084f6e",
   "https://github.com/deviceinsight/kafkactl/releases/download/v5.21.0/kafkactl_5.21.0_darwin_arm64.tar.gz": "377e29fdac32772f1c4d4bf65ad325d82ed321c4238ac591b5ef72f095c9d878",
+  "https://github.com/deviceinsight/kafkactl/releases/download/v5.22.0/kafkactl_5.22.0_darwin_arm64.tar.gz": "f0f1473eaa8e72dcbbc68a764b3da83b2f38dd92922cf0579bb084d4cf4e88ee",
+  "https://github.com/deviceinsight/kafkactl/releases/download/v5.22.0/kafkactl_5.22.0_linux_amd64.tar.gz": "846d9b710c216d51aa17b28daa2df92255d9915b05d2683f062b27951915f1dd",
+  "https://github.com/deviceinsight/kafkactl/releases/download/v5.22.0/kafkactl_5.22.0_darwin_amd64.tar.gz": "272802dd415ad4005bd7d8f60b48182838d7fa66f209f4d7027de475e56474a2",
+  "https://github.com/deviceinsight/kafkactl/releases/download/v5.22.0/kafkactl_5.22.0_linux_arm64.tar.gz": "23729103290e5a919032acc6fc3f914bbb338422c837932cd0f03dbac3a08c64",
 }

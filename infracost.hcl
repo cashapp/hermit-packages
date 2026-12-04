@@ -48,7 +48,7 @@ platform "linux" "arm64" {
 }
 
 version "0.10.42" "0.10.43" "0.10.44" "0.10.45" "0.10.46" "0.10.47" "0.10.49"
-        "0.10.50" "0.10.51" {
+        "0.10.50" "0.10.51" "0.10.54" {
   auto-version {
     github-release = "infracost/infracost"
   }
@@ -91,4 +91,8 @@ sha256sums = {
   "https://github.com/infracost/infracost/releases/download/v0.10.51/infracost-linux-amd64.tar.gz": "aa4a308eb24ad8e177780cea015a7501bfd511ed1e658e1bd9a6c1f55c2334b5",
   "https://github.com/infracost/infracost/releases/download/v0.10.51/infracost-darwin-arm64.tar.gz": "3c26767efa9cbd1b392ed2be7b67c3ac02401785387dd3a9954602ad0b4576c8",
   "https://github.com/infracost/infracost/releases/download/v0.10.51/infracost-linux-arm64.tar.gz": "2ac5d00b54365c18aa148d0f715ed4f8548b0d158ca7409ebae0b7ab3f1e6663",
+  "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-darwin-arm64.tar.gz": "fe78c703da3ffce4a4f5b25072913dd4b9f9b70cf11efe1e1bc1835e8d1f03f1",
+  "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-linux-arm64.tar.gz": "4bb5decfb7a188549dedae3f2d4dc835925635aff49158b775ac0485f2d9d50c",
+  "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-linux-amd64.tar.gz": "5345f721ec2df7b1ab851a3417906542b2379d01e6fd0f532a4f6d5361be529b",
+  "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-darwin-amd64.tar.gz": "15ab2ab4ab8e46043011920031d7a6d50fd0951ae122fed7835308fbafbd7154",
 }

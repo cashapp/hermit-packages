@@ -17,7 +17,8 @@ on "unpack" {
   }
 }
 
-version "2.5.3" "2.5.5" "2.5.6" "2.5.7" "2.5.9" "3.0.0" "4.0.6" "4.0.8" "4.1.2" "4.1.3" {
+version "2.5.3" "2.5.5" "2.5.6" "2.5.7" "2.5.9" "3.0.0" "4.0.6" "4.0.8" "4.1.2" "4.1.3"
+        "4.1.4" {
   auto-version {
     github-release = "tomasbjerre/git-changelog-command-line"
   }
