@@ -56,7 +56,8 @@ version "0.28.20" "0.29.5" "0.31.0" "0.31.1" "0.31.2" "0.31.3" "0.31.4" "0.31.5"
         "0.93.8" "0.93.9" "0.93.10" "0.93.11" "0.93.12" "0.93.13" "0.94.0" "0.95.1" "0.96.0"
         "0.96.1" "0.97.0" "0.97.1" "0.97.2" "0.98.0" "0.99.0" "0.99.1" "0.99.2" "0.99.3"
         "0.99.4" "0.99.5" "1.0.0" "1.0.1" "1.0.2" "1.0.3" "1.0.4" "1.0.5" "1.0.6" "1.0.7"
-        "1.0.8" "1.1.0" "1.1.1" "1.1.2" "1.1.3" "1.1.4" "1.1.5" "1.1.6" "1.2.1" "1.2.2" "1.2.3" {
+        "1.0.8" "1.1.0" "1.1.1" "1.1.2" "1.1.3" "1.1.4" "1.1.5" "1.1.6" "1.2.1" "1.2.2" "1.2.3"
+        "1.2.4" {
   auto-version {
     github-release = "gruntwork-io/terragrunt"
   }
@@ -1723,4 +1724,8 @@ sha256sums = {
   "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.3/terragrunt_darwin_amd64": "5a7c7d8938eba38951e3dcbe7cc379101bba9c9a34b72e8202d4e722ad6b0782",
   "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.3/terragrunt_linux_amd64": "f55f5943f7a5976b1a3675bbbe540cf81bbba3e415c18e980203f0fd664dae6b",
   "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.3/terragrunt_darwin_arm64": "424bd7ed24ba66cb8bd736ab680ad5ba38cf7198a6bb7de6eabab09ae113268f",
+  "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_linux_amd64": "333353b0cf5de257062f8794028f6dafe3c321782776b3ae8462954afa740bf7",
+  "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_darwin_amd64": "bfc94dfdc57952b01168aa533a4a3108b7ff59fbf24e3b715815583fb91e90b8",
+  "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_linux_arm64": "4dcd248653a7570030e2c8ef9df81473ed0fb22854cc792a39710a43567d5539",
+  "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_darwin_arm64": "6a61631afc9207326e34dc6eac2587f3ce4d20fa33d87f6c72a8d2e455b9ac2e",
 }

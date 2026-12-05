@@ -25,7 +25,7 @@ platform "linux" "arm64" {
 version "0.29.0" "0.29.1" "0.30.0" "0.30.1" "0.31.0" "0.31.1" "0.31.2" "0.32.0"
         "0.32.1" "0.32.2" "0.33.0" "0.34.0" "0.35.0" "0.35.1" "0.36.0" "0.37.0" "0.38.0"
         "0.38.1" "0.39.0" "0.39.1" "0.40.0" "0.41.0" "0.41.1" "0.42.0" "0.43.0" "0.44.0"
-        "0.44.1" "0.45.0" "0.45.1" "0.46.0" "0.46.1" "0.46.2" "0.47.0" {
+        "0.44.1" "0.45.0" "0.45.1" "0.46.0" "0.46.1" "0.46.2" "0.47.0" "0.47.1" {
   auto-version {
     github-release = "tektoncd/cli"
   }
@@ -98,4 +98,6 @@ sha256sums = {
   "https://github.com/tektoncd/cli/releases/download/v0.46.2/tkn_0.46.2_darwin_all.tar.gz": "2becfee4a56b7204ee1784e93ed4b00461a1bc424ee6447fe5808e94457d6d0e",
   "https://github.com/tektoncd/cli/releases/download/v0.47.0/tkn_0.47.0_linux_x86_64.tar.gz": "ea027194967eb010fee9d942cf021512e9a924660ff6b31bb6012926868198f8",
   "https://github.com/tektoncd/cli/releases/download/v0.47.0/tkn_0.47.0_darwin_all.tar.gz": "d6f787685a9273ed1c7941a85c8468a265048544f00fefac3faf9dd44f0883e1",
+  "https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_darwin_all.tar.gz": "5f2fd97244c8c519da82d197eb6ddad818c93fb247b3f1026f4f3f2d6740fb8c",
+  "https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_linux_x86_64.tar.gz": "0c6eba5fd195831b302a266070fcd819e1bf6ffdbdad2ea58e8ac7624ade5cfc",
 }

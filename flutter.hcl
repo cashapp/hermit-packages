@@ -36,7 +36,7 @@ version "3.7.12" "3.10.5" "3.13.8" "3.13.0" "3.13.9" "3.16.0" "3.16.1" "3.16.2"
         "3.41.2" "3.41.3" "3.41.4" "3.41.5" "3.41.6" "3.41.7" "3.41.8" "3.41.9" "3.44.0"
         "3.44.1" "3.44.2" "3.44.3" "3.44.4" "3.44.5" "3.44.6" "3.44.7" "3.44.8" "3.44.9"
         "3.47.0" "3.47.1" "3.47.2" "3.47.4" "3.47.5" "3.47.6" "3.47.7" "3.47.8" "3.47.9"
-        "3.50.0" "3.50.1" {
+        "3.50.0" "3.50.1" "3.50.2" {
   auto-version {
     git-tags = "https://github.com/flutter/flutter.git"
     // Match stable release tags (X.Y.Z format without v prefix)
@@ -271,4 +271,7 @@ sha256sums = {
   "https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.50.1-stable.tar.xz": "4ad17fc8462fbcef2ba19ff4a78c0a16b7147fde1add8578e267ea62cdb92678",
   "https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_3.50.1-stable.zip": "5c3d3bbabc8edd58eb98605047c59c31a82895cfe7d119318d0f62cdbd5d47ed",
   "https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_arm64_3.50.1-stable.zip": "872883d49965e0cc1d8e477d2d87f2f45930d13f94b34889e53783586f04c715",
+  "https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_3.50.2-stable.zip": "8f88d13c530affd56b358f0ca81468e44c58c9ce74bfc5c1e691766a994227cb",
+  "https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_arm64_3.50.2-stable.zip": "b68ccf5b6632f71ab0c8c7071e9e5017880933a311c164a51c7d03719f7d9578",
+  "https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.50.2-stable.tar.xz": "7a625ddf6a3370342e36e9a8b81092150f02455457ba81a17286e1ad0fd71462",
 }

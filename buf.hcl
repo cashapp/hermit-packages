@@ -30,7 +30,7 @@ version "0.43.2" "0.44.0" "0.56.0" "1.0.0-rc8" "1.8.0" "1.9.0" "1.10.0" "1.11.0"
         "1.52.1" "1.53.0" "1.54.0" "1.55.1" "1.56.0" "1.57.0" "1.57.2" "1.58.0" "1.59.0"
         "1.60.0" "1.61.0" "1.62.1" "1.63.0" "1.64.0" "1.65.0" "1.66.0" "1.66.1" "1.67.0"
         "1.68.1" "1.68.2" "1.68.3" "1.68.4" "1.69.0" "1.70.0" "1.71.0" "1.72.0" "1.73.0"
-        "1.74.0" "1.75.0" {
+        "1.74.0" "1.75.0" "1.76.0" {
   auto-version {
     github-release = "bufbuild/buf"
   }
@@ -401,4 +401,8 @@ sha256sums = {
   "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Darwin-x86_64.tar.gz": "d04292081e76c19c613d2411b2d0b3619d6d49d54ce6cbcf9e12f72edce0532b",
   "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Linux-x86_64.tar.gz": "7168a06e29bd5eb8d1530848f242264f7a86b9b8af3b2e811570fbea0c929a30",
   "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Linux-aarch64.tar.gz": "0fe2cf43cff973e27a09219e611d98101cb22b0fee398f10f2be2256dd7f892e",
+  "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Linux-aarch64.tar.gz": "bf15ce48679360f6294238e62d2414ae6144d95f73ccc76e2b48c2edc3c10595",
+  "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Darwin-x86_64.tar.gz": "48fa91fba8f3c252ddc8d36ccda57c7e3521eff496a9ef1d63ecc4e869982415",
+  "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Linux-x86_64.tar.gz": "438d5cb18211b3109897eeb2b5665c4e34a649613cbec305f3088417a4e07f1d",
+  "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Darwin-arm64.tar.gz": "07731b0eb0043094255d25ebc984993ad893ce7fd3f6fad6d3a30a3bab9f2c13",
 }

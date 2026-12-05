@@ -8,7 +8,7 @@ version "0.7.1" "0.7.2" "0.8.0" "0.9.0" {
   source = "https://github.com/koalaman/shellcheck/releases/download/v${version}/shellcheck-v${version}.${os}.x86_64.tar.xz"
 }
 
-version "0.10.0" "0.11.0" {
+version "0.10.0" "0.11.0" "0.12.0" {
   auto-version {
     github-release = "koalaman/shellcheck"
   }
@@ -31,4 +31,8 @@ sha256sums = {
   "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.x86_64.tar.xz": "3c89db4edcab7cf1c27bff178882e0f6f27f7afdf54e859fa041fca10febe4c6",
   "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.xz": "56affdd8de5527894dca6dc3d7e0a99a873b0f004d7aabc30ae407d3f48b0a79",
   "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.aarch64.tar.xz": "12b331c1d2db6b9eb13cfca64306b1b157a86eb69db83023e261eaa7e7c14588",
+  "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.xz": "4ea9ce683eb2a3350fb87940161b0c2c15e5d98dff3f410860401c9c9664c11a",
+  "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.xz": "ce1d8583a588c1065afc6808ee2d80746d463228323281e625300b3c5df35491",
+  "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz": "28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754",
+  "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.x86_64.tar.xz": "31b90f7479ff233e612e5a30b8120bd16194bc7453e9dfdbec40328ad791850a",
 }

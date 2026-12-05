@@ -12,7 +12,7 @@ platform "amd64" {
 version "0.1.1" "0.2.0" "0.3.0" "0.4.0" "0.5.0" "0.6.0" {
 }
 
-version "0.7.2" "0.8.0" "0.9.0" "0.10.0" "0.11.0" "0.12.0" "0.12.1" {
+version "0.7.2" "0.8.0" "0.9.0" "0.10.0" "0.11.0" "0.12.0" "0.12.1" "2.0.0" {
   auto-version {
     github-release = "charmbracelet/vhs"
   }
@@ -77,4 +77,8 @@ sha256sums = {
   "https://github.com/charmbracelet/vhs/releases/download/v0.12.1/vhs_0.12.1_linux_x86_64.tar.gz": "eb33787a5b1cebf91fe0b18bd231e2d71d36c1ff4babd99ddac1a6ab411efd10",
   "https://github.com/charmbracelet/vhs/releases/download/v0.12.1/vhs_0.12.1_darwin_x86_64.tar.gz": "24596d14673251496e37f5cd984ad0a1d864f3d1c4ec1f2eca251f6b9fe6367d",
   "https://github.com/charmbracelet/vhs/releases/download/v0.12.1/vhs_0.12.1_linux_arm64.tar.gz": "0b27029809fcc2ca2c381cceb854cbe03479a0f229b963e9bc3a2f2c36ffd3e7",
+  "https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_linux_x86_64.tar.gz": "d6c9a967824f4e324194c042f40bc692dc8441c0d60028d38ec8cb6f4924293b",
+  "https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_darwin_x86_64.tar.gz": "2fa8617fb6de80c6830f8216566750b59dc31964a0052b1590baf3b48f897e1a",
+  "https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_darwin_arm64.tar.gz": "a963b55d65031d8afc49fb8bf5093a552c18da23d89ed1769dc7ce93af7c4aa7",
+  "https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_linux_arm64.tar.gz": "ff115c662a7e725ad8d28680fab8a0a2d88a84d632d080b3aed8291b7c8f7c04",
 }
