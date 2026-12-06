@@ -37,7 +37,7 @@ version "2.0.0" "2.0.1" "2.1.0" "2.2.0" "2.3.0" "2.3.1" "2.3.2" "2.4.1" "2.4.3" 
         "2.12.4" "2.12.5" "2.12.6" "2.12.7" "2.13.0" "2.13.1" "2.13.2" "2.13.3" "2.14.0"
         "2.14.1" "2.14.2" "2.14.3" "2.15.0" "2.15.1" "2.15.2" "2.15.3" "2.15.4" "2.16.0"
         "2.17.0" "2.17.1" "2.18.0" "2.18.1" "2.18.2" "2.18.3" "2.19.0" "2.20.0" "2.20.1"
-        "2.20.2" "2.20.3" {
+        "2.20.2" "2.20.3" "2.20.4" {
   platform "amd64" {
     source = "https://github.com/goreleaser/goreleaser/releases/download/v${version}/goreleaser_${os}_x86_64.tar.gz"
   }
@@ -490,4 +490,8 @@ sha256sums = {
   "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_darwin_arm64.tar.gz": "c1423474ab35ab6d7669d87d403dc9ddebf6013a11d3de7309ba840765a19af1",
   "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_linux_x86_64.tar.gz": "a36d5d7d07a5e538e052cef2a9f93f1cd4af493cf5a3712b9177c1ebe360f0e7",
   "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_darwin_x86_64.tar.gz": "8c7ac7f542f3048b2bd87bb49e2f189174087296beee99aad132d58e49660973",
+  "https://github.com/goreleaser/goreleaser/releases/download/v2.20.4/goreleaser_linux_arm64.tar.gz": "90bc511f691c9703ee707fc3bca7626ea5291a13ea1e5d098f034bf5385d3fa2",
+  "https://github.com/goreleaser/goreleaser/releases/download/v2.20.4/goreleaser_darwin_arm64.tar.gz": "6d2437ce10819d6bb4e7754d42202dcf33d557188090d32a27d3ce8de9ea253e",
+  "https://github.com/goreleaser/goreleaser/releases/download/v2.20.4/goreleaser_darwin_x86_64.tar.gz": "184facb61ee20c701215f96663965dea914fce8ccdc163cbd0a7a924280734fd",
+  "https://github.com/goreleaser/goreleaser/releases/download/v2.20.4/goreleaser_linux_x86_64.tar.gz": "3b12cc7a097300fdb48ab71acb594a18050161a59be59fa63f688322bf082fe7",
 }

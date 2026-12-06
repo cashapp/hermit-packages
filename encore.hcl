@@ -21,7 +21,7 @@ version "1.4.0" "1.5.0" "1.6.0" "1.7.0" "1.8.0" "1.9.0" "1.10.1" "1.11.0" "1.13.
         "1.53.4" "1.53.5" "1.53.6" "1.53.7" "1.53.8" "1.54.0" "1.54.2" "1.55.0" "1.56.0"
         "1.56.1" "1.56.2" "1.56.3" "1.56.4" "1.56.5" "1.56.6" "1.56.7" "1.56.9" "1.57.4"
         "1.57.5" "1.57.6" "1.57.8" "1.57.9" "1.57.10" "1.57.11" "1.57.13" "1.58.0" "1.58.2"
-        "1.58.4" "1.58.6" "1.58.7" "1.58.8" "1.58.9" "1.58.10" {
+        "1.58.4" "1.58.6" "1.58.7" "1.58.8" "1.58.9" "1.58.10" "1.58.11" {
   auto-version {
     github-release = "encoredev/encore"
   }
@@ -556,4 +556,8 @@ sha256sums = {
   "https://d2f391esomvqpi.cloudfront.net/encore-1.58.10-linux_arm64.tar.gz": "ec5c2e7d492ecb0dd2c9d99edcd4e9530c1e2964137319cfb573b4425f4c147a",
   "https://d2f391esomvqpi.cloudfront.net/encore-1.58.10-linux_amd64.tar.gz": "1c57b1fd01d7e534a8dfbae3919657062ff263a8dfd2fab8c18388d2e3d51b2d",
   "https://d2f391esomvqpi.cloudfront.net/encore-1.58.10-darwin_arm64.tar.gz": "ff6d273f7949a64c428bcec79992b0b88ee04ba79a9c4ba31a34411d1681adc1",
+  "https://d2f391esomvqpi.cloudfront.net/encore-1.58.11-linux_amd64.tar.gz": "5f25a4e72ed07ad12c1970200bc7fee4c7975b918269eb9794bb6b16f50b69cc",
+  "https://d2f391esomvqpi.cloudfront.net/encore-1.58.11-linux_arm64.tar.gz": "5647d80192f0ceed4a554fe743fef7a48395e31a683579cb260bf2f768743ab8",
+  "https://d2f391esomvqpi.cloudfront.net/encore-1.58.11-darwin_amd64.tar.gz": "b34822a887aa97f30592d831bb3ac571a0562c233a8563b0684e755b17be5c29",
+  "https://d2f391esomvqpi.cloudfront.net/encore-1.58.11-darwin_arm64.tar.gz": "c14483f258a24ce591d1dfd676c2c4e45d302d6d5032e4bfc9dc184136ffccc6",
 }

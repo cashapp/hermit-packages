@@ -107,7 +107,7 @@ version "11.0.0" "11.0.1" "11.0.3" "11.0.4" "11.0.8" "11.0.9" "11.1.0" "11.1.1"
         "12.0.0-rc.9" "12.0.0" "12.1.0" "12.2.1" "12.3.1" "12.3.2" "11.26.0" "12.4.0" "12.4.1"
         "11.27.0" "12.4.2" "11.27.1" "12.7.0" "12.8.1" "12.8.2" "12.9.1" "12.10.1" "12.11.2"
         "12.12.0" "12.13.0" "12.14.0" "11.28.8" "12.16.1" "12.17.0" "12.18.0" "12.19.0"
-        "12.20.0" "12.21.0" "12.22.0" "12.23.0" "12.24.0" "12.25.1" "12.26.0" {
+        "12.20.0" "12.21.0" "12.22.0" "12.23.0" "12.24.0" "12.25.1" "12.26.0" "12.27.0" {
   platform "linux" "amd64" {
     source = "https://github.com/pnpm/pnpm/releases/download/v${version}/pnpm-${os}-x64.tar.gz"
   }
@@ -836,4 +836,7 @@ sha256sums = {
   "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-darwin-arm64.tar.gz": "3b71a8a0cf3f1bdb8d65c2d06bf54575201ee4a62b7ec568e874af5c31022760",
   "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-x64.tar.gz": "1b27412c9d86763b5722a6e563c34f894e9ddcfa8f613d8778a476633b4e4402",
   "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-arm64.tar.gz": "321767eb7939c3d09577fed77d1c0c1b0802b690000f301382ea0b9297e01c2e",
+  "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-darwin-arm64.tar.gz": "431f2f78498f9635cee40570bd96d068e6af65a6c4d04cdd138c7ac9ad6b3152",
+  "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-linux-x64.tar.gz": "6b0aafd6ce9018203dc8121818f011f74a822dbc55c172f96061f67f9e0d2e0a",
+  "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-linux-arm64.tar.gz": "793a9f711e7fad7d13e2feacf2c561a18c86804d86e2cebc35a0d6f036733f8a",
 }

@@ -52,7 +52,7 @@ version "0.40.5" "0.40.6" "0.40.8" "0.40.9" "0.40.10" "0.40.11" "0.40.12" "0.40.
         "2.0.8" "2.1.0" "2.1.1" "2.1.2" "2.1.4" "2.1.6" "2.1.7" "2.1.8" "2.1.9" "2.1.10"
         "2.1.11" "2.2.0" "2.2.1" "2.2.2" "2.2.3" "2.2.4" "2.3.0" "2.3.1" "2.3.2" "2.3.3" "2.3.4"
         "2.3.5" "2.4.0" "2.4.1" "2.4.2" "2.5.0" "2.6.0" "2.6.1" "2.6.2" "2.7.0" "2.7.2" "2.7.3"
-        "2.7.4" "2.7.5" "2.7.6" "2.7.7" "2.7.8" "2.7.9" {
+        "2.7.4" "2.7.5" "2.7.6" "2.7.7" "2.7.8" "2.7.9" "2.8.0" {
   auto-version {
     github-release = "dolthub/dolt"
   }
@@ -1863,4 +1863,8 @@ sha256sums = {
   "https://github.com/dolthub/dolt/releases/download/v2.7.9/dolt-darwin-arm64.tar.gz": "50c9d7e3be0a322f3e53047c6c5f61a944c599f4c90e18c5d1474fbd769e3f7f",
   "https://github.com/dolthub/dolt/releases/download/v2.7.9/dolt-linux-amd64.tar.gz": "f0967dfa540c029ccb0d38adc8f27ef2048abd8e33576c1ab8ea57961f57e08f",
   "https://github.com/dolthub/dolt/releases/download/v2.7.9/dolt-linux-arm64.tar.gz": "193585c3abb28ae8385bfb4efef0110867f81eec5b353a4f55a50684648c3f7e",
+  "https://github.com/dolthub/dolt/releases/download/v2.8.0/dolt-darwin-amd64.tar.gz": "101748ea3fe8197f92fa3e9cc9cf9810d78c1ebb24ab423b4b017cdc4f05163c",
+  "https://github.com/dolthub/dolt/releases/download/v2.8.0/dolt-linux-arm64.tar.gz": "d9c5e05565516cf0ba6d7189d7808b9cb390390ae78d4b9519a692dcf8d042fb",
+  "https://github.com/dolthub/dolt/releases/download/v2.8.0/dolt-linux-amd64.tar.gz": "7114cbaca2e6cfbb55125e02107063848efd126e4ce680fdbd5313171290215f",
+  "https://github.com/dolthub/dolt/releases/download/v2.8.0/dolt-darwin-arm64.tar.gz": "e85f2a2015deb49c20150dc0ecbcafe337b0281c400dc4b17262088c61dfdfe1",
 }
