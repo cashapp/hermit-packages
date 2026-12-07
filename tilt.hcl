@@ -35,7 +35,7 @@ version "0.23.2" "0.23.4" "0.23.5" "0.23.6" "0.23.7" "0.23.8" "0.23.9" "0.24.0"
         "0.33.16" "0.33.17" "0.33.18" "0.33.19" "0.33.20" "0.33.21" "0.33.22" "0.34.0" "0.34.1"
         "0.34.2" "0.34.3" "0.34.4" "0.34.5" "0.35.0" "0.35.1" "0.35.2" "0.36.0" "0.36.1"
         "0.36.3" "0.37.0" "0.37.1" "0.37.2" "0.37.3" "0.37.4" "0.37.5" "0.37.6" "0.37.7"
-        "0.37.8" "0.37.9" {
+        "0.37.8" "0.37.9" "0.38.0" {
   auto-version {
     github-release = "tilt-dev/tilt"
   }
@@ -357,4 +357,7 @@ sha256sums = {
   "https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.mac.x86_64.tar.gz": "e8d6a3bddf0118fa1d46e1090608762d07b33cb0dab8578b17bf001979172ced",
   "https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.linux.x86_64.tar.gz": "e70bb856b8e1cddb249b1e4231c1b1edca1f78167415effbdc9a1e893b6b9a19",
   "https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.mac.arm64.tar.gz": "b3a3ad44f6c2d92abb49191a2e0dfa16dd1d84a367c97d83074e46af347a0426",
+  "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.x86_64.tar.gz": "678bb3fbe9fe4ce6a62f67fd7c560cdc661b324a72e82cfd57e2e9b20ff03261",
+  "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.mac.x86_64.tar.gz": "e27349c32b302988245bf3ab75682566cd1cd51eaa6b2dd507220040e30be1ca",
+  "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.mac.arm64.tar.gz": "593af4077e82f6bebdce0a4ab2aef6b809f1c4103993b6b0bd561b013be6b7e3",
 }
