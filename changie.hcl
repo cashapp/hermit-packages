@@ -3,7 +3,8 @@ binaries = ["changie"]
 test = "changie --version"
 
 version "1.16.1" "1.17.0" "1.18.0" "1.19.0" "1.19.1" "1.20.1" "1.21.0" "1.21.1"
-        "1.22.0" "1.22.1" "1.23.0" "1.24.0" "1.24.2" "1.25.0" "1.25.1" "1.25.2" "1.26.0" {
+        "1.22.0" "1.22.1" "1.23.0" "1.24.0" "1.24.2" "1.25.0" "1.25.1" "1.25.2" "1.26.0"
+        "1.27.0" {
   auto-version {
     github-release = "miniscruff/changie"
   }
@@ -88,4 +89,8 @@ sha256sums = {
   "https://github.com/miniscruff/changie/releases/download/v1.26.0/changie_1.26.0_linux_arm64.tar.gz": "ec1e542014b5134f1cf86b3a12e86d566ab5ec9bd3901bf66f42a09cd9865b6e",
   "https://github.com/miniscruff/changie/releases/download/v1.26.0/changie_1.26.0_linux_amd64.tar.gz": "eab168c8287a6e91912e1c02e5260911232d945bfd3c89d8a0e1ace6bb7b6161",
   "https://github.com/miniscruff/changie/releases/download/v1.26.0/changie_1.26.0_darwin_amd64.tar.gz": "9a1a4dc8a6901ccd9724b3b9b5ec1354e5038b1b1aa4dceef65976f6462ac7d2",
+  "https://github.com/miniscruff/changie/releases/download/v1.27.0/changie_1.27.0_linux_amd64.tar.gz": "c913a4147606a1a4e692ae232b99af5b8c539416f5110d7e94cff431d0b3d685",
+  "https://github.com/miniscruff/changie/releases/download/v1.27.0/changie_1.27.0_darwin_arm64.tar.gz": "4cda4f60b7b84266ee746fdb3cf57979340d48ccbf29c41bc2c0843431135ec0",
+  "https://github.com/miniscruff/changie/releases/download/v1.27.0/changie_1.27.0_darwin_amd64.tar.gz": "b2ccd31fa71c61e85b84ef2a27b67f4faf206fbc5c6df137512835459498f795",
+  "https://github.com/miniscruff/changie/releases/download/v1.27.0/changie_1.27.0_linux_arm64.tar.gz": "e736a97c92c387d84761c7595e19589c487dd655a15f68d4ff88b803c13ef33e",
 }

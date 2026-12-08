@@ -19,7 +19,7 @@ platform "linux" {
 }
 
 version "0.58.7" "0.59.1" "0.60.1" "0.61.0" "0.61.1" "0.62.0" "0.62.1" "0.63.0"
-        "0.63.1" "0.64.0" "0.64.1" "0.64.3" "0.64.4" "0.64.5" "0.64.6" "0.64.7" {
+        "0.63.1" "0.64.0" "0.64.1" "0.64.3" "0.64.4" "0.64.5" "0.64.6" "0.64.7" "0.64.8" {
   auto-version {
     github-release = "nicklockwood/SwiftFormat"
   }
@@ -58,4 +58,6 @@ sha256sums = {
   "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.6/swiftformat.zip": "70e6b2057647fb1c54d620ebbb6649274de56534c57f91f67461a129ebaaba3e",
   "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.7/swiftformat_linux.zip": "819aea026e1c630f46b234ed84481e56d9eb3cfe7024cd51b1af55169c8e13bb",
   "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.7/swiftformat.zip": "e82e224325cbd3403fc7b68caf6c917926dc106de3af875fca4b87e3c4634038",
+  "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.8/swiftformat.zip": "0e72c4bbd35c795723fcb1d9baf672eecac1a9569fed1bd8afc2f79f0c0ce67b",
+  "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.8/swiftformat_linux.zip": "948ceac1e546861725c884027d67af936ceeea0e28ef52d269893e625559ce32",
 }

@@ -14,7 +14,7 @@ platform "linux" {
 version "1.27.1" "1.28.0" "1.29.0" "1.29.1" "1.29.2" "1.30.0" "1.30.1" "1.30.2"
         "1.31.0" "1.32.0" "1.32.1" "1.32.2" "1.33.0" "1.33.1" "1.33.2" "1.33.3" "1.33.4"
         "1.34.0" "1.34.1" "1.34.2" "1.34.3" "1.34.4" "1.35.0" "1.36.0" "1.36.1" "1.36.2"
-        "1.36.3" "1.36.4" "1.36.5" "1.37.0" "1.38.0" {
+        "1.36.3" "1.36.4" "1.36.5" "1.37.0" "1.38.0" "1.39.0" {
   auto-version {
     github-release = "tidwall/tile38"
   }
@@ -114,4 +114,7 @@ sha256sums = {
   "https://github.com/tidwall/tile38/releases/download/1.38.0/tile38-1.38.0-linux-arm64.tar.gz": "ccc76b04aad6fce3b121936b7c4f767724ee95ae6cfd70e6e0541cc65a391cdc",
   "https://github.com/tidwall/tile38/releases/download/1.38.0/tile38-1.38.0-darwin-amd64.zip": "2d888c0e8cda85c1e5d51b38c89ed958c501014aece3a529a644aa1577796ce7",
   "https://github.com/tidwall/tile38/releases/download/1.38.0/tile38-1.38.0-linux-amd64.tar.gz": "1cbca2c7c11adc045908e8b47f33731e268b08eb9a1b5af829d438743f1fad40",
+  "https://github.com/tidwall/tile38/releases/download/1.39.0/tile38-1.39.0-linux-amd64.tar.gz": "d20619f396a4d0cabb2bb32709c6a9e627e3e01ffa96fb859e2e06b874731e61",
+  "https://github.com/tidwall/tile38/releases/download/1.39.0/tile38-1.39.0-linux-arm64.tar.gz": "3f2016ab69349dadda6d3aa9ee235bf45e8e494822dee834320b5fd87552e515",
+  "https://github.com/tidwall/tile38/releases/download/1.39.0/tile38-1.39.0-darwin-amd64.zip": "fc05d081cc7f85244b650205bc9260e70033fb82c1fcc3a3244e6834364175dc",
 }

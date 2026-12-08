@@ -23,7 +23,7 @@ version "3.6.0" "3.6.1" "3.6.2" "3.6.3" "3.7.0" "3.7.1" "3.7.2" "3.8.0" "3.8.1" 
         "3.15.2" "3.15.3" "3.15.4" "3.16.0" "3.16.1" "3.16.2" "3.16.3" "3.16.4" "3.17.0"
         "3.17.1" "3.17.2" "3.17.3" "3.18.0" "3.18.1" "3.18.2" "3.18.3" "3.18.4" "3.18.5"
         "3.18.6" "3.19.0" "3.19.1" "4.0.0" "4.0.1" "4.0.2" "4.0.4" "4.0.5" "4.1.0" "4.1.1"
-        "4.1.3" "4.1.4" "4.2.0" "4.2.1" "4.2.2" "4.2.3" "4.2.4" "4.3.0" "4.3.1" "4.3.2" {
+        "4.1.3" "4.1.4" "4.2.0" "4.2.1" "4.2.2" "4.2.3" "4.2.4" "4.3.0" "4.3.1" "4.3.2" "4.3.3" {
   auto-version {
     github-release = "helm/helm"
   }
@@ -340,4 +340,8 @@ sha256sums = {
   "https://get.helm.sh/helm-v4.3.2-linux-arm64.tar.gz": "df31cb61680ef728f82c770e5280dd565617bee6b039d37e85c677288be4bbb0",
   "https://get.helm.sh/helm-v4.3.2-darwin-arm64.tar.gz": "6f3421de3a8cc2ac578c8cfb33b8edde290dde2871bc1bab12e24f2e5caeaa90",
   "https://get.helm.sh/helm-v4.3.2-linux-amd64.tar.gz": "d1c0278d46beab79582d7e50f5b3dc206944ba8e577cde618513fd07daa53983",
+  "https://get.helm.sh/helm-v4.3.3-darwin-amd64.tar.gz": "5507653dc84c6df03802241446486777b421737ea15cf16f5bc59db8b31244fe",
+  "https://get.helm.sh/helm-v4.3.3-darwin-arm64.tar.gz": "f9159afca8952e25e7fd4f9b74b07cb402b11a6c38c5366f930cfd2ef27f5462",
+  "https://get.helm.sh/helm-v4.3.3-linux-arm64.tar.gz": "4df87b2eb63600185b960efb3eb16524e4cc50a0165555943639fae4ca462637",
+  "https://get.helm.sh/helm-v4.3.3-linux-amd64.tar.gz": "6cdf79e68da335e67f615c89c9ff090ff4733dbfef5ee8fd5f93ffbdd7460656",
 }

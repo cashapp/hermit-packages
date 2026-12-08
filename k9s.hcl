@@ -25,7 +25,7 @@ version "0.27.0" "0.27.2" "0.27.3" "0.27.4" "0.28.0" "0.28.1" "0.28.2" "0.29.1"
         "0.32.5" "0.32.6" "0.32.7" "0.40.0" "0.40.1" "0.40.2" "0.40.3" "0.40.5" "0.40.8"
         "0.40.9" "0.40.10" "0.50.0" "0.50.2" "0.50.3" "0.50.4" "0.50.5" "0.50.6" "0.50.7"
         "0.50.8" "0.50.9" "0.50.10" "0.50.11" "0.50.12" "0.50.13" "0.50.14" "0.50.15"
-        "0.50.16" "0.50.18" "0.51.0" {
+        "0.50.16" "0.50.18" "0.51.0" "0.60.0" {
   auto-version {
     github-release = "derailed/k9s"
   }
@@ -344,4 +344,8 @@ sha256sums = {
   "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_darwin_amd64.tar.gz": "7e8802c57c45a0cd389e8fc38472243fe4cf48d8ad5957e189ce370e19e5eda0",
   "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_linux_amd64.tar.gz": "c3752ad51a5a4015a113819c4eeb6e55a4d0e4b8e652494797532f6fc8161dd7",
   "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_linux_arm64.tar.gz": "3ee05c82e5f9198928a4e86133608ba6a2c10a2244d6a7789e820f78319d640c",
+  "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_linux_amd64.tar.gz": "5a85507b091a02d5891c90c2265d94f3ceb87b37bd9104f463fb919e7d71c53d",
+  "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_linux_arm64.tar.gz": "02f77292730706f30448a7ed30024558505b889a8d04d0a33fbb89ee9a1d3acc",
+  "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_darwin_amd64.tar.gz": "2bce2cb1104d65a6d20ad96c336183b2d4f5f94664c751f5f95d946f650f4140",
+  "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_darwin_arm64.tar.gz": "5a4c07e8c3192791ff0a84b1a61741ae3991830bf01b5d4753d0427af147a3ed",
 }

@@ -16,7 +16,7 @@ version "0.2.17" "0.2.18" "0.2.19" "0.2.20" "0.2.21" "0.2.22" "0.2.23" "0.2.24"
         "0.3.5" "0.3.6" "0.3.8" "0.3.9" "0.3.10" "0.3.11" "0.3.13" "0.4.0" "0.4.1" "0.4.3"
         "0.4.4" "0.4.5" "0.4.6" "0.4.8" "0.4.9" "0.4.10" "0.4.11" "0.4.12" "0.4.13" "0.4.14"
         "0.5.0" "0.5.2" "0.5.3" "0.5.4" "0.5.5" "0.5.7" "0.5.9" "0.5.10" "0.5.11" "0.5.12"
-        "0.6.0" {
+        "0.6.0" "0.6.1" {
   auto-version {
     github-release = "j178/prek"
   }
@@ -219,4 +219,8 @@ sha256sums = {
   "https://github.com/j178/prek/releases/download/v0.6.0/prek-aarch64-unknown-linux-gnu.tar.gz": "892aa5b6ef288c82f5831a9433accdf936905a3aab51cd8302992b9cf7adc675",
   "https://github.com/j178/prek/releases/download/v0.6.0/prek-x86_64-unknown-linux-gnu.tar.gz": "90306caeeb22da633a36fc4c4d9a1f7eda1fe52fc3f980c6697533ed608ec5b5",
   "https://github.com/j178/prek/releases/download/v0.6.0/prek-aarch64-apple-darwin.tar.gz": "98c73ff610694fa979cce21e6d388f784109524644a6ba3f939dd7e20972d81f",
+  "https://github.com/j178/prek/releases/download/v0.6.1/prek-x86_64-apple-darwin.tar.gz": "c33d0ed219970ee3eb1bd0c3ff62743bf60bec29018addaaabb97a4bc02b1dfa",
+  "https://github.com/j178/prek/releases/download/v0.6.1/prek-aarch64-apple-darwin.tar.gz": "eb5fbb30a3e66f0c574dc2aa2459151809a47c5263f9979f20a9a991036441e8",
+  "https://github.com/j178/prek/releases/download/v0.6.1/prek-aarch64-unknown-linux-gnu.tar.gz": "482ae200b8da48dc75ce96cc139b70e67e3a0f8e3112c6e242cc0681906497ec",
+  "https://github.com/j178/prek/releases/download/v0.6.1/prek-x86_64-unknown-linux-gnu.tar.gz": "4b227c3b6c6d0cba663971b1e0ad5a9c10eae0cc40bf5690778201e08be5c9b5",
 }
