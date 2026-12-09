@@ -21,7 +21,7 @@ version "0.45.0" "0.45.1" "0.46.0" "0.46.1" "0.46.2" "0.46.3" "0.47.0" "0.47.1"
         "0.47.2" "0.47.4" "0.47.5" "0.47.6" "0.48.0" "0.49.0" "0.49.1" "0.50.0" "0.50.1"
         "0.50.2" "0.51.0" "0.51.1" "0.52.0" "0.53.0" "0.53.1" "0.53.2" "0.54.0" "0.55.0"
         "0.55.1" "0.55.2" "0.56.0" "0.56.1" "0.57.0" "0.57.1" "0.57.4" "0.58.0" "0.60.1"
-        "0.61.1" "0.63.0" "0.64.0" "0.64.3" "0.65.0" "0.66.1" "0.66.2" {
+        "0.61.1" "0.63.0" "0.64.0" "0.64.3" "0.65.0" "0.66.1" "0.66.2" "0.66.3" {
   auto-version {
     github-release = "dprint/dprint"
   }
@@ -196,4 +196,8 @@ sha256sums = {
   "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-apple-darwin.zip": "e5da382d1aaa0485ef98aa8c12abe01fb83427b6db38d6a49e09d0fe9c7292a9",
   "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-aarch64-unknown-linux-gnu.zip": "72a5d3852aec6b0017f0cc67b10f397d104f312274dc26783bca501df77fb185",
   "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-aarch64-apple-darwin.zip": "40207235e18a3f23eb11a4c2b213d9febc0ee24aeefc5cea1363ff488e264a25",
+  "https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-apple-darwin.zip": "505fdfc552f8a86589767389ce147dfd8b4837b2b6ad43eafdbd0ea35875fcb6",
+  "https://github.com/dprint/dprint/releases/download/0.66.3/dprint-aarch64-apple-darwin.zip": "7a02f05da0df1604dafa796bf0ad59dc124d83a47721ccbb6841c9682925e34c",
+  "https://github.com/dprint/dprint/releases/download/0.66.3/dprint-aarch64-unknown-linux-gnu.zip": "434c0da674ecd9202e7cafc3058c19d31d60703eece6a25def5f57e6c6a0a4e8",
+  "https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-unknown-linux-gnu.zip": "37f4cbae7c51762ab373f0bf9629fa24238d163423640af8fbf9be9ef1c57ae0",
 }

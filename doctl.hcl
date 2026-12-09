@@ -19,7 +19,8 @@ version "1.84.1" "1.85.0" "1.86.0" "1.87.0" "1.88.0" "1.90.0" "1.91.0" "1.92.0"
         "1.152.0" "1.153.0" "1.154.0" "1.155.0" "1.157.0" "1.158.0" "1.159.0" "1.160.0"
         "1.160.1" "1.161.0" "1.162.0" "1.163.0" "1.164.0" "1.166.0" "1.167.0" "1.168.0"
         "1.175.0" "1.177.0" "1.178.0" "1.179.0" "1.181.0" "1.182.0" "1.185.0" "2.0.0" "2.0.1"
-        "2.1.0" "2.3.0" "2.4.0" "2.5.0" "2.6.0" "2.7.0" "2.8.0" "2.11.0" "2.12.2" "2.14.0" {
+        "2.1.0" "2.3.0" "2.4.0" "2.5.0" "2.6.0" "2.7.0" "2.8.0" "2.11.0" "2.12.2" "2.14.0"
+        "2.15.1" {
   auto-version {
     github-release = "digitalocean/doctl"
   }
@@ -462,4 +463,8 @@ sha256sums = {
   "https://github.com/digitalocean/doctl/releases/download/v2.14.0/doctl-2.14.0-darwin-arm64.tar.gz": "99923a04ad5d0725f5c676ef823427a781f219400c93cf6e1933a71801e1234c",
   "https://github.com/digitalocean/doctl/releases/download/v2.14.0/doctl-2.14.0-darwin-amd64.tar.gz": "df0d48d5b0f7db2e22319c2c346bed2d34d9fb11f35fe67711539b41a8ff0a34",
   "https://github.com/digitalocean/doctl/releases/download/v2.14.0/doctl-2.14.0-linux-arm64.tar.gz": "60672f3945a77f2ccffe8f5492a3f7b3d06755a6bfb6bf647951e6fad106bc2e",
+  "https://github.com/digitalocean/doctl/releases/download/v2.15.1/doctl-2.15.1-linux-amd64.tar.gz": "c8023f924af4835d9801377d95c4ce71ce01026031fc4367a6afcaa54f018a76",
+  "https://github.com/digitalocean/doctl/releases/download/v2.15.1/doctl-2.15.1-darwin-arm64.tar.gz": "15bb14232b0597f4a85fc8ef0020ebae2ed93fe9a35fb12eda06d7fe6871325f",
+  "https://github.com/digitalocean/doctl/releases/download/v2.15.1/doctl-2.15.1-darwin-amd64.tar.gz": "54ae6fdf015d28aeef93e7b9ed11492c8390436f03aab9f73a63db88d8214ec7",
+  "https://github.com/digitalocean/doctl/releases/download/v2.15.1/doctl-2.15.1-linux-arm64.tar.gz": "1031322b556764db420623303015cf1bf4d76149cf2d8570627918c396478785",
 }

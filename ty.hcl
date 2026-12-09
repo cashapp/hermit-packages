@@ -21,7 +21,7 @@ version "0.0.3" "0.0.4" "0.0.5" "0.0.6" "0.0.7" "0.0.8" "0.0.9" "0.0.10" "0.0.11
         "0.0.72" "0.0.73" "0.0.74" "0.0.75" "0.0.78" "0.0.80" "0.0.81" "0.0.82" "0.0.83"
         "0.0.84" "0.0.85" "0.0.87" "0.0.88" "0.0.89" "0.0.90" "0.0.91" "0.0.93" "0.0.95"
         "0.0.96" "0.0.97" "0.0.99" "0.0.101" "0.0.104" "0.0.105" "0.0.107" "0.0.108" "0.0.109"
-        "0.0.112" "0.0.113" "0.0.115" "1.0.0" "1.1.0" "1.2.0" {
+        "0.0.112" "0.0.113" "0.0.115" "1.0.0" "1.1.0" "1.2.0" "1.3.0" {
   auto-version {
     github-release = "astral-sh/ty"
   }
@@ -412,4 +412,8 @@ sha256sums = {
   "https://github.com/astral-sh/ty/releases/download/1.2.0/ty-x86_64-unknown-linux-gnu.tar.gz": "0a87791fed72d42e92779072b89538cfe512cd0157c7078ca5dad9594fbcbe13",
   "https://github.com/astral-sh/ty/releases/download/1.2.0/ty-aarch64-apple-darwin.tar.gz": "69872f78b5d4ec7c3dfe081108f03c1aeb3e53ca4f2a8c5225c2bc75d1eabf87",
   "https://github.com/astral-sh/ty/releases/download/1.2.0/ty-x86_64-apple-darwin.tar.gz": "25734908d4b673fc5ea3f838221cea272a604a1dc0aae8d5517a73b55bc67d26",
+  "https://github.com/astral-sh/ty/releases/download/1.3.0/ty-aarch64-unknown-linux-gnu.tar.gz": "e15c9a54dedf86faae94a324f1149489f7c7ee96a5ebd6d2f88a5ed1056ab0cc",
+  "https://github.com/astral-sh/ty/releases/download/1.3.0/ty-x86_64-apple-darwin.tar.gz": "57155186abc5128c9f026dc754a25a7960b3d4aaa3486d2dbe030c84e4d1f5d0",
+  "https://github.com/astral-sh/ty/releases/download/1.3.0/ty-x86_64-unknown-linux-gnu.tar.gz": "34f62e8e200cbfd73b360b5ac499b6607afc3295e0edb451578f22161f5ef26e",
+  "https://github.com/astral-sh/ty/releases/download/1.3.0/ty-aarch64-apple-darwin.tar.gz": "19aa0440f0c143d710f49f9eaed76c2c595c91022f56f8322ef4906bea30dee1",
 }

@@ -5,7 +5,7 @@ test = "exiftool -ver"
 strip = 1
 source = "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-${version}.tar.gz"
 
-version "13.59" "13.60" "13.61" "13.62" "13.63" "13.64" "13.65" "13.66" {
+version "13.59" "13.60" "13.61" "13.62" "13.63" "13.64" "13.65" "13.66" "13.67" {
   auto-version {
     html {
       url = "https://exiftool.org/"
@@ -23,4 +23,5 @@ sha256sums = {
   "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.64.tar.gz": "dcb9f6be1f6705ee826a92d1522e3fec1d0b3749cdc061b03c46873d5fe204fc",
   "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.65.tar.gz": "bf3b7b3ab7da81a22245f53b77929cddcb1c5d22aeb9d77bb55905e265338b01",
   "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.66.tar.gz": "be9c8de50a16c122b19737d3793db9c4b8846aaaa6443f75ad358e3b405e3acc",
+  "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.67.tar.gz": "ba74e26326d4db376c06a3496db4f53bf28d99e17c8209bcc10c1431d5901437",
 }

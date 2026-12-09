@@ -43,7 +43,7 @@ version "1.5.1" "1.5.2" "1.8.0" "1.10.0" "1.11.1" "1.12.0" "1.18.1" "1.19.0" "1.
   }
 }
 
-version "2.0.0" "2.0.1" "2.0.2" {
+version "2.0.0" "2.0.1" "2.0.2" "2.1.0" {
   auto-version {
     github-release = "connectrpc/connect-go"
   }
@@ -110,4 +110,8 @@ sha256sums = {
   "https://github.com/connectrpc/connect-go/releases/download/v2.0.2/protoc-gen-connect-go-v2.0.2-Linux-x86_64.tar.gz": "634e69b58b0239276244647df3230cda15fc98af8b780c9638f59479d8b7f57d",
   "https://github.com/connectrpc/connect-go/releases/download/v2.0.2/protoc-gen-connect-go-v2.0.2-Linux-aarch64.tar.gz": "92bedab6eacb9c1c1a79cdb824bf08023c86ee176ac53e35067a9db769bbf370",
   "https://github.com/connectrpc/connect-go/releases/download/v2.0.1/protoc-gen-connect-go-v2.0.1-Darwin-arm64.tar.gz": "0ad1d58b1c8097cc6d38e91dee8a724f356f014dce96107d52bc75ed7234755e",
+  "https://github.com/connectrpc/connect-go/releases/download/v2.1.0/protoc-gen-connect-go-v2.1.0-Darwin-x86_64.tar.gz": "73fa4cd16bb5b2b262fc32450834ddcd042a498a17538a0bc9e807891dcd5f24",
+  "https://github.com/connectrpc/connect-go/releases/download/v2.1.0/protoc-gen-connect-go-v2.1.0-Linux-aarch64.tar.gz": "06cc32e96cdc08ccdc49cf37b18ca260995be107379d573f8fb36415a0816a5e",
+  "https://github.com/connectrpc/connect-go/releases/download/v2.1.0/protoc-gen-connect-go-v2.1.0-Linux-x86_64.tar.gz": "bfa74d61d37e7575a728ea7d879e3580d4fc79a5d141b1c7218e1de083e4edd9",
+  "https://github.com/connectrpc/connect-go/releases/download/v2.1.0/protoc-gen-connect-go-v2.1.0-Darwin-arm64.tar.gz": "9d876d168c82b6d2127a0d32ecddc3c7fcfc0b0f4fc691623fe84cefbe32c1cd",
 }
