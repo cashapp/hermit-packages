@@ -19,7 +19,7 @@ version "22.1" "22.2" "22.3" "22.4" "23.0" "22.5" "23.1" "23.2" "23.3" "23.4" "2
         "27.2" "25.4" "27.3" "27.4" "28.0" "28.1" "28.2" "28.3" "29.0" "29.1" "29.2" "29.3"
         "25.6" "30.0" "30.1" "29.4" "30.2" "25.7" "31.0" "25.8" "31.1" "32.0" "32.1" "33.0"
         "33.1" "33.2" "33.3" "33.4" "33.5" "29.6" "34.0" "33.6" "34.1" "25.9" "35.0" "35.1"
-        "36.0" "36.1" "36.2" {
+        "36.0" "36.1" "36.2" "37.0" {
   auto-version {
     github-release = "protocolbuffers/protobuf"
     version-pattern = "v(\\d+\\.\\d+)$"
@@ -287,4 +287,7 @@ sha256sums = {
   "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-linux-x86_64.zip": "121f6c7afe1d4d0e3ea6aab9432038599250134cbf4474cb1167d2c7decd4278",
   "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-osx-universal_binary.zip": "83d0dc80672f53486f54299bca6177159f9cad1fd54d4d3143eeea53c4423e1b",
   "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-linux-aarch_64.zip": "8b8f18bd2b30346efbc698dd5a73dd7c805f3ef8380f6dfc95c768f3f1852f6a",
+  "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-universal_binary.zip": "98cdf5b2aabb6f02648b21e2940faca114997da183c758411000654990d60fce",
+  "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-x86_64.zip": "afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88",
+  "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-aarch_64.zip": "65c266336ad9eaa4ba9eea385ba33f226286dedb04f299bc428f359bafa78460",
 }

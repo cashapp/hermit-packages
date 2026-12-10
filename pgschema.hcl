@@ -22,7 +22,7 @@ on "unpack" {
 
 version "1.5.1" "1.6.0" "1.6.1" "1.6.2" "1.7.0" "1.7.1" "1.7.2" "1.7.3" "1.7.4" "1.8.0"
         "1.9.0" "1.10.0" "1.11.0" "1.11.1" "1.12.0" "1.12.1" "1.12.2" "1.12.3" "1.12.4"
-        "1.12.5" "1.13.0" "1.13.1" "1.13.3" "1.13.4" "1.14.0" "1.14.1" "1.15.0" {
+        "1.12.5" "1.13.0" "1.13.1" "1.13.3" "1.13.4" "1.14.0" "1.14.1" "1.15.0" "2.0.1" {
   auto-version {
     github-release = "pgschema/pgschema"
   }
@@ -142,4 +142,8 @@ sha256sums = {
   "https://github.com/pgschema/pgschema/releases/download/v1.15.0/pgschema-1.15.0-darwin-arm64": "00561da57be0f185b1ea67b2328db233a394ed172478998db7dfd65b8400c07f",
   "https://github.com/pgschema/pgschema/releases/download/v1.15.0/pgschema-1.15.0-linux-arm64": "b9372db102c048e65f56ffe3294b2a6d8fab197db58a963da2d6fa659085e599",
   "https://github.com/pgschema/pgschema/releases/download/v1.15.0/pgschema-1.15.0-linux-amd64": "51a5315cf8f27ab8bc3379aa29f0a8eed1aa73b8fa7e1f4fb1f1e303bc6481bb",
+  "https://github.com/pgschema/pgschema/releases/download/v2.0.1/pgschema-2.0.1-darwin-amd64": "2bee2e3ac48c4bcce0d7c4791954e2b7abede5ef378c800d485a815401b0e5ad",
+  "https://github.com/pgschema/pgschema/releases/download/v2.0.1/pgschema-2.0.1-darwin-arm64": "2e0e92324456dcc10beb4b6db71574173e1e549a9f1fa9e7e9ac64bd2024c7f2",
+  "https://github.com/pgschema/pgschema/releases/download/v2.0.1/pgschema-2.0.1-linux-arm64": "5fcf4c6a3fc9b6ec8ab3d9eb60f4c30943e034136f9a6acbaa32b5dffd5b9d4c",
+  "https://github.com/pgschema/pgschema/releases/download/v2.0.1/pgschema-2.0.1-linux-amd64": "de5999f118e9b504b38d4edf0185b889865d406ac6594128ade0c08b94fec2ea",
 }

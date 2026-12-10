@@ -13,7 +13,7 @@ on "unpack" {
 version "1.2.0" "1.2.1" "1.3.0" "1.3.1" "1.3.2" "1.3.3" "1.4.0" "1.5.0" "1.6.0" "1.6.1"
         "2.0.0" "2.0.1" "2.1.0" "2.1.1" "2.1.2" "2.1.3" "2.2.0" "2.3.0" "2.3.2" "2.4.0" "2.5.0"
         "2.5.1" "2.6.0" "2.7.0" "2.8.0" "2.8.1" "2.9.0" "2.10.0" "2.11.0" "3.0.0" "3.1.0"
-        "3.3.0" "3.4.1" "3.4.2" "3.5.0" "3.6.0" "3.6.1" "3.7.0" {
+        "3.3.0" "3.4.1" "3.4.2" "3.5.0" "3.6.0" "3.6.1" "3.7.0" "3.8.1" {
   auto-version {
     github-release = "buildkite/test-engine-client"
   }
@@ -172,4 +172,8 @@ sha256sums = {
   "https://github.com/buildkite/test-engine-client/releases/download/v3.7.0/bktec_3.7.0_darwin_arm64": "d663e9fe83d0be9fa7647d6c882df0cacf03ba1dacf32f573976e15d203af1cf",
   "https://github.com/buildkite/test-engine-client/releases/download/v3.7.0/bktec_3.7.0_linux_arm64": "6854bbdd55b5f7f00095459918647cde74d0d19c3c3d0e5a9924414fe1f0820f",
   "https://github.com/buildkite/test-engine-client/releases/download/v3.7.0/bktec_3.7.0_linux_amd64": "a2027f13ce03aa283f6f8564c90a6044242f0828b9786e6f2a036d93f40a9aa3",
+  "https://github.com/buildkite/test-engine-client/releases/download/v3.8.1/bktec_3.8.1_darwin_amd64": "d5da1f5f8e95c733c2318a57520bbf99e75cec5433a31bfc7df83f23222e6199",
+  "https://github.com/buildkite/test-engine-client/releases/download/v3.8.1/bktec_3.8.1_linux_amd64": "8c9a564f58327d66d62b18585005273bc6308dcb9a467565cd626985369df675",
+  "https://github.com/buildkite/test-engine-client/releases/download/v3.8.1/bktec_3.8.1_darwin_arm64": "73d61660b716fb8439bca22bdb39c2ebd4e699ffd43bd71ab2020a5ddffd97d9",
+  "https://github.com/buildkite/test-engine-client/releases/download/v3.8.1/bktec_3.8.1_linux_arm64": "3a19af9bb10ec3fd302541bfc82d276782dc42862cb94849e86a41d86cfb4fe1",
 }

@@ -4,7 +4,8 @@ binaries = ["summon"]
 source = "https://github.com/cyberark/summon/releases/download/v${version}/summon-${os}-${arch}.tar.gz"
 
 version "0.9.3" "0.9.4" "0.9.5" "0.9.6" "0.10.0" "0.10.1" "0.10.2" "0.10.3" "0.10.4"
-        "0.10.5" "0.10.6" "0.10.7" "0.10.8" "0.10.9" "0.10.10" "0.11.0" "0.13.1" "0.14.0" {
+        "0.10.5" "0.10.6" "0.10.7" "0.10.8" "0.10.9" "0.10.10" "0.11.0" "0.13.1" "0.14.0"
+        "0.14.1" {
   auto-version {
     github-release = "cyberark/summon"
   }
@@ -79,4 +80,8 @@ sha256sums = {
   "https://github.com/cyberark/summon/releases/download/v0.14.0/summon-linux-arm64.tar.gz": "197fb1a0dc7c821adb767d5acbf82d904bbbeaa92b4ac3d327185bd4f39f1453",
   "https://github.com/cyberark/summon/releases/download/v0.14.0/summon-linux-amd64.tar.gz": "fd02c69e37df333124c044a9f233c82f4dcb3551db8587c063cfe94c707cd323",
   "https://github.com/cyberark/summon/releases/download/v0.14.0/summon-darwin-amd64.tar.gz": "52825548dd2f91d3414adaf72c4eadb78c8e7a5eda41d662093f72cbf8599369",
+  "https://github.com/cyberark/summon/releases/download/v0.14.1/summon-linux-amd64.tar.gz": "6d9584745c8299ebfd3c149ff2a186f849d23c031e8d88bbde54bea6192a7b23",
+  "https://github.com/cyberark/summon/releases/download/v0.14.1/summon-linux-arm64.tar.gz": "65d25904cddc427d3e07f5c0b08aa2d7d314fcaba28b143014570f6592924a44",
+  "https://github.com/cyberark/summon/releases/download/v0.14.1/summon-darwin-arm64.tar.gz": "11785a37ebf271722cd92f5f695a27be988f0295ed5097395ec324f0294c84c7",
+  "https://github.com/cyberark/summon/releases/download/v0.14.1/summon-darwin-amd64.tar.gz": "821fdb565914eff6b32cf30e5dfb007b62d0e5c691a352f742cfa529fc746e94",
 }

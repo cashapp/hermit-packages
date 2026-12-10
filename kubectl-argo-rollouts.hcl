@@ -12,7 +12,7 @@ on "unpack" {
 }
 
 version "1.7.2" "1.7.1" "1.8.0" "1.8.1" "1.8.2" "1.8.3" "1.8.4" "1.9.0" "1.9.1"
-        "1.10.0" "1.10.1" "1.10.2" {
+        "1.10.0" "1.10.1" "1.10.2" "1.11.0" {
   auto-version {
     github-release = "argoproj/argo-rollouts"
   }
@@ -67,4 +67,8 @@ sha256sums = {
   "https://github.com/argoproj/argo-rollouts/releases/download/v1.10.2/kubectl-argo-rollouts-linux-arm64": "b2d414abbdde815f2985c26f58c8461c7949b253e4c23a83737817af34b3be70",
   "https://github.com/argoproj/argo-rollouts/releases/download/v1.10.2/kubectl-argo-rollouts-linux-amd64": "355d62379d787a778f92903ce0b2fc1c1f4999d790d829370b6f1854a55f1cf9",
   "https://github.com/argoproj/argo-rollouts/releases/download/v1.10.2/kubectl-argo-rollouts-darwin-amd64": "9778c10ca7a50b37ae5228697d8353cebe5ca35d936bbc88e734e78cf2fc6f05",
+  "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/kubectl-argo-rollouts-linux-arm64": "e8eabd941bf3322368b94421afcfbedd4a1ea54330e242759a5d0ecc60892d7a",
+  "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/kubectl-argo-rollouts-linux-amd64": "92df089d553c103842471212928b4f041619f0e6efbe86ebdf3f53298b6f41c6",
+  "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/kubectl-argo-rollouts-darwin-arm64": "2236936c9ea0fd2137eb904c97ad6756815b25b6f6c13244935fd04179f86df6",
+  "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/kubectl-argo-rollouts-darwin-amd64": "b3ae6b20e854c74c4f28c36f50c749641e1cf8251a72fb643565b01df2170f4d",
 }

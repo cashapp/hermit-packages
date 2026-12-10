@@ -17,7 +17,7 @@ version "1.7.0" "1.7.1" "1.7.2" "1.7.3" "1.7.4" "1.7.5" "1.7.6" "1.7.7" "1.8.0" 
         "1.11.2" "1.11.3" "1.11.5" "1.10.8" "1.11.6" "1.12.0" "1.12.1" "1.12.2" "1.12.3"
         "1.12.4" "1.12.5" "1.12.6" "1.12.7" "1.13.0" "1.13.2" "1.13.3" "1.13.4" "1.13.5"
         "1.13.6" "1.13.7" "1.13.8" "1.13.9" "1.14.0" "1.12.12" "1.14.1" "1.14.2" "1.14.3"
-        "1.14.4" "1.14.5" "1.14.6" "1.14.7" {
+        "1.14.4" "1.14.5" "1.14.6" "1.14.7" "1.14.8" {
   auto-version {
     github-release = "siderolabs/talos"
   }
@@ -264,4 +264,8 @@ sha256sums = {
   "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-amd64": "823deb86e20d79f08d000b266e63e4bffc772ee80364ce405bad5659bcacfb18",
   "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-darwin-amd64": "a3e375d001ea04e9b4161eb9976ab14abd4e77957e9b6d33e894a41a7c6152eb",
   "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-arm64": "b5537c9e59ab60c763bee9ab476bf936ecd400799ff670e1f1e8e19182f8233a",
+  "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-darwin-amd64": "45f25aa82328709acdc8e7533bce798a978dc3bcc04776a42f1662fedb33f983",
+  "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-arm64": "8ccbb38dce92262f72f1f520b19c64c1f74cae9f21e3419f86aaf170cb0083b0",
+  "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-amd64": "cb13f4841d9c41763bf5e95a8a069bfac5d5e914bb99d4d0f3d53ce3b63a7ece",
+  "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-darwin-arm64": "36d7d40bed75ce03e9a8e78b782b7d56b75d819fe2fe27447388149e4ab83c84",
 }

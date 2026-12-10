@@ -37,7 +37,7 @@ version "2.31.0" "2.32.0" "2.33.0" "2.33.1" "2.34.0" "2.35.0" "2.35.1" "2.35.2"
         "2.35.3" "2.36.1" "2.37.0" "2.37.1" "2.38.0" "2.39.0" "2.40.0" "2.41.0" "2.41.1"
         "2.41.2" "2.41.3" "2.42.0" "2.42.1" "2.43.0" "2.43.1" "2.43.2" "2.43.3" "2.43.4"
         "2.44.0" "2.44.1" "2.44.2" "2.45.0" "2.45.1" "2.45.2" "2.46.0" "2.46.1" "2.46.3"
-        "2.47.0" "2.48.0" "2.49.0" {
+        "2.47.0" "2.48.0" "2.49.0" "2.49.1" {
   auto-version {
     github-release = "goreleaser/nfpm"
   }
@@ -196,4 +196,8 @@ sha256sums = {
   "https://github.com/goreleaser/nfpm/releases/download/v2.49.0/nfpm_2.49.0_Linux_arm64.tar.gz": "d4eee71839e92c68cbd3b101640bad32d2856fc551acae0635be9118e48c9d9c",
   "https://github.com/goreleaser/nfpm/releases/download/v2.49.0/nfpm_2.49.0_Darwin_x86_64.tar.gz": "182ba6c5ded85c87bf276dd80c0ecfd8a2f8b25f7db6ac5fb999557c5b4258ce",
   "https://github.com/goreleaser/nfpm/releases/download/v2.49.0/nfpm_2.49.0_Linux_x86_64.tar.gz": "2afaa5ffb5e3493402e31e7c67a5a1fb42133e3f66fc315ca0051934125561c7",
+  "https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_arm64.tar.gz": "c28f963b7fca909f4cd26d2b3b0103bd091dcf528850e82bda9beb6ffd610a6d",
+  "https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Darwin_x86_64.tar.gz": "d5ebf60dbdd3a8b1687ce45dc9d7bafe0c8880952d2e8e9a1037adb2772bb46d",
+  "https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_x86_64.tar.gz": "381db5efc5b65219f14b91aae0493577191ac399d1108abd5d1387a6ff900dd6",
+  "https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Darwin_arm64.tar.gz": "107bf5a9119961be59ead1c4819a60b138dad096263fa40adfe46a03c20aa27a",
 }
