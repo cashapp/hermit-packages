@@ -28,7 +28,7 @@ version "1.16.1" "1.17.0" "1.18.0" "1.19.0" "1.20.0" "1.20.1" "1.21.0" "1.21.1"
         "1.26.1" "1.27.0" "1.27.1" "1.27.3" "2.0.0" "2.0.2" "2.1.0" "2.1.1" "2.1.2" "2.2.0"
         "2.3.1" "2.3.3" "2.3.4" "2.3.5" "2.3.6" "2.4.1" "2.5.0" "2.6.0" "2.7.0" "2.8.0" "2.8.1"
         "3.0.0" "3.1.1" "3.1.2" "3.1.4" "3.2.0" "3.2.1" "3.2.2" "3.2.3" "3.3.0" "3.3.1" "3.3.2"
-        "3.4.0" "3.4.1" "3.8.0" "3.8.1" "3.10.1" "3.11.0" "3.11.1" "3.11.2" {
+        "3.4.0" "3.4.1" "3.8.0" "3.8.1" "3.10.1" "3.11.0" "3.11.1" "3.11.2" "3.12.0" {
   auto-version {
     github-release = "TomWright/dasel"
   }
@@ -206,4 +206,7 @@ sha256sums = {
   "https://github.com/TomWright/dasel/releases/download/v3.11.2/dasel_linux_amd64": "5006ee3a4239ab6a3edb1bf5c932874d814f7c276117ca677352697a4f547799",
   "https://github.com/TomWright/dasel/releases/download/v3.11.2/dasel_linux_arm64": "df33920a792cd8ee5573cec3632a710cd2178d7bc4fc3892c6be78f35e7cbcc6",
   "https://github.com/TomWright/dasel/releases/download/v3.11.2/dasel_darwin_amd64": "25d46ae4aa84c8e898a1f3cb6315e5a0c7f4e2962835c5510102e56cfe1303a4",
+  "https://github.com/TomWright/dasel/releases/download/v3.12.0/dasel_linux_arm64": "d5d1e25bf8106fcc8c1b85e91739b085937da3302f52d555cefd355aeb60f209",
+  "https://github.com/TomWright/dasel/releases/download/v3.12.0/dasel_linux_amd64": "1d998f5e56b0adc4c954195537aaffcaea54e07eb33ce23129917af6f892005d",
+  "https://github.com/TomWright/dasel/releases/download/v3.12.0/dasel_darwin_amd64": "68b7794f427d4d3d5ea7b653b13c1f723c0d0598d313268994208bbd2f00075d",
 }

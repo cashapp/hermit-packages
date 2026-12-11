@@ -10,7 +10,7 @@ on "unpack" {
   }
 }
 
-version "6.4.0" "8.0.3" "8.2.0" "8.2.1" "8.5.1" "10.0.1" "10.1.0" "10.2.0" {
+version "6.4.0" "8.0.3" "8.2.0" "8.2.1" "8.5.1" "10.0.1" "10.1.0" "10.2.0" "10.3.0" {
   auto-version {
     github-release = "bazelbuild/buildtools"
   }
@@ -49,4 +49,8 @@ sha256sums = {
   "https://github.com/bazelbuild/buildtools/releases/download/v10.2.0/buildozer-darwin-amd64": "b569919f655931bae2e3e116597a5496c7539ed29adf8ac2c959bddbbad45b55",
   "https://github.com/bazelbuild/buildtools/releases/download/v10.2.0/buildozer-linux-amd64": "0cfa2633184880ad5139bad3133fdf1a11ce3b7d37ba3eae9a85374a613c4779",
   "https://github.com/bazelbuild/buildtools/releases/download/v10.2.0/buildozer-darwin-arm64": "373f1c6c35b41c294b3a473c569e7e99dbfbc71197d7c2a45fce5cea7134e858",
+  "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildozer-darwin-amd64": "0b5b76e2482cae9210802f4b81f0ffcbc265872a46791bd4454e525710ed5ef2",
+  "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildozer-linux-amd64": "6416c0ef84c22bfc13c53ef4d3f26af3340cee0d3d34c6a1fa6837222f5e70c4",
+  "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildozer-linux-arm64": "5b3d72a9056448a1de09fa5cd1c788eaaa5ff4287b26aee2604b5fb5665fd78b",
+  "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildozer-darwin-arm64": "ee09954b64d60a7fc489fc03127e692f9024f8a6802496cc623c9e5a5a0f4a65",
 }
