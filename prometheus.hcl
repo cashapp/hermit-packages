@@ -14,7 +14,7 @@ version "2.29.2" "2.30.0" "2.30.1" "2.30.2" "2.30.3" "2.31.0" "2.31.1" "2.32.1"
         "2.55.0" "2.55.1" "3.0.0" "3.0.1" "3.1.0" "3.2.0" "3.2.1" "3.3.0" "3.3.1" "3.4.0"
         "3.4.1" "3.4.2" "3.5.0" "3.6.0" "3.7.0" "3.7.1" "3.7.2" "3.7.3" "3.8.0" "3.8.1" "3.9.1"
         "3.10.0" "3.11.0" "3.11.1" "3.11.2" "3.11.3" "3.12.0" "3.13.0" "3.13.1" "3.13.2"
-        "3.14.0" "3.15.0" "3.15.1" "3.16.0" {
+        "3.14.0" "3.15.0" "3.15.1" "3.16.0" "3.17.0" {
   auto-version {
     github-release = "prometheus/prometheus"
   }
@@ -369,4 +369,8 @@ sha256sums = {
   "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.darwin-amd64.tar.gz": "998fb3301c1d77452bdfc481f61353e2e4a3b16c97a6b725c2b7beee5464c8c2",
   "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.darwin-arm64.tar.gz": "f7c71b553316f822bdd860a3ea527ebefb2f8e944e5b7dfd419ae2653cf3ba01",
   "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-amd64.tar.gz": "68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34",
+  "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.darwin-arm64.tar.gz": "9b104a44c145964e774e03a846a81a7021afc2647410a8d486119ca72e8523df",
+  "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.linux-amd64.tar.gz": "9a73a05033c76ccec9dba2285eabdd897d347186908fa79417356f915fdb9427",
+  "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.darwin-amd64.tar.gz": "4828ff9547ed628178fb21aa53f7325669cb131eeca77fda502e38b806578948",
+  "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.linux-arm64.tar.gz": "149efa3659ecb9b656f49ed1c3f6527e5d069730a0f7f54e072afa8f2377ae04",
 }

@@ -19,7 +19,8 @@ version "20.10.24" "23.0.6" "24.0.9" "25.0.5" "26.0.0" "26.0.1" "26.0.2" "26.1.0
         "29.0.2" "29.0.4" "29.1.0" "29.1.1" "29.1.2" "29.1.3" "29.1.4" "29.1.5" "29.2.0"
         "29.2.1" "29.3.0" "29.3.1" "29.4.0" "29.4.1" "29.4.2-2" "29.4.3" "29.5.0" "29.5.1"
         "29.5.2" "29.5.3" "29.6.0" "29.6.1" "29.6.2" "29.7.1" "29.7.2" "29.8.0" "29.8.1"
-        "29.8.2" "29.9.0" "29.9.1" "29.9.2" "29.9.3" "cli_29.10.0" "cli_29.10.1" {
+        "29.8.2" "29.9.0" "29.9.1" "29.9.2" "29.9.3" "cli_29.10.0" "cli_29.10.1"
+        "cli_29.10.2" {
   auto-version {
     version-pattern = "docker-([^\\s]+).tgz"
 
@@ -347,4 +348,8 @@ sha256sums = {
   "https://download.docker.com/mac/static/stable/aarch64/docker-cli_29.10.1.tgz": "16bb7878c5bf13dd8c25575bcb0328aec7781200e3442e15ddaa20c14f276be9",
   "https://download.docker.com/mac/static/stable/x86_64/docker-cli_29.10.1.tgz": "8d8858a06dd5acf89aec39b8dd6754cc657648a8f50263adfef0971df63ab925",
   "https://download.docker.com/linux/static/stable/aarch64/docker-cli_29.10.1.tgz": "866fd254309313bf714eb8116f8ea058ada51401d2d183e7670b00bef2f2d941",
+  "https://download.docker.com/linux/static/stable/x86_64/docker-cli_29.10.2.tgz": "dad5400a24569ff4c5e2c37365016d1e77923fbcd28889af17016c5789c529f4",
+  "https://download.docker.com/mac/static/stable/x86_64/docker-cli_29.10.2.tgz": "c22e2b06e490f85d75ebca197f8150ccd1c3477872a5c36abff7c91ae599f7a7",
+  "https://download.docker.com/linux/static/stable/aarch64/docker-cli_29.10.2.tgz": "c3d7cb4ea087a2259ff8f472a19d23ba09446a2f680ae0be8fa1ff6a5959e02b",
+  "https://download.docker.com/mac/static/stable/aarch64/docker-cli_29.10.2.tgz": "ea085271f99180b394de929d94f4962ee8d11c86bd18372ded0c5ae43f70ba72",
 }

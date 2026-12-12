@@ -17,7 +17,7 @@ version "1.31.0" "1.32.0" "1.33.0" "1.35.0" "1.35.1" "1.35.2" "1.36.0" "1.36.1"
         "2.6.1" "2.6.2" "2.6.3" "2.7.0" "2.7.1" "2.8.0" "2.9.0" "2.10.0" "2.10.1" "2.11.0"
         "2.11.1" "2.12.0" "2.13.0" "2.13.1" "2.13.2" "2.14.0" "2.14.1" "2.14.2" "2.15.0"
         "2.16.0" "2.16.1" "2.17.0" "2.17.1" "2.17.2" "2.17.3" "2.18.0" "2.18.1" "2.18.2"
-        "2.18.3" "2.19.0" "2.20.0" "2.21.0" "2.22.0" "2.23.0" "2.24.0" "2.25.0" {
+        "2.18.3" "2.19.0" "2.20.0" "2.21.0" "2.22.0" "2.23.0" "2.24.0" "2.25.0" "2.26.0" {
   auto-version {
     github-release = "GoogleContainerTools/skaffold"
   }
@@ -284,4 +284,8 @@ sha256sums = {
   "https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-darwin-amd64": "91facde91ba713328adb408be1949f538a5a5dcaee6a3b93725a2c5703bbbb5d",
   "https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-linux-amd64": "42b9e2e3246c19b78fcc53dd60cc7ded1da8704293886b909a2a02b9bef34d20",
   "https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-darwin-arm64": "9adda767c94806827bcb22f2f7a9077bbde6b481331e891f9a7191e2f225dd27",
+  "https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-linux-amd64": "29ddc9e660d7a244ed8e896391720c0c9ffb30c8a388df0714ff868f58597f8e",
+  "https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-darwin-amd64": "8d8143c2bc525e468e2746b865f157d1593d042c5a892f9f4a998969e6d95a66",
+  "https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-darwin-arm64": "b366eceeee29646c92949a5609461360cce25b6c1ec99e0a2100d38e2e4fb743",
+  "https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-linux-arm64": "3c5cef74dc734cef7571123d15dab354fa903616ef2af38f451165e885ad942d",
 }

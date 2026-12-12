@@ -9,7 +9,7 @@ version "0.8.5" "0.8.6" "0.9.2" "0.10.0" "0.9.3" "0.10.1" "0.2.0" "0.11.0" "0.11
         "0.11.2" "0.11.3" "1.0.0-beta.3" "1.0.1" "1.0.2" "1.0.3" "1.0.4" "1.1.0" "1.2.0"
         "1.3.0" "1.4.0" "1.4.1" "1.5.0" "1.6.0" "1.7.0" "1.7.1" "1.8.1" "1.9.0" "1.9.1" "2.0.0"
         "2.0.2" "2.1.0" "2.1.1" "2.2.0" "2.3.1" "2.3.2" "2.4.0" "2.5.0" "2.6.0" "3.0.2" "3.0.3"
-        "3.1.0" "3.2.0" {
+        "3.1.0" "3.2.0" "3.3.0" {
   auto-version {
     github-release = "hookdeck/hookdeck-cli"
   }
@@ -183,4 +183,8 @@ sha256sums = {
   "https://github.com/hookdeck/hookdeck-cli/releases/download/v3.2.0/hookdeck_3.2.0_linux_arm64.tar.gz": "ce31d4b580fdcb9804041309efc88c1ca94541a642d8e9c3599dee09355f81f2",
   "https://github.com/hookdeck/hookdeck-cli/releases/download/v3.2.0/hookdeck_3.2.0_linux_amd64.tar.gz": "97baef0b4446e9ef8ba7a8b179f681425656e5059c2b5a86ed067ffdb5f6be78",
   "https://github.com/hookdeck/hookdeck-cli/releases/download/v3.2.0/hookdeck_3.2.0_darwin_arm64.tar.gz": "0cc4e06cd163b3dd61f2de71ba3706c0befccc9006de7207620fcb6c11c01210",
+  "https://github.com/hookdeck/hookdeck-cli/releases/download/v3.3.0/hookdeck_3.3.0_linux_amd64.tar.gz": "ce4788d2a5d20a5781b7fc97a38e55578d6e8cde2a9117aae0b19a1506d3528f",
+  "https://github.com/hookdeck/hookdeck-cli/releases/download/v3.3.0/hookdeck_3.3.0_darwin_arm64.tar.gz": "08ab80a041a2f53cb52d8c4e7df280ecb9ead49edf53bd3fdd0d9ad071958e7a",
+  "https://github.com/hookdeck/hookdeck-cli/releases/download/v3.3.0/hookdeck_3.3.0_linux_arm64.tar.gz": "daa427aef5187b3bdcb3d4d6d738ff397b818164bbf761058bf6be856f16523c",
+  "https://github.com/hookdeck/hookdeck-cli/releases/download/v3.3.0/hookdeck_3.3.0_darwin_amd64.tar.gz": "d18f93fd621f725a64131ac9e30fd65b086eda3884621c315da1128961105bd4",
 }
