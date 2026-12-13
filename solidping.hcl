@@ -14,7 +14,7 @@ on "unpack" {
 
 version "0.38.3" "0.41.0" "0.42.0" "0.43.0" "0.44.1" "0.44.3" "0.47.0" "0.49.2"
         "0.50.2" "0.51.0" "0.52.0" "0.53.0" "0.54.1" "0.56.0" "0.58.0" "0.60.0" "0.62.0"
-        "0.64.0" "0.65.0" "0.66.0" "0.67.1" {
+        "0.64.0" "0.65.0" "0.66.0" "0.67.1" "0.68.0" {
   auto-version {
     github-release = "fclairamb/solidping"
   }
@@ -105,4 +105,8 @@ sha256sums = {
   "https://github.com/fclairamb/solidping/releases/download/v0.67.1/sp-linux-amd64.gz": "c272ea705ee68d675fb9d4db92a68ef0a3fbea02ce8b8316ee7cfa7eaae556cb",
   "https://github.com/fclairamb/solidping/releases/download/v0.67.1/sp-darwin-amd64.gz": "7ce8777041c7ccf99944ea093de2bb25a4e0f9d34ff6b406b5e321425a6612d6",
   "https://github.com/fclairamb/solidping/releases/download/v0.67.1/sp-darwin-arm64.gz": "0e00f012cac3994618c2a27cd858a28c1de201cd32cf394a6a9b5b2617cd0e92",
+  "https://github.com/fclairamb/solidping/releases/download/v0.68.0/sp-linux-arm64.gz": "45314e18753e563349826b0eba6da7c73a10d2bbe0bcf6880ee2d0050a1b0d4f",
+  "https://github.com/fclairamb/solidping/releases/download/v0.68.0/sp-darwin-arm64.gz": "869f1245f84100edca2d78ff2c2b717049a5796b3fe972161ff6c77a17484857",
+  "https://github.com/fclairamb/solidping/releases/download/v0.68.0/sp-darwin-amd64.gz": "1ca94e993d6f8686d58f422e8bdf2736601bd40c9dd0c61bc2305b5b99471676",
+  "https://github.com/fclairamb/solidping/releases/download/v0.68.0/sp-linux-amd64.gz": "b04469ba98de7e81672d0926545186acdb24f0770ad49b1c279bfac1d65a4a48",
 }
