@@ -22,7 +22,7 @@ version "4.9.6" "4.9.8" "4.10.0" "4.11.0" "4.11.1" "4.11.2" "4.12.0" "4.12.1" "4
         "4.40.2" "4.40.3" "4.40.4" "4.40.5" "4.40.7" "4.41.1" "4.42.1" "4.43.1" "4.44.1"
         "4.44.2" "4.44.3" "4.44.5" "4.44.6" "4.45.1" "4.45.2" "4.45.3" "4.45.4" "4.46.1"
         "4.47.1" "4.47.2" "4.48.1" "4.48.2" "4.49.1" "4.49.2" "4.50.1" "4.52.2" "4.52.4"
-        "4.52.5" "4.53.2" "4.53.3" "4.53.6" "4.54.1" "4.54.2" "4.54.3" {
+        "4.52.5" "4.53.2" "4.53.3" "4.53.6" "4.54.1" "4.54.2" "4.54.3" "4.55.1" {
   auto-version {
     github-release = "mikefarah/yq"
   }
@@ -408,4 +408,8 @@ sha256sums = {
   "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_arm64": "89f69310b61b68d1245065a1241d1fc843f7a36cd6103ffd77ad987613bd1b67",
   "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_darwin_arm64": "a2aebb93b5bdcb61bb76f630e42a0ef6a3ee10842a6516cd7b9e4080786ec593",
   "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64": "129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973",
+  "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_darwin_amd64": "112156510d0b78a31ed1a6dc7277bf6c7e7b8914a5792e6df3864614e2947a4d",
+  "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64": "6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9",
+  "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_arm64": "69d0349df0e6b6bcedc7261d4672c09169505fbbbce277e4a20dcec8ee7580e9",
+  "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_darwin_arm64": "62907c8dd0e5b1679716271c7f9b1e21f09678f0a2d3b02cbad27d86b3189c13",
 }

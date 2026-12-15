@@ -77,7 +77,7 @@ version "0.0.260" "0.0.271" "0.0.272" "0.0.275" "0.0.276" "0.0.277" "0.0.278"
         "0.4.108" "0.4.109" "0.4.110" "0.4.111" "0.4.112" "0.4.113" "0.4.114" "0.4.115"
         "0.4.116" "0.4.117" "0.4.118" "0.4.119" "0.4.121" "0.4.122" "0.4.123" "0.5.0" "0.5.1"
         "0.5.3" "0.5.5" "0.5.6" "0.5.8" "0.5.10" "0.5.12" "0.5.14" "0.5.17" "0.5.19" "0.5.20"
-        "0.5.25" "0.5.27" "0.5.29" "0.5.31" "0.5.33" {
+        "0.5.25" "0.5.27" "0.5.29" "0.5.31" "0.5.33" "0.5.34" {
   auto-version {
     github-release = "superfly/flyctl"
   }
@@ -1731,4 +1731,7 @@ sha256sums = {
   "https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_Linux_x86_64.tar.gz": "56468699d01cdc278ad5b6269e7f5f74bc0ab63863f96c4c1b8f0873881d6a57",
   "https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_macOS_arm64.tar.gz": "84b779ff94950c996f39d5978eed7418eab8d127e917168903e54cd5d5e23305",
   "https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_macOS_x86_64.tar.gz": "cc07c2f30c2fc7043438f6491be59d850c601a074f4fc3551f438351bae2721e",
+  "https://github.com/superfly/flyctl/releases/download/v0.5.34/flyctl_0.5.34_macOS_arm64.tar.gz": "c682ec6962022ea03a1e5a8a8a14d6a84b8ecf5318a56574d8b6971013014787",
+  "https://github.com/superfly/flyctl/releases/download/v0.5.34/flyctl_0.5.34_Linux_x86_64.tar.gz": "31e447861bd68f2278c778eacecac8bd69490cc8f09a3c490e2312ad67909942",
+  "https://github.com/superfly/flyctl/releases/download/v0.5.34/flyctl_0.5.34_macOS_x86_64.tar.gz": "e20f015f3cc5980093d0f336b91116af102c27161360f6b39bea37dcbcc81d7f",
 }
