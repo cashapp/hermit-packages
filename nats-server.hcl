@@ -12,7 +12,8 @@ version "2.9.8" "2.9.9" "2.9.10" "2.9.11" "2.9.14" "2.9.15" "2.9.16" "2.9.17" "2
         "2.10.24" "2.10.25" "2.10.26" "2.11.0" "2.11.1-binary" "2.11.1" "2.11.2" "2.11.3"
         "2.11.4" "2.11.5" "2.11.6" "2.11.7" "2.11.8" "2.11.9" "2.12.0" "2.12.1" "2.12.2"
         "2.12.3" "2.12.4" "2.12.5" "2.12.6" "2.12.7" "2.12.8" "2.14.0" "2.14.1" "2.14.2"
-        "2.14.3" "2.14.4" "2.14.5" "2.14.6" "2.14.7" "2.15.0" "2.15.1" "2.15.2" "2.15.3" {
+        "2.14.3" "2.14.4" "2.14.5" "2.14.6" "2.14.7" "2.15.0" "2.15.1" "2.15.2" "2.15.3"
+        "2.15.4" {
   auto-version {
     github-release = "nats-io/nats-server"
   }
@@ -299,4 +300,8 @@ sha256sums = {
   "https://github.com/nats-io/nats-server/releases/download/v2.15.3/nats-server-v2.15.3-darwin-arm64.tar.gz": "a7e25e32247024449e32dcb7129ff416dca3a2cd569fe3c205603ecf8fe5f810",
   "https://github.com/nats-io/nats-server/releases/download/v2.15.3/nats-server-v2.15.3-linux-amd64.tar.gz": "32e18c1e78d7ef4f86e483070eef3abb2647c3d4d67e29668077c7ad81da0797",
   "https://github.com/nats-io/nats-server/releases/download/v2.15.3/nats-server-v2.15.3-linux-arm64.tar.gz": "4a2088b3ec7103bf79d6484f55e80ab5d10204811d9ae6f7a33e8544d98dd45d",
+  "https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-darwin-amd64.tar.gz": "1242c2f024a838cc4fe3f36150cf02322df8142e718e5e6b801941d0285fd6c4",
+  "https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-darwin-arm64.tar.gz": "d66e8400b8451259f3908b7098e3df59942de32266503c71ae04132b381de783",
+  "https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-linux-amd64.tar.gz": "f18e89a0646174fef4eae3ba9f6e8bec96f277657f089f1c2e6b51d3f37b9d85",
+  "https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-linux-arm64.tar.gz": "8ce448e40add804c5ed7be3fffe6d0e821d62afe4206c3241dad5c1266434d93",
 }

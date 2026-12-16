@@ -12,7 +12,7 @@ on "unpack" {
 }
 
 version "1.10.8" "1.10.9" "1.11.0" "1.11.1" "1.11.2" "1.11.3" "1.11.4" "1.12.1"
-        "1.12.2" "1.12.3" "1.12.4" "1.12.5" "1.12.6" "1.12.7" "1.12.8" {
+        "1.12.2" "1.12.3" "1.12.4" "1.12.5" "1.12.6" "1.12.7" "1.12.8" "1.12.9" {
   auto-version {
     github-release = "akuity/kargo"
   }
@@ -79,4 +79,8 @@ sha256sums = {
   "https://github.com/akuity/kargo/releases/download/v1.12.8/kargo-linux-arm64": "31f093e04062736b8d6ab5607cc32920677496cbb1849d0e33bc100937968573",
   "https://github.com/akuity/kargo/releases/download/v1.12.8/kargo-linux-amd64": "6e2f6dd8918e989bc88dd8f0bde3bf4d96d07183a316b0f3b32fe97d7d466dc3",
   "https://github.com/akuity/kargo/releases/download/v1.12.8/kargo-darwin-arm64": "81b7c08c37ab7bcf1b8d5eec6c208f3e3554660bcfc9919e337db5ae2cbbd86d",
+  "https://github.com/akuity/kargo/releases/download/v1.12.9/kargo-darwin-arm64": "1973dc05e994dc2752b54e7c47ae589cdbcc6edfc431d7f8bdb3137ddef5f252",
+  "https://github.com/akuity/kargo/releases/download/v1.12.9/kargo-darwin-amd64": "1c66e0f95b739b532b45020e68a85f2318088836b550681dcde0df1d74fe9ea8",
+  "https://github.com/akuity/kargo/releases/download/v1.12.9/kargo-linux-arm64": "03c2962f2489de1d0ecfbc4436bc242868e8603a2db53908ad1edfaf4700e1c4",
+  "https://github.com/akuity/kargo/releases/download/v1.12.9/kargo-linux-amd64": "37df4f3e3aa899bfd58602099231523bcc73460f096a97386dc9cebed717abff",
 }
