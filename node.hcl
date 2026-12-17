@@ -98,7 +98,7 @@ version "24.10.0" "24.11.0" "24.11.1" "24.12.0" "24.13.0" "24.13.1" "24.14.0"
 
 version "26.0.0" "26.1.0" "26.2.0" "26.3.0" "26.3.1" "26.4.0" "26.5.0" "26.5.1"
         "26.6.0" "26.7.0" "26.8.0" "26.8.1" "26.8.2" "26.9.0" "26.10.0" "26.11.0" "26.11.1"
-        "26.12.0" "26.12.1" "26.13.0" "26.13.1" "26.14.0" "26.15.0" {
+        "26.12.0" "26.12.1" "26.13.0" "26.13.1" "26.14.0" "26.15.0" "26.15.1" {
   auto-version {
     github-release = "nodejs/node"
     ignore-invalid-versions = true
@@ -1032,4 +1032,8 @@ sha256sums = {
   "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-x64.tar.gz": "4cb7bb2d4757f21159359588d340a77df31c6055af4948e0891de910474f7f06",
   "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.gz": "a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0",
   "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz": "6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406",
+  "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-x64.tar.gz": "e03baed9ebdf74d98987bff133984d3546458ace517fe6669c6e995ff0c61a32",
+  "https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-arm64.tar.gz": "445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5",
+  "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz": "61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6515",
+  "https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-x64.tar.gz": "1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd",
 }
