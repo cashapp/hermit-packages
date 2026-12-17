@@ -36,7 +36,7 @@ version "2025.21" "2025.22" "2025.23" "2025.24" "2025.25" "2025.26" "2025.27"
         "2025.36" "2025.37" "2025.38" "2025.39" "2025.40" "2025.41" "2025.42" "2025.43"
         "2025.44" "2025.45" "2025.46" "2025.47" "2025.48" "2025.49" "2025.50" "2025.51"
         "2025.52" "2025.01" "2026.02" "2026.03" "2026.04" "2026.05" "2026.06" "2026.07"
-        "2026.08" {
+        "2026.08" "2026.50" {
   auto-version {
     github-release = "vlang/v"
     version-pattern = "weekly\\.(.*)"
@@ -322,4 +322,7 @@ sha256sums = {
   "https://github.com/vlang/v/releases/download/weekly.2026.08/v_macos_arm64.zip": "d53c829241210d8f3d3d594778891670620506eb31963e610847adf143914e01",
   "https://github.com/vlang/v/releases/download/weekly.2026.08/v_linux.zip": "9a71226a554a184d7d4dac9898bc5a9a65b496da26ec1ad0d412721b775be789",
   "https://github.com/vlang/v/releases/download/weekly.2026.08/v_macos_x86_64.zip": "f9fe898c20be13a785b2d701b274d36f8b2a771badbc396856772dc42bb7f010",
+  "https://github.com/vlang/v/releases/download/weekly.2026.50/v_linux.zip": "4d0a715a2aaf048249138f030771e550102efe4525cb259ef71e5e2c3b7cad29",
+  "https://github.com/vlang/v/releases/download/weekly.2026.50/v_macos_arm64.zip": "a8e6165069b1b5a570fccb91625f9699c38c5eaec272fb8cbcdc77c180e0dc5e",
+  "https://github.com/vlang/v/releases/download/weekly.2026.50/v_macos_x86_64.zip": "d114e625eac780bb8faf490d9c65e77f357925958204a8af6fbaf699ced7f1fc",
 }

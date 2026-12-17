@@ -42,7 +42,8 @@ platform "windows" {
 
 version "3.11.2" "3.12.0" "3.13.0" "3.13.1" "3.14.0" "3.14.1" "3.14.2" "3.15.1"
         "3.15.2" "3.16.0" "3.17.0" "3.17.1" "3.18.0" "3.19.0" "3.20.0" "3.21.0" "3.22.0"
-        "3.23.0" "3.24.0" "3.25.1" "3.26.0" "3.27.0" "3.28.1" "3.29.0" "3.30.0" {
+        "3.23.0" "3.24.0" "3.25.1" "3.26.0" "3.27.0" "3.28.1" "3.29.0" "3.30.0" "3.31.0"
+        "3.32.0" {
   auto-version {
     github-release = "errata-ai/vale"
   }
@@ -149,4 +150,12 @@ sha256sums = {
   "https://github.com/errata-ai/vale/releases/download/v3.30.0/vale_3.30.0_Linux_arm64.tar.gz": "0ca729cfa7bf51f92033c7524a1c8ec9dfe8f6636935de0dc87d8a77ff5b0584",
   "https://github.com/errata-ai/vale/releases/download/v3.30.0/vale_3.30.0_Linux_64-bit.tar.gz": "7405d6da97dc2484650a96fefad003f844ff968def2d7a816e6953f001ab4819",
   "https://github.com/errata-ai/vale/releases/download/v3.30.0/vale_3.30.0_macOS_arm64.tar.gz": "c8680746aef073cbb35d84b4e56de5c0d62d03e6d8b7eb6335410c145731cfdc",
+  "https://github.com/errata-ai/vale/releases/download/v3.31.0/vale_3.31.0_macOS_arm64.tar.gz": "4571cb8807e5fd5e008f1ac2c57ef390c699dd73936024328383952e8fc37e20",
+  "https://github.com/errata-ai/vale/releases/download/v3.31.0/vale_3.31.0_macOS_64-bit.tar.gz": "a8bd4e7a1fd1c812d07b77f96c45939b9df1d2b5230ff8ec7bf9cbafe579593e",
+  "https://github.com/errata-ai/vale/releases/download/v3.31.0/vale_3.31.0_Linux_arm64.tar.gz": "629043e627a97d05001d1a81bf5dde2b8aa338428d126b233c070273a4f61be0",
+  "https://github.com/errata-ai/vale/releases/download/v3.31.0/vale_3.31.0_Linux_64-bit.tar.gz": "78a1eb4c3ba135e90867cad31d4c3833aa14fb996a1ac1c8c15b1bdadf95c407",
+  "https://github.com/errata-ai/vale/releases/download/v3.32.0/vale_3.32.0_macOS_arm64.tar.gz": "890a9d03d22e3552f5086f456f6f9e87dd4d50ffb77619a113fe3410c32be260",
+  "https://github.com/errata-ai/vale/releases/download/v3.32.0/vale_3.32.0_macOS_64-bit.tar.gz": "5d4532d2b4c8afa52631c51b4609683a64f4eef6d5890db809cc0d3dc8d650f5",
+  "https://github.com/errata-ai/vale/releases/download/v3.32.0/vale_3.32.0_Linux_arm64.tar.gz": "5c51964e2cdac552a960603a66f08a9bc117843761dbafc579aa701390bfe7f3",
+  "https://github.com/errata-ai/vale/releases/download/v3.32.0/vale_3.32.0_Linux_64-bit.tar.gz": "2ef171fe912ba94b3d0c41460920140484704c78d5fcb21207b7279938124252",
 }

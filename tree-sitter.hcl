@@ -27,7 +27,7 @@ on "unpack" {
 }
 
 version "0.26.5" "0.26.6" "0.26.7" "0.26.8" "0.26.9" "0.26.10" "0.26.11" "0.26.12"
-        "0.26.13" "0.27.0" "0.27.1" "0.27.2" {
+        "0.26.13" "0.27.0" "0.27.1" "0.27.2" "0.27.3" {
   auto-version {
     github-release = "tree-sitter/tree-sitter"
   }
@@ -82,4 +82,8 @@ sha256sums = {
   "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.2/tree-sitter-macos-x64.gz": "fefe3a26e93d4ef7a16711c18587801d7d96c3dec3305db112fe4143cd900d91",
   "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.2/tree-sitter-linux-x64.gz": "7ed56d152c52437397b9fcaa43cf341f49933cecc1ca291843f0d347c6e2cb3a",
   "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.2/tree-sitter-macos-arm64.gz": "5a08b66e5713b0c69691611250b2191d07139647a3c6e39ba85954284b634d2d",
+  "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-macos-x64.gz": "453ba0fee336703215130066b346b12912b15146bedb9fe16d72dbc02b2bdc10",
+  "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-macos-arm64.gz": "81bf1414c73c7256cf30bf4c82a9f962b1aee49fa610ff540c5459d02fffba28",
+  "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-linux-arm64.gz": "e6f441fac912f570d5acb20102207d72ed7dd45ce4f14db6396e1a72efbbb1e5",
+  "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-linux-x64.gz": "7e2749220beb2aa6cfdde777b71539bd6dfbbcaf6ad5ecf5c2fe19eeeabb2c6e",
 }

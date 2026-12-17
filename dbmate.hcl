@@ -26,7 +26,7 @@ version "2.2.0" "2.3.0" "2.4.0" "2.5.0" "2.6.0" "2.7.0" "2.8.0" "2.9.0" "2.10.0"
         "2.11.0" "2.12.0" "2.13.0" "2.14.0" "2.15.0" "2.16.0" "2.17.0" "2.18.0" "2.19.0"
         "2.20.0" "2.21.0" "2.22.0" "2.23.0" "2.24.0" "2.24.2" "2.25.0" "2.26.0" "2.27.0"
         "2.28.0" "2.29.0" "2.29.1" "2.29.3" "2.29.5" "2.30.0" "2.31.0" "2.32.0" "2.33.0"
-        "2.34.1" "2.35.0" "2.35.1" "2.36.0" "2.37.0" "2.38.1" "2.38.2" {
+        "2.34.1" "2.35.0" "2.35.1" "2.36.0" "2.37.0" "2.38.1" "2.38.2" "2.39.0" {
   auto-version {
     github-release = "amacneil/dbmate"
   }
@@ -205,4 +205,8 @@ sha256sums = {
   "https://github.com/amacneil/dbmate/releases/download/v2.38.2/dbmate-macos-amd64": "2d504d0150dd56d3af7ed9698547942d62f144df02fed39d8d65347145d546ee",
   "https://github.com/amacneil/dbmate/releases/download/v2.38.2/dbmate-macos-arm64": "3cbd137e01bd068e9f0183a2da951cedfae6dbad0387f45d56a626abf4bb237a",
   "https://github.com/amacneil/dbmate/releases/download/v2.38.2/dbmate-linux-arm64": "5d70ac9a7d337daa79d3f9821cf8bab3fbcfc41b5167557d9e096b8a31a61743",
+  "https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-macos-amd64": "9b77fd57e3f56334ceb1a20f672e842d496310cc8872dac9283bac9dd117eb20",
+  "https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-macos-arm64": "5584c239ed66c978f0a40a6c0b87de53e5322beec722ddf9de8cd97325148c4e",
+  "https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-linux-amd64": "a11ed8783821c7b43bb00b5e9a25ff01114826576077c496907830d691ed7b5c",
+  "https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-linux-arm64": "288dab6e030e1269094fae9a0fd10a54e0b1271abe267ae09e700962fa4f60f3",
 }

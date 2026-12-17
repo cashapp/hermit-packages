@@ -48,7 +48,7 @@ version "2.12.0" "2.13.0" "2.14.0" "2.15.0" "2.16.0" "2.16.1" "2.17.0" "2.17.1"
         "5.1.0" "5.2.0" "5.2.1" "5.4.0" "5.5.0" "5.6.0" "5.7.0" "5.8.0" "5.9.0" "5.9.1"
         "5.10.0" "5.11.0" "5.12.0" "5.12.1" "5.13.0" "5.13.1" "5.14.0" "5.15.0" "5.16.0"
         "5.16.1" "5.17.0" "5.18.0" "5.19.0" "5.20.1" "5.21.0" "5.21.1" "5.21.2" "5.22.0"
-        "5.23.0" "5.24.1" "5.25.0" "5.26.0" "5.26.1" "5.27.0" "5.28.0" "5.29.0" {
+        "5.23.0" "5.24.1" "5.25.0" "5.26.0" "5.26.1" "5.27.0" "5.28.0" "5.29.0" "5.30.0" {
   auto-version {
     github-release = "DataDog/datadog-ci"
   }
@@ -401,4 +401,7 @@ sha256sums = {
   "https://github.com/DataDog/datadog-ci/releases/download/v5.29.0/datadog-ci_linux-x64": "641c340ea87d9dd97b7e84c1dc8a31df1427686628b27a3d5f96c298f53e6e9a",
   "https://github.com/DataDog/datadog-ci/releases/download/v5.29.0/datadog-ci_linux-arm64": "2bba634ca480f01c671a2ef9f7a3f0f022f7fb4989b4d3afea5a1d9961a40352",
   "https://github.com/DataDog/datadog-ci/releases/download/v5.29.0/datadog-ci_darwin-x64": "de98d28ee5677b360fefce16b25359d45a5a1bea6c88362c9ed1b0e197396259",
+  "https://github.com/DataDog/datadog-ci/releases/download/v5.30.0/datadog-ci_linux-x64": "2d721362d186e7a2e6e75c1f20b2f97a6ba3fc5b17575a5a63aa52f47a095c1e",
+  "https://github.com/DataDog/datadog-ci/releases/download/v5.30.0/datadog-ci_darwin-x64": "1188c18e297de60a1ce067cb418c8cacebff20641893e74e37f5fe1bcf4413e6",
+  "https://github.com/DataDog/datadog-ci/releases/download/v5.30.0/datadog-ci_linux-arm64": "b9a9e4ec9d1d107bffbe4d4b1a3d89b146eee31dc1bca2d9ff39ed3b59dae204",
 }

@@ -12,7 +12,7 @@ version "0.23.0" "0.24.0" "0.24.1" "0.25.1" "0.25.2" "0.25.3" "0.26.0" "0.26.1"
         "2.2.3" "2.3.0" "2.4.0" "2.5.0" "2.5.1" "2.6.0" "2.6.1" "2.6.2" "2.6.3" "2.6.4" "2.7.0"
         "2.7.1" "2.7.2" "2.7.3" "2.7.4" "2.7.5" "2.8.0" "2.8.1" "2.8.2" "2.8.3" "2.8.5" "2.8.6"
         "2.8.7" "2.8.8" "2.9.0" "2.9.1" "2.9.2" "2.9.3" "2.9.4" "2.9.5" "2.9.6" "2.10.0"
-        "2.10.1" {
+        "2.10.1" "2.10.2" {
   source = "https://github.com/fluxcd/flux2/releases/download/v${version}/flux_${version}_${os}_${arch}.tar.gz"
 
   auto-version {
@@ -397,4 +397,8 @@ sha256sums = {
   "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_darwin_amd64.tar.gz": "0e083b1a53887ffee1624c67de74eea3ed9d7fd0215efb4b4090c8cc97abb824",
   "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_amd64.tar.gz": "967365ff84aabc97871827ff33713ef0c09f62dd83c18759e3a5e39adcea9285",
   "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_arm64.tar.gz": "da18ddb25c9614405d9e2f13ad014fd660bfcbe7218674cabf9325db73f811e2",
+  "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_amd64.tar.gz": "bb8d4e122bbd22224ecbbd519e0ef65d74e2468410f4293ad56926d1db769544",
+  "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_amd64.tar.gz": "f3b20a5e38f493e392ecf470614ec14a5b75612e00eaafe5cadf6fe8310e8926",
+  "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm64.tar.gz": "08465ab8689552fa14cf595e83ce643f2a8576eb8b01251d7d7e5604302a82c6",
+  "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_arm64.tar.gz": "2528aa7412f54b4db95526ced887439d4900487b65ffecd772d08d6cf9016ca1",
 }

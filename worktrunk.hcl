@@ -30,7 +30,7 @@ platform "windows" "amd64" {
 source = "https://github.com/max-sixty/worktrunk/releases/download/v${version}/worktrunk-${xarch}-${platform}.${ext}"
 
 version "0.74.0" "0.75.0" "0.76.0" "0.77.0" "0.78.0" "0.79.0" "0.80.0" "0.81.0"
-        "0.82.0" "0.83.0" "0.84.0" {
+        "0.82.0" "0.83.0" "0.84.0" "0.85.1" {
   auto-version {
     github-release = "max-sixty/worktrunk"
   }
@@ -82,4 +82,8 @@ sha256sums = {
   "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-apple-darwin.tar.xz": "ab996216f12c57803a791cdd94b19b46bc3110c9ae09149512be82bac9f8bed6",
   "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-unknown-linux-musl.tar.xz": "a6435cc395fe5ac246dbf99285c7dae954f0c267cb2d8b9b3407ca882388498a",
   "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-x86_64-unknown-linux-musl.tar.xz": "6a6b2fe1fc630f94402b931b7120c8feecd6d10761c6f36b3aa913c041c61fd5",
+  "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-apple-darwin.tar.xz": "58e5182d116be12fd9b2d7a7b2393a8de06154ef03e3fa2aa9b3e9619995eb53",
+  "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-unknown-linux-musl.tar.xz": "359e36e01b95b9ae4d52fef8ecc53d91b628a4e133a231dc636c990dd20c25fb",
+  "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-apple-darwin.tar.xz": "b861f3e28ad3eda738bcef6b8e352718ee722d38ee13103c4701688a079a25ab",
+  "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-unknown-linux-musl.tar.xz": "abda9cc2e5f1193d3634def3c4da0bddcfe00c5c223bd79824f3b4122c9b8122",
 }

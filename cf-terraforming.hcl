@@ -14,7 +14,8 @@ platform "windows" {
   source = "https://github.com/cloudflare/cf-terraforming/releases/download/v${version}/cf-terraforming_${version}_${os}_${arch}.tar.gz"
 }
 
-version "0.24.0" "0.25.0" "0.26.0" "0.27.0" "0.28.0" "0.29.0" "0.30.0" "0.31.0" {
+version "0.24.0" "0.25.0" "0.26.0" "0.27.0" "0.28.0" "0.29.0" "0.30.0" "0.31.0"
+        "0.33.0" {
   auto-version {
     github-release = "cloudflare/cf-terraforming"
   }
@@ -57,4 +58,8 @@ sha256sums = {
   "https://github.com/cloudflare/cf-terraforming/releases/download/v0.31.0/cf-terraforming_0.31.0_linux_amd64.tar.gz": "ad7cebe739561d975ac9a0ad5da2f46b11e687c827614f64fba73e3ceb02d373",
   "https://github.com/cloudflare/cf-terraforming/releases/download/v0.31.0/cf-terraforming_0.31.0_darwin_arm64.tar.gz": "e2f8c0697d8fc77de9e9fe396108a629130cd9048a4394753dc4acc8ca87d64e",
   "https://github.com/cloudflare/cf-terraforming/releases/download/v0.31.0/cf-terraforming_0.31.0_darwin_amd64.tar.gz": "0ab4e6d2ca0ea4d1057f950e8efcd429f846c056c96fdaa9fed5ac6dc043ce84",
+  "https://github.com/cloudflare/cf-terraforming/releases/download/v0.33.0/cf-terraforming_0.33.0_darwin_amd64.tar.gz": "7320d39de98d17772c304827e48750e753dd90c2ec3600ba6bccba5840cdae79",
+  "https://github.com/cloudflare/cf-terraforming/releases/download/v0.33.0/cf-terraforming_0.33.0_linux_arm64.tar.gz": "9942f15b6581fbddac6ff959986b96cb2755bf5a133da2f4107e63c6c12263b6",
+  "https://github.com/cloudflare/cf-terraforming/releases/download/v0.33.0/cf-terraforming_0.33.0_darwin_arm64.tar.gz": "087d123a207e2f1bbd174fc6ee1072a1a43b4811fe32fab370b7f1ea27ba2e6e",
+  "https://github.com/cloudflare/cf-terraforming/releases/download/v0.33.0/cf-terraforming_0.33.0_linux_amd64.tar.gz": "9bd1ce1766e5d05477deb26fd67adca1bbef9d6261df015fd618c42d98927d65",
 }

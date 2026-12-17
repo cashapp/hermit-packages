@@ -27,7 +27,7 @@ version "7.33.7" "8.14.1" "8.14.2" "8.14.3" "8.15.0" "8.15.1" "8.15.2" "8.15.3"
         "10.25.0" "10.26.0" "10.26.1" "10.26.2" "10.27.0" "10.28.0" "10.28.1" "10.28.2"
         "10.29.1" "10.29.2" "10.29.3" "10.30.0" "10.30.1" "10.30.2" "10.30.3" "10.31.0"
         "10.32.0" "10.32.1" "10.33.0" "10.33.1" "10.33.2" "10.33.4" "10.34.1" "10.34.2"
-        "10.34.3" "10.34.4" "10.34.5" "10.34.6" "10.34.7" "10.34.9" {
+        "10.34.3" "10.34.4" "10.34.5" "10.34.6" "10.34.7" "10.34.9" "10.34.10" {
   // pnpm <= 10.x ships as bare per-platform binaries (e.g. `pnpm-darwin-arm64`)
   // that need to be renamed to `pnpm` after unpack. The source URLs and rename
   // rules MUST live inside this version block (rather than at top-level
@@ -108,7 +108,7 @@ version "11.0.0" "11.0.1" "11.0.3" "11.0.4" "11.0.8" "11.0.9" "11.1.0" "11.1.1"
         "11.27.0" "12.4.2" "11.27.1" "12.7.0" "12.8.1" "12.8.2" "12.9.1" "12.10.1" "12.11.2"
         "12.12.0" "12.13.0" "12.14.0" "11.28.8" "12.16.1" "12.17.0" "12.18.0" "12.19.0"
         "12.20.0" "12.21.0" "12.22.0" "12.23.0" "12.24.0" "12.25.1" "12.26.0" "12.27.0"
-        "12.28.0" "12.29.0" {
+        "12.28.0" "12.29.0" "13.0.0-alpha.0" {
   platform "linux" "amd64" {
     source = "https://github.com/pnpm/pnpm/releases/download/v${version}/pnpm-${os}-x64.tar.gz"
   }
@@ -846,4 +846,11 @@ sha256sums = {
   "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-linux-arm64.tar.gz": "62da1af9a1f23233c9871b5501cfc5ba380d985f9e584018871314d7359780e2",
   "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-linux-x64.tar.gz": "a53b536f534d100d1b1d7e7409495910bd52b2014a73156ae1dd463db8b61eaf",
   "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-darwin-arm64.tar.gz": "4718bb2908ac21ceab16abc4d9d075d9ef4c4998982e95b334846f9386381a52",
+  "https://github.com/pnpm/pnpm/releases/download/v13.0.0-alpha.0/pnpm-darwin-arm64.tar.gz": "34d3bd841f8ab3a2f87c7d262ef969f7c72f45a96d9a3aa2444b63fb2fbccd95",
+  "https://github.com/pnpm/pnpm/releases/download/v13.0.0-alpha.0/pnpm-linux-x64.tar.gz": "0d551daeecf620101c29a76d42400e0e25a400334747173ae624a06a3cdb0e7e",
+  "https://github.com/pnpm/pnpm/releases/download/v13.0.0-alpha.0/pnpm-linux-arm64.tar.gz": "949da3a886392d35c73dc43122eb63a8c8c5d026d02e526a5ae44a7642738031",
+  "https://github.com/pnpm/pnpm/releases/download/v10.34.10/pnpm-macos-x64": "8586f4390410bd1bc36046930978c5819832a33228fa78e027afd2b9c79ca74e",
+  "https://github.com/pnpm/pnpm/releases/download/v10.34.10/pnpm-linux-arm64": "d43fbbc2fd991ce463a9aab6cbcb019fde864470779010f16b1acc660c8495b3",
+  "https://github.com/pnpm/pnpm/releases/download/v10.34.10/pnpm-macos-arm64": "11534d174f4d5b5818ecebfd25b78018b8544388230d8acc367aa04bc083c737",
+  "https://github.com/pnpm/pnpm/releases/download/v10.34.10/pnpm-linux-x64": "fceb713618a4251feabbdf397d0ff941a098096f04e4f83df244d8745d74b62c",
 }

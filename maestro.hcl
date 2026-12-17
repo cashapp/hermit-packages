@@ -13,7 +13,8 @@ version "cli-1.39.13" "cli-1.40.0" "cli-1.40.1" "cli-1.40.2" "cli-1.40.3"
         "cli-1.41.0" "cli-2.0.0" "cli-2.0.1" "cli-2.0.2" "cli-2.0.3" "cli-2.0.5" "cli-2.0.6"
         "cli-2.0.7" "cli-2.0.8" "cli-2.0.9" "cli-2.0.10" "cli-2.1.0" "cli-2.2.0" "cli-2.3.0"
         "cli-2.4.0" "cli-2.5.0" "cli-2.5.1" "cli-2.6.0" "cli-2.6.1" "cli-2.7.0" "cli-2.8.0"
-        "cli-2.9.0" "cli-2.10.0" "cli-2.11.0" "cli-2.12.0" "cli-2.12.1" "cli-2.13.0" {
+        "cli-2.9.0" "cli-2.10.0" "cli-2.11.0" "cli-2.12.0" "cli-2.12.1" "cli-2.13.0"
+        "cli-2.14.0" {
   auto-version {
     github-release = "mobile-dev-inc/maestro"
   }
@@ -53,4 +54,5 @@ sha256sums = {
   "https://github.com/mobile-dev-inc/maestro/releases/download/cli-2.12.0/maestro.zip": "a6044a84542f522f434c5dc3d609e60c7446d423f3ed1b2ae513f5c48663ec5e",
   "https://github.com/mobile-dev-inc/maestro/releases/download/cli-2.12.1/maestro.zip": "54dbb0716425626604973cbb374c585ca30272375d9ce15177a1152765ddd9d7",
   "https://github.com/mobile-dev-inc/maestro/releases/download/cli-2.13.0/maestro.zip": "ccc536679ed35e3a84b7e9e5c364f2371204c291fb331fec8c00e3e496dda5ff",
+  "https://github.com/mobile-dev-inc/maestro/releases/download/cli-2.14.0/maestro.zip": "8ec4d45b57d8fe1cabac5063fba93fe8badd1b0768a01918be2c192b28b96500",
 }

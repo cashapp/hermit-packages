@@ -10,7 +10,7 @@ on "unpack" {
   }
 }
 
-version "6.4.0" "8.0.3" "8.2.0" "8.2.1" "8.5.1" "10.0.1" "10.1.0" "10.2.0" {
+version "6.4.0" "8.0.3" "8.2.0" "8.2.1" "8.5.1" "10.0.1" "10.1.0" "10.2.0" "10.3.0" {
   auto-version {
     github-release = "bazelbuild/buildtools"
   }
@@ -49,4 +49,8 @@ sha256sums = {
   "https://github.com/bazelbuild/buildtools/releases/download/v10.2.0/buildifier-linux-arm64": "e33b41bdb36eca5dfa69647333f4f148272654b98cddcea12f38fac5ec0a00ff",
   "https://github.com/bazelbuild/buildtools/releases/download/v10.2.0/buildifier-linux-amd64": "470844069d710d0b7740e55007071c63e4d00be89a833dce5d1a91790e84dc28",
   "https://github.com/bazelbuild/buildtools/releases/download/v10.2.0/buildifier-darwin-amd64": "9e78881e91266e3567ed6d590f6c19bb5cd8cfa7aa80c7e1b6e479264d1051b8",
+  "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildifier-darwin-arm64": "acd6c073fe7fba522e01493d624bef9ce10fb9792fc49edf8447a8e17983b2ac",
+  "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildifier-linux-amd64": "5593d3228f4b1d81a43d6f9672dccd9c09bb760352e5c990250475f03f541e0a",
+  "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildifier-darwin-amd64": "3a1d2225c7f7c98a0056b854b6bb7dd284d26dc100f49ccdbbc3a68365fcf38c",
+  "https://github.com/bazelbuild/buildtools/releases/download/v10.3.0/buildifier-linux-arm64": "fd1aac1714bd0beb9a905b780151e305ec550f0acf2e039677015f06703dea25",
 }

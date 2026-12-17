@@ -25,7 +25,7 @@ version "0.27.0" "0.28.0" "0.29.0" "0.30.0" "0.31.0" "0.32.0" "0.32.1" "0.33.0"
         "0.33.1" "0.33.2" "0.34.1" "0.34.2" "0.35.0" "0.35.1" "0.36.0" "0.36.1" "0.36.2"
         "0.36.3" "0.36.4" "0.37.0" "0.38.0" "0.38.1" "0.38.2" "0.39.0" "0.39.1" "0.40.0"
         "0.40.1" "0.40.2" "0.40.3" "0.40.4" "0.40.5" "0.40.6" "0.40.7" "0.40.8" "0.40.9"
-        "0.40.10" "0.40.11" {
+        "0.40.10" "0.40.11" "0.41.0" {
   auto-version {
     github-release = "buildpacks/pack"
   }
@@ -180,4 +180,8 @@ sha256sums = {
   "https://github.com/buildpacks/pack/releases/download/v0.40.11/pack-v0.40.11-macos.tgz": "2b90b73112d6607d7862fe7b49ae2966a6c8110549c450b8cc1c33752ad6034d",
   "https://github.com/buildpacks/pack/releases/download/v0.40.11/pack-v0.40.11-linux-arm64.tgz": "3f8ccaacd512a203849944b3591f19f3ec5994188203386cb0f7abfb5fa93c56",
   "https://github.com/buildpacks/pack/releases/download/v0.40.11/pack-v0.40.11-macos-arm64.tgz": "a950e7d6915a21f47d8464a291f62e8915bd647242316d5503e53f6f09d90399",
+  "https://github.com/buildpacks/pack/releases/download/v0.41.0/pack-v0.41.0-macos-arm64.tgz": "6cfbf5064b83001a120f199ccfde99927db184d4b1e132b04b3a724356f79739",
+  "https://github.com/buildpacks/pack/releases/download/v0.41.0/pack-v0.41.0-macos.tgz": "04e21d04a782437570e82d18a23dff23c727ad897036fbd6ec60b0066f4f272e",
+  "https://github.com/buildpacks/pack/releases/download/v0.41.0/pack-v0.41.0-linux.tgz": "bfe7d0d2db7516eb1dd3d17a001746cd11e5ac2263f097ca43987fe32f69ed30",
+  "https://github.com/buildpacks/pack/releases/download/v0.41.0/pack-v0.41.0-linux-arm64.tgz": "a8748679a55805b80571da062e4743aec09b4ddcc91239be39298a8062d25fe4",
 }
