@@ -22,7 +22,7 @@ platform "linux" "amd64" {
 version "0.99.0" "0.108.0" "0.111.0" "0.112.0" "0.114.0" "0.115.0" "0.116.2"
         "0.118.7" "0.119.0" "0.120.2" "0.120.3" "0.121.0" "0.122.0" "0.123.0" "0.123.1"
         "0.124.0" "0.124.1" "0.124.3" "0.124.4" "0.124.5" "0.125.1" "0.125.2" "0.126.1"
-        "0.127.0" {
+        "0.127.0" "0.128.0" {
   auto-version {
     github-release = "supernovae-st/nika"
   }
@@ -125,4 +125,8 @@ sha256sums = {
   "https://github.com/supernovae-st/nika/releases/download/v0.127.0/nika-linux-arm64-0.127.0.tar.gz": "37ce10ec58798c262484d0c17885d97c7f72b384826cb8456339e733623a04ff",
   "https://github.com/supernovae-st/nika/releases/download/v0.127.0/nika-macos-x64-0.127.0.tar.gz": "c8c514486c54f57dab95d482c70791a4d45311a862057d7cddcdeebd692b80ec",
   "https://github.com/supernovae-st/nika/releases/download/v0.127.0/nika-linux-x64-0.127.0.tar.gz": "096d58dd0c3ca5e78e71e70311709e75b0ab86c20b29e6f2ede4411922acd1dc",
+  "https://github.com/supernovae-st/nika/releases/download/v0.128.0/nika-macos-x64-0.128.0.tar.gz": "87f7c800daafb024124894f1ca40e49cb110ae7568304a642295366d86a406ae",
+  "https://github.com/supernovae-st/nika/releases/download/v0.128.0/nika-linux-arm64-0.128.0.tar.gz": "6f801a57ca254b0909fed2eacf7d839fb30121376f88ea43df3920edd2411537",
+  "https://github.com/supernovae-st/nika/releases/download/v0.128.0/nika-macos-arm64-0.128.0.tar.gz": "3fe2b8ca844bce3cdffdfa80a3d9bfe2055f6b12635b0c17ad51e4ec5c84cdaa",
+  "https://github.com/supernovae-st/nika/releases/download/v0.128.0/nika-linux-x64-0.128.0.tar.gz": "60921712ed7aba175ac98dabb0a100b54f729440fd2f6337e3769e05eec3f241",
 }

@@ -4,7 +4,7 @@ test = "ko --help"
 
 version "0.9.3" "0.10.0" "0.11.0" "0.11.1" "0.11.2" "0.12.0" "0.13.0" "0.14.1"
         "0.15.0" "0.15.1" "0.15.2" "0.15.3" "0.15.4" "0.16.0" "0.17.1" "0.18.0" "0.18.1"
-        "0.19.0" "0.19.1" {
+        "0.19.0" "0.19.1" "0.19.2" {
   auto-version {
     github-release = "google/ko"
   }
@@ -59,4 +59,6 @@ sha256sums = {
   "https://github.com/google/ko/releases/download/v0.19.0/ko_0.19.0_Darwin_x86_64.tar.gz": "22d77d8ab7929bbe1670ded1df1ef2d385c15b96bcfdc9428e98159eca153b97",
   "https://github.com/google/ko/releases/download/v0.19.1/ko_0.19.1_Linux_x86_64.tar.gz": "635ac6ea3fd376c935fee597fbb29ab2c2449f49ef1655085fe3aa9c25fed7a5",
   "https://github.com/google/ko/releases/download/v0.19.1/ko_0.19.1_Darwin_x86_64.tar.gz": "1b4ed52a5e506a55b085c7f106eb743ee756c776cc90fa232a539a47ad665310",
+  "https://github.com/google/ko/releases/download/v0.19.2/ko_0.19.2_Linux_x86_64.tar.gz": "2ef517e70f5a9cfc5479f2ad1e0a81616c1b2353f60104332a59d8a7fffdfac9",
+  "https://github.com/google/ko/releases/download/v0.19.2/ko_0.19.2_Darwin_x86_64.tar.gz": "649a9803d32d24a31642f4af2bbf4226f53ae3e66ddc5ba3c373e642de36c1dd",
 }

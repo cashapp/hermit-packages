@@ -35,7 +35,7 @@ platform "windows" {
   }
 }
 
-version "0.23.2" "0.23.3" "0.23.4" "0.23.5" "0.24.0" {
+version "0.23.2" "0.23.3" "0.23.4" "0.23.5" "0.24.0" "0.25.0" {
   auto-version {
     github-release = "dadav/helm-schema"
   }
@@ -62,4 +62,8 @@ sha256sums = {
   "https://github.com/dadav/helm-schema/releases/download/0.24.0/helm-schema_0.24.0_Darwin_arm64.tar.gz": "bfe5b19b2d65e2dda2d6805166683465d2acc08527ceb4d706bedddd87e654a4",
   "https://github.com/dadav/helm-schema/releases/download/0.24.0/helm-schema_0.24.0_Linux_x86_64.tar.gz": "0a075160075216d820385aa3dfb738052fee6cea56802de1551d1bda60c26f36",
   "https://github.com/dadav/helm-schema/releases/download/0.24.0/helm-schema_0.24.0_Linux_arm64.tar.gz": "c1e7221a2298eee31e409f9781a04a923a03ae6bb3e2c936b62b00881264224b",
+  "https://github.com/dadav/helm-schema/releases/download/0.25.0/helm-schema_0.25.0_Linux_x86_64.tar.gz": "f7a60e52d049e3c5be59e294fe47f993870f691da98e7a0a5bd4f090a59724ab",
+  "https://github.com/dadav/helm-schema/releases/download/0.25.0/helm-schema_0.25.0_Darwin_arm64.tar.gz": "6313ef9d683184f314ba333798d07c5d97d3cb92f0efbab98de046b4e684df4f",
+  "https://github.com/dadav/helm-schema/releases/download/0.25.0/helm-schema_0.25.0_Darwin_x86_64.tar.gz": "5fa9ec209c6850fa5a65acad098b6c985b1aa546d1257ace0229b7e67e29e150",
+  "https://github.com/dadav/helm-schema/releases/download/0.25.0/helm-schema_0.25.0_Linux_arm64.tar.gz": "1be8e73913c6b120387e145f4c6638627ec5706bb92f0d3b216f90fa3d677102",
 }
