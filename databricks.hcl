@@ -8,7 +8,7 @@ version "0.285.0" "0.286.0" "0.287.0" "0.288.0" "0.289.1" "0.290.1" "0.291.0"
         "0.299.0" "0.299.1" "0.299.2" "1.0.0" "1.1.0" "1.2.1" "1.3.0" "1.4.0" "1.5.0" "1.6.0"
         "1.7.0" "1.8.0" "1.9.0" "1.10.0" "1.11.0" "1.12.1" "1.13.0" "1.14.0" "1.14.1" "1.15.0"
         "1.16.0" "1.16.1" "1.17.0" "1.20.0" "1.21.0" "1.22.1" "1.23.0" "1.24.0" "1.25.0"
-        "1.26.0" "1.27.0" "1.28.0" "1.30.0" "1.31.0" {
+        "1.26.0" "1.27.0" "1.28.0" "1.30.0" "1.31.0" "1.32.0" {
   auto-version {
     github-release = "databricks/cli"
   }
@@ -211,4 +211,8 @@ sha256sums = {
   "https://github.com/databricks/cli/releases/download/v1.31.0/databricks_cli_1.31.0_darwin_amd64.tar.gz": "fcb8d782083fb870b7534e36b2379b0044cac3716e4f60063e4ac10e13892480",
   "https://github.com/databricks/cli/releases/download/v1.31.0/databricks_cli_1.31.0_darwin_arm64.tar.gz": "080d163a1c8e0d4d05143dca6cd638cf3915fb7ab874f9b154a7a183bb0d9d5d",
   "https://github.com/databricks/cli/releases/download/v1.31.0/databricks_cli_1.31.0_linux_arm64.tar.gz": "b8986af38fe873d0c025ff587b98d5eca6943ba0511e025018e849ac2cb7bbc8",
+  "https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_darwin_arm64.tar.gz": "4f0795faae8b02570f9730336a260b0b881d13e2649afde678b9c26634c60505",
+  "https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_darwin_amd64.tar.gz": "96c5d9f037a6cee4dfca27396507e6a496208a8fdacf639667ff0ec5011524a0",
+  "https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_linux_arm64.tar.gz": "9eb083b62c5528de1f9f3f611c5b1aa75624a0e56cc8015d0db0b1efde9100f7",
+  "https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_linux_amd64.tar.gz": "38a6bce684f088bbbaa2c101dcf61855bc0bb2bf890e292aac2369fd0f7e3e2f",
 }

@@ -42,7 +42,7 @@ version "2.28.0" "2.29.0" "2.30.0" "2.31.0" "2.32.0" "2.32.1" "2.33.0" "2.34.0"
         "2.82.1" "2.83.0" "2.83.1" "2.83.2" "2.85.0" "2.86.0" "2.87.0" "2.87.2" "2.87.3"
         "2.88.0" "2.88.1" "2.89.0" "2.90.0" "2.91.0" "2.92.0" "2.93.0" "2.94.0" "2.95.0"
         "2.96.0" "2.97.0" "2.98.0" "2.99.0" "2.100.0" "2.101.0" "2.102.0" "2.102.1" "2.103.2"
-        "2.103.3" "2.104.0" "2.105.0" "2.106.0" "2.106.1" "2.107.0" {
+        "2.103.3" "2.104.0" "2.105.0" "2.106.0" "2.106.1" "2.107.0" "2.108.0" {
   auto-version {
     github-release = "cli/cli"
   }
@@ -607,4 +607,8 @@ sha256sums = {
   "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_arm64.tar.gz": "2aa49071b5cc4665ae6f3af7d513f874fa9a648daf0aa4107f0630444ffbca1f",
   "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_macOS_arm64.zip": "91e143fc21df77ec3130b7e68711f71075dd6aae330296f25fc8819a2f574fbe",
   "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_amd64.tar.gz": "3ff57ee1d323cf8ccb836f8fa4e59b9490aec0ebf596478e90f2ddd796bbb270",
+  "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_arm64.zip": "1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509",
+  "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz": "46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02",
+  "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz": "09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e",
+  "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_amd64.zip": "6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4",
 }

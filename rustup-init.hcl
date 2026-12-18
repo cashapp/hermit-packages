@@ -11,7 +11,7 @@ linux {
 }
 
 version "1.25.1" "1.25.2" "1.26.0" "1.27.0" "1.27.1" "1.28.0" "1.28.1" "1.28.2"
-        "1.29.0" "1.29.1" "1.29.2" "1.29.3" {
+        "1.29.0" "1.29.1" "1.29.2" "1.29.3" "1.29.4" {
   auto-version {
     git-tags = "https://github.com/rust-lang/rustup.git"
   }
@@ -66,4 +66,8 @@ sha256sums = {
   "https://static.rust-lang.org/rustup/archive/1.29.3/x86_64-apple-darwin/rustup-init": "bc107f1fb0228de7fa32413c89c1b305cea9cd256e94b01150cd054128145429",
   "https://static.rust-lang.org/rustup/archive/1.29.3/aarch64-unknown-linux-gnu/rustup-init": "9f608c142e0e38a78957d0661ba1dfaf0b6fb37184cfaa4b9a0aa57af6184282",
   "https://static.rust-lang.org/rustup/archive/1.29.3/aarch64-apple-darwin/rustup-init": "63752a1919a3a4793173ec70f8f212621a7ce38ba6a246095984482f4de20f9f",
+  "https://static.rust-lang.org/rustup/archive/1.29.4/aarch64-unknown-linux-gnu/rustup-init": "62688ed6e38d7331725d3d7d6029811188350be85d74f07f6edf22929a8a9125",
+  "https://static.rust-lang.org/rustup/archive/1.29.4/x86_64-apple-darwin/rustup-init": "f97e49b1b02ec47930267463c8f1167971e1cef8b664ef98eabb891cdd420d40",
+  "https://static.rust-lang.org/rustup/archive/1.29.4/aarch64-apple-darwin/rustup-init": "217d1f3386b158fa54c14e234bf59b060abfb955d511e2603e94ace0467796f8",
+  "https://static.rust-lang.org/rustup/archive/1.29.4/x86_64-unknown-linux-gnu/rustup-init": "dd881cd289f588cae10e098b675fe77e2dc66cba7246a2ef2381f33a0f363c13",
 }
