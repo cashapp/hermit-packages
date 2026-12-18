@@ -15,7 +15,13 @@ version "1.0.0-alpha.79" "1.0.0-alpha.81" "1.0.0-alpha.82" "1.0.0-alpha.83"
         "1.0.0-alpha.90" "1.0.0-alpha.91" "1.0.0-alpha.93" "1.0.0-alpha.94" "1.0.0-alpha.95"
         "1.0.0-alpha.96" "1.0.0-alpha.97" "1.0.0-alpha.98" "1.0.0-alpha.99" "1.0.0-beta.1"
         "1.0.0-beta.2" "1.0.0-beta.3" "1.0.0-beta.4" "1.0.0-beta.5" "1.0.0-beta.6" "1.0.0-beta.7"
-        "1.0.0-beta.8" "1.0.0-beta.9" {
+        "1.0.0-beta.8" "1.0.0-beta.9" {}
+
+version "1.0.7" {
+  platform "darwin" "amd64" {
+    unsupported = true
+  }
+
   auto-version {
     git-tags = "https://github.com/rustfs/rustfs.git"
   }
@@ -130,4 +136,7 @@ sha256sums = {
   "https://github.com/rustfs/rustfs/releases/download/1.0.0-beta.9/rustfs-macos-x86_64-latest.zip": "93c860bfb32df84acad556786d2fbae8317b9c8df8cf449b9e97d7eaa1fdba11",
   "https://github.com/rustfs/rustfs/releases/download/1.0.0-beta.9/rustfs-macos-aarch64-latest.zip": "a51844a9ed881b026bea2204162b0c4929f15aa2763c5a5a1117e06923393590",
   "https://github.com/rustfs/rustfs/releases/download/1.0.0-beta.9/rustfs-linux-aarch64-gnu-latest.zip": "db02485aa2a1e2f1dafe4807671ec4b9ee5a5e29873f6c3dd4f1622d5c07567c",
+  "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-gnu-latest.zip": "147ef56079be712a242c4db43866ab269a6441a14214d66bac7ed22ef5db419e",
+  "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-gnu-latest.zip": "4cd2ee55b75f7cb7c935eeb20f8c22f17e1453009cf1af1ff8b42f7986cba201",
+  "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-macos-aarch64-latest.zip": "4b8c7cf06c9b1c640bf48efdb92f0ab6857cac2836f591f3642c81d2d2f0813f",
 }

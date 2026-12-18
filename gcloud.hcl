@@ -45,19 +45,16 @@ version "360.0.0" "387.0.0" "388.0.0" "389.0.0" "390.0.0" "391.0.0" "392.0.0"
         "554.0.0" "555.0.0" "556.0.0" "557.0.0" "558.0.0" "559.0.0" "560.0.0" "561.0.0"
         "562.0.0" "563.0.0" "564.0.0" "565.0.0" "566.0.0" "567.0.0" "568.0.0" "569.0.0"
         "570.0.0" "571.0.0" "572.0.0" "573.0.0" "574.0.0" "575.0.0" "575.0.1" "576.0.0"
-        "577.0.0" "578.0.0" "579.0.0" "580.0.0" "581.0.0" "582.0.0" "583.0.0" {
+        "577.0.0" "578.0.0" "579.0.0" "580.0.0" "581.0.0" "582.0.0" "583.0.0" "596.0.0" {
   env = {
     "CLOUDSDK_PYTHON": "python3",
   }
 
   auto-version {
-    html {
-      url = "https://cloud.google.com/sdk/docs/release-notes"
-      xpath = "//h2/text()"
+    json {
+      url = "https://dl.google.com/dl/cloudsdk/channels/rapid/components-2.json"
+      jq = ".version"
     }
-
-    // Turns '405.0.0 (2022-10-04)' from 'html' to '405.0.0'
-    version-pattern = "(.*) "
   }
 }
 
@@ -924,4 +921,8 @@ sha256sums = {
   "https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-583.0.0-darwin-x86_64.tar.gz": "44c73d179d9e61aa3a191bedb852d580d78049c35134749755abd21b9bd4bdf0",
   "https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-583.0.0-linux-x86_64.tar.gz": "0b2b8243561a9b5d1974c71709ee1ec11d63ea2544b287232aa35166f426b177",
   "https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-583.0.0-darwin-arm.tar.gz": "d2fce00d0ad59ebecfe2b8184765d6eab041ec9f415ef52573aae85fc04be79f",
+  "https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-596.0.0-darwin-arm.tar.gz": "f89cf71c9e5332b08734172128b8d4730aa2d7126b9659f1d54bffe84f16751d",
+  "https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-596.0.0-darwin-x86_64.tar.gz": "2837db2e7f2fdb0ed9c39c747f4256a7412c36a1c7116b968afc0ac6fd3c45d7",
+  "https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-596.0.0-linux-arm.tar.gz": "6273e030a9a6fad59f5fac7dd9e41c2abf69957bbbd23504f64fd5b1fa3c08b1",
+  "https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-596.0.0-linux-x86_64.tar.gz": "aed142da5aad202cd0205c9b6ea6c7b91e1d6c832508401f9784c16564249fce",
 }

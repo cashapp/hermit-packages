@@ -10,7 +10,21 @@ platform "linux" "amd64" {
   source = "https://github.com/yshavit/mdq/releases/download/v${version}/mdq-ubuntu.zip"
 }
 
-version "0.3.1" "0.3.0" "0.4.0" "0.4.1" "0.5.0" {
+version "0.3.1" "0.3.0" "0.4.0" "0.4.1" "0.5.0" {}
+
+version "0.10.0" {
+  platform "linux" "amd64" {
+    source = "https://github.com/yshavit/mdq/releases/download/v${version}/mdq-linux-x64.tar.gz"
+  }
+
+  platform "darwin" "arm64" {
+    source = "https://github.com/yshavit/mdq/releases/download/v${version}/mdq-macos-arm64.tar.gz"
+  }
+
+  platform "darwin" "amd64" {
+    unsupported = true
+  }
+
   auto-version {
     github-release = "yshavit/mdq"
   }
@@ -27,4 +41,6 @@ sha256sums = {
   "https://github.com/yshavit/mdq/releases/download/v0.4.1/mdq-macos.zip": "c3601e38fdf0a43bc0e9ba739b1b473c3237dcf69fd2373365176713e54ec5b1",
   "https://github.com/yshavit/mdq/releases/download/v0.5.0/mdq-ubuntu.zip": "3bdc33a7227b3890e71d678f663a7e31b84778810c8d738b62d4301add008c38",
   "https://github.com/yshavit/mdq/releases/download/v0.5.0/mdq-macos.zip": "23f095094fd268b8112eaed13bb4705696db89febf93920a00a5ecfd9c965d9e",
+  "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-linux-x64.tar.gz": "de00a4dcbfb4cc2f59152b52ae774702343fdc82e6cd4f87a2a40c7be09935d7",
+  "https://github.com/yshavit/mdq/releases/download/v0.10.0/mdq-macos-arm64.tar.gz": "e5bcc6ec66c01b6cdda68e15dc8d4fcbc5d6c6d8cf417fb25b0d75d0a660360f",
 }

@@ -59,12 +59,6 @@ version "4.4.1" "4.4.4" "4.5.0" "4.5.1" "4.6.0" "4.6.1" "4.6.2" "4.7.0" "4.7.1" 
         "5.0.2" "5.0.3" "5.1.0" "4.9.5" "5.1.1" "5.1.2" "5.2.0" "5.2.1" "5.2.2" "5.2.3" "5.2.4"
         "5.2.5" "5.3.0" "5.3.1" "5.3.2" "5.4.0" "5.4.1" "5.4.2" "5.5.0" "5.5.1" "5.5.2" "5.6.0"
         "5.6.1" "5.6.2" "5.7.0" "5.7.1" "5.8.0" "5.8.1" "5.8.2" "5.8.3" "5.8.4" "5.8.6" "5.8.7" {
-  auto-version {
-    github-release = "containers/podman"
-    ignore-invalid-versions = true
-    version-pattern = "^v([4-9]\\.[0-9]+\\.[0-9]+)$"
-  }
-
   platform "linux" {
     source = "https://github.com/containers/podman/releases/download/v${version}/podman-remote-static-linux_${arch}.tar.gz"
 
@@ -74,6 +68,25 @@ version "4.4.1" "4.4.4" "4.5.0" "4.5.1" "4.6.0" "4.6.1" "4.6.2" "4.7.0" "4.7.1" 
         to = "${root}/podman"
       }
     }
+  }
+}
+
+version "6.2.1" {
+  platform "darwin" "amd64" {
+    unsupported = true
+  }
+
+  platform "linux" {
+    on "unpack" {
+      rename {
+        from = "${root}/bin/podman-remote-static-linux_${arch}"
+        to = "${root}/podman"
+      }
+    }
+  }
+
+  auto-version {
+    github-release = "containers/podman"
   }
 }
 
@@ -340,4 +353,7 @@ sha256sums = {
   "https://github.com/containers/podman/releases/download/v5.8.7/podman-remote-release-darwin_amd64.zip": "4d69d9cbea91c65631c0e58b5a32d28014a44b1ef0503d33c571fd1e449c94c9",
   "https://github.com/containers/podman/releases/download/v5.8.7/podman-remote-release-darwin_arm64.zip": "160ea18e230ac88b0baeb127ac155b40db6036e3b6376d4c4a0fdde4ceec6857",
   "https://github.com/containers/podman/releases/download/v5.8.7/podman-remote-static-linux_arm64.tar.gz": "0d39ac7ea273f9b165bc34a09be2f5017bf7a11a869c015ca9423aea87a78fe1",
+  "https://github.com/containers/podman/releases/download/v6.2.1/podman-remote-release-darwin_arm64.zip": "c53ea525e5e902dd02bd0382299b6742c0ebc1955f38853e64a16290da9127ba",
+  "https://github.com/containers/podman/releases/download/v6.2.1/podman-remote-static-linux_amd64.tar.gz": "e2cb9cf9e3aa486cda4dea18036ee3c99af7a80a8145d49a16e6ea9c59bd4d2a",
+  "https://github.com/containers/podman/releases/download/v6.2.1/podman-remote-static-linux_arm64.tar.gz": "297c693a58d49fc3e42756b0105ba5dbf302b7d102fc162ef29090bd675491c6",
 }

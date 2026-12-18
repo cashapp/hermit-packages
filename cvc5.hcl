@@ -1,22 +1,18 @@
 description = "cvc5 is an open-source automatic theorem prover for Satisfiability Modulo Theories (SMT) problems."
-binaries = ["cvc5"]
-source = "https://github.com/cvc5/cvc5/releases/download/cvc5-${version}/cvc5-${suffix}"
-
-on "unpack" {
-  rename {
-    from = "${root}/cvc5-${suffix}"
-    to = "${root}/cvc5"
-  }
-}
-
-vars = {
-  "os_": "${os}",
-}
 
 version "1.0.1" "1.0.2" "1.0.3" "1.0.4" "1.0.5" "1.0.6" "1.0.7" "1.0.8" "1.0.9" "1.1.0" {
-  auto-version {
-    github-release = "cvc5/cvc5"
-    version-pattern = "cvc5-(.*)"
+  binaries = ["cvc5"]
+  source = "https://github.com/cvc5/cvc5/releases/download/cvc5-${version}/cvc5-${suffix}"
+
+  on "unpack" {
+    rename {
+      from = "${root}/cvc5-${suffix}"
+      to = "${root}/cvc5"
+    }
+  }
+
+  vars = {
+    "os_": "${os}",
   }
 
   platform "linux" {
@@ -37,6 +33,30 @@ version "1.0.1" "1.0.2" "1.0.3" "1.0.4" "1.0.5" "1.0.6" "1.0.7" "1.0.8" "1.0.9" 
     vars = {
       "suffix": "${os_}-${arch}",
     }
+  }
+}
+
+version "1.5.0" {
+  binaries = ["bin/cvc5"]
+  strip = 1
+  source = "https://github.com/cvc5/cvc5/releases/download/cvc5-${version}/cvc5-${os_}-${arch_}-static.zip"
+  vars = { "arch_": "${arch}" }
+
+  platform "amd64" {
+    vars = { "arch_": "x86_64" }
+  }
+
+  platform "linux" {
+    vars = { "os_": "Linux" }
+  }
+
+  platform "darwin" {
+    vars = { "os_": "macOS" }
+  }
+
+  auto-version {
+    github-release = "cvc5/cvc5"
+    version-pattern = "cvc5-(.*)"
   }
 }
 
@@ -71,4 +91,8 @@ sha256sums = {
   "https://github.com/cvc5/cvc5/releases/download/cvc5-1.1.0/cvc5-macOS-arm64": "9b912ff93781f5b323dc5149061235d2632edd5fb869d54887614bb624945412",
   "https://github.com/cvc5/cvc5/releases/download/cvc5-1.1.0/cvc5-Linux": "2fb4e27aecf6e24c3c246ef90aa6a492ed793a6fe5a38ac2e51f231101bc7ff5",
   "https://github.com/cvc5/cvc5/releases/download/cvc5-1.1.0/cvc5-macOS": "f4220fd787c796cc7d136e0bd1c6969154838bd02478f76a74b9fa0aaea585c3",
+  "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-Linux-arm64-static.zip": "c45433d352b5ca1af8ccbccd222cc2e2fa4e7b0d83a7a86372e02e2d49883f7e",
+  "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-Linux-x86_64-static.zip": "1627d6a1debbb64d1f7ae3659233d8e14e1ac53db22c1f4e5663da8972ddd6a6",
+  "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-macOS-arm64-static.zip": "6958a0816f2dffda05ba1fa576e4614fceeaf58651132c5e5100860f304694de",
+  "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-macOS-x86_64-static.zip": "5eafe31654d60024bc8c125241a21ed815acffcf996cbadb894530773e9637c1",
 }

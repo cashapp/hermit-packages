@@ -1,11 +1,13 @@
 description = "Statically typed programming language"
 requires = ["jre"]
 // Do not expose "kotlinc" to prevent a conflict with "kotlin"
-binaries = ["bin/cinterop", "bin/generate-platform", "bin/jsinterop", "bin/klib", "bin/konan-lldb", "bin/konanc", "bin/kotlinc-native", "bin/run_konan"]
+binaries = ["bin/cinterop", "bin/generate-platform", "bin/klib", "bin/konan-lldb", "bin/konanc", "bin/kotlinc-native", "bin/run_konan"]
 test = "kotlinc-native -version"
 strip = 1
 
 version "1.5.0" "1.5.20" "1.5.21" {
+  binaries = ["bin/jsinterop"]
+
   platform "linux" {
     source = "https://github.com/JetBrains/kotlin/releases/download/v${version}/kotlin-native-linux-${version}.tar.gz"
   }
@@ -18,12 +20,28 @@ version "1.5.0" "1.5.20" "1.5.21" {
 version "1.5.30" "1.5.31" "1.6.0" "1.6.10" "1.6.20" "1.6.21" "1.7.0" "1.7.10" "1.7.20"
         "1.7.21" "1.8.0" "1.8.10" "1.8.20" "1.8.21" "1.8.22" "1.9.0" "1.9.10" "1.9.20" "1.9.21"
         "1.9.22" "1.9.23" "1.9.24" "1.9.25" {
+  binaries = ["bin/jsinterop"]
+
   platform "linux" {
     source = "https://github.com/JetBrains/kotlin/releases/download/v${version}/kotlin-native-linux-x86_64-${version}.tar.gz"
   }
 
   platform "darwin" {
     source = "https://github.com/JetBrains/kotlin/releases/download/v${version}/kotlin-native-macos-${xarch}-${version}.tar.gz"
+  }
+}
+
+version "2.5.0" {
+  platform "linux" "amd64" {
+    source = "https://github.com/JetBrains/kotlin/releases/download/v${version}/kotlin-native-prebuilt-linux-x86_64-${version}.tar.gz"
+  }
+
+  platform "darwin" "arm64" {
+    source = "https://github.com/JetBrains/kotlin/releases/download/v${version}/kotlin-native-prebuilt-macos-aarch64-${version}.tar.gz"
+  }
+
+  platform "darwin" "amd64" {
+    unsupported = true
   }
 
   auto-version {
@@ -107,4 +125,6 @@ sha256sums = {
   "https://github.com/JetBrains/kotlin/releases/download/v1.9.25/kotlin-native-linux-x86_64-1.9.25.tar.gz": "c1fc64184ba99159455b77790966fda826639387b7426b47524aa00d7744c33d",
   "https://github.com/JetBrains/kotlin/releases/download/v1.9.25/kotlin-native-macos-x86_64-1.9.25.tar.gz": "eb1edc363e44e8ab44b46b9dfc2109a45b2921686f03bfa3904b775708df4e8d",
   "https://github.com/JetBrains/kotlin/releases/download/v1.9.25/kotlin-native-macos-aarch64-1.9.25.tar.gz": "c384c6d21787e3bfad6dfc4c53f5e0821e9a8e02931a158394595a632788113f",
+  "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-linux-x86_64-2.5.0.tar.gz": "1f45603592211f0bd5c23d31f9846625de4bc16a68c7c50011e2e1a82782c253",
+  "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-macos-aarch64-2.5.0.tar.gz": "70c5e9fd067b3f687ab9f176842b353972cbd675945cf2ed4a1f298c21112d19",
 }

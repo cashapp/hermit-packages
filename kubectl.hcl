@@ -33,38 +33,17 @@ version "1.31.0" "1.31.1" "1.31.2" "1.31.3" "1.31.4" "1.31.5" {
 }
 
 version "1.32.0" "1.32.1" "1.32.11" "1.32.12" "1.32.13" {
-  auto-version {
-    html {
-      url = "https://kubernetes.io/releases/"
-      xpath = "//h3[contains(@id, 'release-v1-32')]/following-sibling::div//span[contains(@class, 'release-prevpatches')]/a[last()]/text()"
-    }
-  }
 }
 
 version "1.33.0" "1.33.7" "1.33.8" "1.33.9" {
-  auto-version {
-    html {
-      url = "https://kubernetes.io/releases/"
-      xpath = "//h3[contains(@id, 'release-v1-33')]/following-sibling::div//span[contains(@class, 'release-prevpatches')]/a[last()]/text()"
-    }
-  }
 }
 
 version "1.34.0" "1.34.3" "1.34.4" "1.34.5" {
-  auto-version {
-    html {
-      url = "https://kubernetes.io/releases/"
-      xpath = "//h3[contains(@id, 'release-v1-34')]/following-sibling::div//span[contains(@class, 'release-prevpatches')]/a[last()]/text()"
-    }
-  }
 }
 
-version "1.35.0" "1.34.3" "1.35.1" "1.35.2" {
+version "1.35.0" "1.35.1" "1.35.2" "1.38.0" {
   auto-version {
-    html {
-      url = "https://kubernetes.io/releases/"
-      xpath = "//h3[contains(@id, 'release-v1-35')]/following-sibling::div//span[contains(@class, 'release-prevpatches')]/a[last()]/text()"
-    }
+    github-release = "kubernetes/kubernetes"
   }
 }
 
@@ -302,4 +281,8 @@ sha256sums = {
   "https://dl.k8s.io/release/v1.34.5/bin/linux/amd64/kubectl": "6a17dd8387783b3144a65535e38d02c351027e9718ea34a6c360476cb26d28bb",
   "https://dl.k8s.io/release/v1.34.5/bin/darwin/arm64/kubectl": "0c0b575db594e0f8842aa44e5d36b224bb9f8bf4b92cd34c0547d29b61a0277f",
   "https://dl.k8s.io/release/v1.35.2/bin/darwin/arm64/kubectl": "b0b59cdd7ba20ca20b85214943100e578dd50ddd85242fcddf277a87c2249706",
+  "https://dl.k8s.io/release/v1.38.0/bin/darwin/amd64/kubectl": "6794699814a5bb1f461b8ce06b6c4edde128273810d683032be8a2a752496f68",
+  "https://dl.k8s.io/release/v1.38.0/bin/darwin/arm64/kubectl": "6a684d35df8804a63611144380b918cbcc0874a316f0c41917fbb1c167b2b978",
+  "https://dl.k8s.io/release/v1.38.0/bin/linux/amd64/kubectl": "1926169e7cc6b4db41157ea544fb523ef2bf610602d2685839e5628fea9c6cdd",
+  "https://dl.k8s.io/release/v1.38.0/bin/linux/arm64/kubectl": "221b7e17e75568a6b65f8c73e8c2db5392784c0083328b83e9c80e603817eee0",
 }

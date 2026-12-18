@@ -1,16 +1,26 @@
 description = "Cargo subcommand `release`: everything about releasing a rust crate."
 binaries = ["cargo-release"]
 
-platform "darwin" {
-  source = "https://github.com/crate-ci/cargo-release/releases/download/v${version}/cargo-release-v${version}-x86_64-apple-darwin.tar.gz"
-}
-
-platform "linux" "amd64" {
-  source = "https://github.com/crate-ci/cargo-release/releases/download/v${version}/cargo-release-v${version}-x86_64-unknown-linux-gnu.tar.gz"
-}
-
 version "0.25.6" "0.25.7" "0.25.8" "0.25.10" "0.25.11" "0.25.12" "0.25.13" "0.25.14"
         "0.25.15" "0.25.16" "0.25.17" {
+  platform "darwin" {
+    source = "https://github.com/crate-ci/cargo-release/releases/download/v${version}/cargo-release-v${version}-x86_64-apple-darwin.tar.gz"
+  }
+
+  platform "linux" "amd64" {
+    source = "https://github.com/crate-ci/cargo-release/releases/download/v${version}/cargo-release-v${version}-x86_64-unknown-linux-gnu.tar.gz"
+  }
+}
+
+version "1.1.7" {
+  platform "darwin" {
+    source = "https://github.com/crate-ci/cargo-release/releases/download/v${version}/cargo-release-v${version}-${xarch}-apple-darwin.tar.gz"
+  }
+
+  platform "linux" {
+    source = "https://github.com/crate-ci/cargo-release/releases/download/v${version}/cargo-release-v${version}-${xarch}-unknown-linux-musl.tar.gz"
+  }
+
   auto-version {
     github-release = "crate-ci/cargo-release"
   }
@@ -39,4 +49,8 @@ sha256sums = {
   "https://github.com/crate-ci/cargo-release/releases/download/v0.25.16/cargo-release-v0.25.16-x86_64-apple-darwin.tar.gz": "55c209831db3900c8a9e8604d1f063fe57ccf5470acf91a1064ed462c63cb173",
   "https://github.com/crate-ci/cargo-release/releases/download/v0.25.17/cargo-release-v0.25.17-x86_64-unknown-linux-gnu.tar.gz": "55dfb925662d5f6a1cee0c610e49c04f907556fe17e12cc9ad02fe70c090c3a4",
   "https://github.com/crate-ci/cargo-release/releases/download/v0.25.17/cargo-release-v0.25.17-x86_64-apple-darwin.tar.gz": "87e81d619bdb8bedd247889c3c750dd655441e8bb7f1d372eff95d94c08532c0",
+  "https://github.com/crate-ci/cargo-release/releases/download/v1.1.7/cargo-release-v1.1.7-aarch64-apple-darwin.tar.gz": "39e1121c5e9671b0ff4703692b7ce2d9576c540118869091b7ad85a15187d129",
+  "https://github.com/crate-ci/cargo-release/releases/download/v1.1.7/cargo-release-v1.1.7-aarch64-unknown-linux-musl.tar.gz": "5fe8e87ad62dcb5e517f1504aa79b81022599b19b0cadb066af07d0996b0b90a",
+  "https://github.com/crate-ci/cargo-release/releases/download/v1.1.7/cargo-release-v1.1.7-x86_64-apple-darwin.tar.gz": "9abd1bb84a581e982e4ae00a4c4413c14657b4cba8cd76b0eb003e00fe361a7a",
+  "https://github.com/crate-ci/cargo-release/releases/download/v1.1.7/cargo-release-v1.1.7-x86_64-unknown-linux-musl.tar.gz": "9e04ae8b068f52788ce301cabaf34c4b3f0c945793d02c88442b561073f6bdb1",
 }

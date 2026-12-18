@@ -14,7 +14,8 @@ platform "linux" "amd64" {
 version "4.2.0" {
   auto-version {
     github-release = "cashapp/hermit-build"
-    version-pattern = "wrk-(.*)"
+    ignore-invalid-versions = true
+    version-pattern = "^wrk-(.*)$"
   }
 }
 

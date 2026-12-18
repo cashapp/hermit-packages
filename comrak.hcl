@@ -35,7 +35,13 @@ platform "linux" {
   }
 }
 
-version "0.48.0" "0.49.0" "0.50.0" "0.51.0" "0.52.0" "0.53.0" "0.54.0" "0.55.0" {
+version "0.48.0" "0.49.0" "0.50.0" "0.51.0" "0.52.0" "0.53.0" "0.54.0" "0.55.0" {}
+
+version "1.4.0" {
+  platform "darwin" "amd64" {
+    unsupported = true
+  }
+
   auto-version {
     github-release = "kivikakk/comrak"
   }
@@ -74,4 +80,7 @@ sha256sums = {
   "https://github.com/kivikakk/comrak/releases/download/v0.55.0/comrak-0.55.0-aarch64-apple-darwin": "cdb6df0078fc50354aad1d16b73571650ddf913a6701718a2d27219458655226",
   "https://github.com/kivikakk/comrak/releases/download/v0.55.0/comrak-0.55.0-aarch64-unknown-linux-musl": "7036b0b4bc3f5fef983c6c1ca0d63123ecee6a968d50c901b1bbbcf1f3f0f157",
   "https://github.com/kivikakk/comrak/releases/download/v0.55.0/comrak-0.55.0-x86_64-apple-darwin": "3b978ae228217955d967f0d3ad231879cd0788e89a6f6fb25629f56d2e461e99",
+  "https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-apple-darwin": "211ec0fe31a5c4491724f980ee9f2ecc3ba80fd4c06b98da6ac82191161c8be8",
+  "https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-unknown-linux-musl": "b94537c56aa6173743f435ed96f27fd169084f10a16d0dda1b61b4eb72912470",
+  "https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-unknown-linux-musl": "8f2ea782c1036dd8b336cb7298a1fc9bd998286540752ac210b1e727dce97478",
 }

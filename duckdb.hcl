@@ -22,7 +22,17 @@ version "0.4.0" {
 version "0.5.0" "0.5.1" "0.6.0" "0.6.1" "0.7.0" "0.7.1" "0.8.0" "0.8.1" "0.9.0" "0.9.1"
         "0.9.2" "0.10.0" "0.10.1" "0.10.2" "0.10.3" "1.0.0" "1.1.0" "1.1.1" "1.1.2" "1.1.3"
         "1.2.0" "1.2.1" "1.2.2" "1.3.0" "1.3.1" "1.3.2" "1.4.0" "1.4.1" "1.4.2" "1.4.3" "1.4.4"
-        "1.5.0" "1.5.1" "1.5.2" "1.5.3" "1.5.4" "1.5.5" "1.5.6" {
+        "1.5.0" "1.5.1" "1.5.2" "1.5.3" "1.5.4" "1.5.5" "1.5.6" {}
+
+version "2.0.1" {
+  platform "linux" {
+    source = "https://github.com/duckdb/duckdb/releases/download/v${version}/duckdb-cli-linux-${arch}.tar.gz"
+  }
+
+  platform "darwin" {
+    source = "https://github.com/duckdb/duckdb/releases/download/v${version}/duckdb-cli-osx-${arch}.tar.gz"
+  }
+
   auto-version {
     github-release = "duckdb/duckdb"
   }
@@ -130,4 +140,8 @@ sha256sums = {
   "https://github.com/duckdb/duckdb/releases/download/v1.5.5/duckdb_cli-linux-amd64.zip": "08c0ca117111fcede14239d0093792352befdc174218c344d232c13279643d05",
   "https://github.com/duckdb/duckdb/releases/download/v1.5.6/duckdb_cli-osx-universal.zip": "80a80c68736bd7dea53e8b02447e9759db0c8596ea156476ba396c44f54c5810",
   "https://github.com/duckdb/duckdb/releases/download/v1.5.6/duckdb_cli-linux-amd64.zip": "6e89deac1ebbc36eed0291caf8b567b030c7b86ac35998f71854e22b3c5d5e2f",
+  "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-linux-amd64.tar.gz": "b676268be4d39e4e41a904442c9796c9914e645cc085c7505f048f2c992b5eca",
+  "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-linux-arm64.tar.gz": "84e37891fcc45c887e30220f51a4914995cd8174139e87f8efd311ac83c956a7",
+  "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-osx-amd64.tar.gz": "f63131b6e1e69ded1a55e0b96f2f1d77658e4cf5b666346487c927820a4d53c5",
+  "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-osx-arm64.tar.gz": "7809dc1ea9215db53f76bdd539e38186c2310b6a3b5800581bf65876048556aa",
 }

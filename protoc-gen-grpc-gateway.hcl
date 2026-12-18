@@ -21,12 +21,18 @@ on "unpack" {
   }
 }
 
-version "1.16.0" "2.7.3" "2.8.0" "2.9.0" "2.10.0" "2.10.1" "2.10.2" "2.10.3" "2.11.0"
+version "1.16.0" "2.7.3" "2.8.0" "2.9.0" "2.10.0" "2.10.1" {
+  platform "arm64" {
+    unsupported = true
+  }
+}
+
+version "2.10.2" "2.10.3" "2.11.0"
         "2.11.1" "2.11.2" "2.11.3" "2.12.0" "2.13.0" "2.14.0" "2.15.0" "2.15.1" "2.15.2"
         "2.16.0" "2.16.2" "2.17.0" "2.17.1" "2.18.0" "2.18.1" "2.19.0" "2.19.1" "2.20.0"
         "2.21.0" "2.22.0" "2.23.0" "2.24.0" "2.25.1" "2.26.0" "2.26.1" "2.26.2" "2.26.3"
         "2.27.0" "2.27.1" "2.27.2" "2.27.3" "2.27.4" "2.27.5" "2.27.6" "2.27.7" "2.27.8"
-        "2.28.0" "2.29.0" {
+        "2.28.0" "2.29.0" "2.35.0" {
   auto-version {
     github-release = "grpc-ecosystem/grpc-gateway"
   }
@@ -168,4 +174,8 @@ sha256sums = {
   "https://github.com/grpc-ecosystem/grpc-gateway/releases/download/v2.29.0/protoc-gen-grpc-gateway-v2.29.0-darwin-x86_64": "24fe82a484157b44abb5ff412cb20bcec3ac3727947103c99492e5f8ad81a8e2",
   "https://github.com/grpc-ecosystem/grpc-gateway/releases/download/v2.29.0/protoc-gen-grpc-gateway-v2.29.0-linux-arm64": "4f13332426088d340ccb55acf935508a5b619e39024147bc9638420f849e3bb7",
   "https://github.com/grpc-ecosystem/grpc-gateway/releases/download/v2.29.0/protoc-gen-grpc-gateway-v2.29.0-linux-x86_64": "0bd447949772f63fc52d7c63e0cb9f57dfa4070101f9ff44cad1d8900e1dd069",
+  "https://github.com/grpc-ecosystem/grpc-gateway/releases/download/v2.35.0/protoc-gen-grpc-gateway-v2.35.0-darwin-arm64": "e36fdd617805e0bd1cbf9ed338359636cae78331a26f782cfc6d2760f8f203cc",
+  "https://github.com/grpc-ecosystem/grpc-gateway/releases/download/v2.35.0/protoc-gen-grpc-gateway-v2.35.0-darwin-x86_64": "b79128c87e0c8c71d13622dc3abddfba7d74af8c8b77b0adb6a6874cbd64c2af",
+  "https://github.com/grpc-ecosystem/grpc-gateway/releases/download/v2.35.0/protoc-gen-grpc-gateway-v2.35.0-linux-arm64": "5c3ba39255998e1994569c410821e92536946a939c4dad1bcd4123d39c43d33f",
+  "https://github.com/grpc-ecosystem/grpc-gateway/releases/download/v2.35.0/protoc-gen-grpc-gateway-v2.35.0-linux-x86_64": "793dd39d8b057cfa05afb669d9a723c159a8e6aa549ebba648dbdf722fde4674",
 }

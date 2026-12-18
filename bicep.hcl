@@ -2,12 +2,18 @@ description = "Bicep is a Domain Specific Language (DSL) for deploying Azure res
 binaries = ["bicep"]
 test = "bicep --help"
 
-version "0.4.451" "0.4.613" "0.4.1008" "0.4.1124" "0.4.1272" "0.4.1318" "0.5.6"
+version "0.4.451" "0.4.613" "0.4.1008" {
+  platform "arm64" {
+    unsupported = true
+  }
+}
+
+version "0.4.1124" "0.4.1272" "0.4.1318" "0.5.6"
         "0.6.1" "0.6.11" "0.6.18" "0.7.4" "0.8.2" "0.8.9" "0.9.1" "0.10.13" "0.10.61" "0.11.1"
         "0.12.1" "0.12.40" "0.13.1" "0.14.6" "0.14.46" "0.14.85" "0.15.31" "0.16.1" "0.16.2"
         "0.17.1" "0.18.4" "0.19.5" "0.20.4" "0.21.1" "0.22.6" "0.23.1" "0.24.24" "0.25.3"
         "0.25.53" "0.26.54" "0.26.170" "0.27.1" "0.28.1" "0.29.45" "0.29.47" "0.30.3" "0.30.23"
-        "0.31.34" "0.31.92" "0.32.4" "0.33.13" "0.33.93" {
+        "0.31.34" "0.31.92" "0.32.4" "0.33.13" "0.33.93" "0.50.24" {
   auto-version {
     github-release = "Azure/bicep"
   }
@@ -193,4 +199,8 @@ sha256sums = {
   "https://github.com/Azure/bicep/releases/download/v0.21.1/bicep-osx-arm64": "6cf0abdfca5c1b6e4f75125f643c644a558996291a456a7221055d913f0eca89",
   "https://github.com/Azure/bicep/releases/download/v0.22.6/bicep-osx-arm64": "2a2ee8dc1b23a6444b4fa3815183a01a37b903c983416a7aadd48f1148e87aeb",
   "https://github.com/Azure/bicep/releases/download/v0.26.170/bicep-osx-arm64": "3cfee137453f1ad6d81889c6285443d9d05b9a23894f30e6060c35ebee94867b",
+  "https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-linux-arm64": "d14c0eca310fba0e57215b8b36c00f8e7bdd08cff82ed7ab30a749effc971f7d",
+  "https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-linux-x64": "34ed5bae619f0f3ed2a131ea8b297a4a7236ca848ff31118a36732b52885a01f",
+  "https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-osx-arm64": "73ad379452de172d53c552efd2c5352bd544fe375c03c4d76e38729646e4cd71",
+  "https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-osx-x64": "891f97bb29f1d02deae5f8da6b992e56b495cb3d2158fcd7f56b42715d8d5e1d",
 }
