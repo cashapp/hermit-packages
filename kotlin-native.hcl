@@ -1,11 +1,13 @@
 description = "Statically typed programming language"
 requires = ["jre"]
 // Do not expose "kotlinc" to prevent a conflict with "kotlin"
-binaries = ["bin/cinterop", "bin/generate-platform", "bin/jsinterop", "bin/klib", "bin/konan-lldb", "bin/konanc", "bin/kotlinc-native", "bin/run_konan"]
+binaries = ["bin/cinterop", "bin/generate-platform", "bin/klib", "bin/konan-lldb", "bin/konanc", "bin/kotlinc-native", "bin/run_konan"]
 test = "kotlinc-native -version"
 strip = 1
 
 version "1.5.0" "1.5.20" "1.5.21" {
+  binaries = ["bin/jsinterop"]
+
   platform "linux" {
     source = "https://github.com/JetBrains/kotlin/releases/download/v${version}/kotlin-native-linux-${version}.tar.gz"
   }
@@ -18,6 +20,8 @@ version "1.5.0" "1.5.20" "1.5.21" {
 version "1.5.30" "1.5.31" "1.6.0" "1.6.10" "1.6.20" "1.6.21" "1.7.0" "1.7.10" "1.7.20"
         "1.7.21" "1.8.0" "1.8.10" "1.8.20" "1.8.21" "1.8.22" "1.9.0" "1.9.10" "1.9.20" "1.9.21"
         "1.9.22" "1.9.23" "1.9.24" "1.9.25" {
+  binaries = ["bin/jsinterop"]
+
   platform "linux" {
     source = "https://github.com/JetBrains/kotlin/releases/download/v${version}/kotlin-native-linux-x86_64-${version}.tar.gz"
   }
