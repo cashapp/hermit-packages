@@ -7,7 +7,7 @@ jobs:
   auto-version:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@ee0669bd1cc54295c223e0bb666b733df41de1c5 # ratchet:actions/checkout@v2
+      - uses: actions/checkout@v2.7.0
         with:
           # Deploy keys are a bypass actor in the master ruleset, which lets
           # this job push directly. GITHUB_TOKEN cannot be granted a bypass.
