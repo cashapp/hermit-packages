@@ -13,11 +13,7 @@ on "unpack" {
 version "2.4.2" "2.7.3" "2.7.4" "2.7.5" "2.8.0" "2.8.2" "2.8.3" "2.8.4" "2.9.0" "2.9.1"
         "2.9.2" "2.9.3" "2.9.4" "2.9.5" "2.9.6" "3.0.0" "3.1.0" "3.1.1" "3.2.0" "3.2.1" "3.3.0"
         "3.3.2" "3.4.1" "3.4.2" "3.4.3" "3.5.0" "3.5.1" "3.5.2" "3.5.3" "3.5.4" "3.5.5" "3.5.6"
-        "3.5.7" "3.5.8" "3.6.0" "3.6.1" "3.6.2" "3.6.3" "3.6.4" "3.6.5" "3.6.6" "3.6.7" "3.6.8" {
-  auto-version {
-    github-release = "grafana/loki"
-  }
-}
+        "3.5.7" "3.5.8" "3.6.0" "3.6.1" "3.6.2" "3.6.3" "3.6.4" "3.6.5" "3.6.6" "3.6.7" "3.6.8" "3.6.11" {}
 
 sha256sums = {
   "https://github.com/grafana/loki/releases/download/v2.4.2/promtail-linux-amd64.zip": "570d1d69c2610f2283f9f758fb028a9d830dc39f75e2134ffa4a125cb7329b9c",
@@ -192,4 +188,8 @@ sha256sums = {
   "https://github.com/grafana/loki/releases/download/v3.6.8/promtail-darwin-amd64.zip": "9c418f9aea3ec5cb5bcad4ddbeccf8410610bc220e4fef2c610197edc2eba0c5",
   "https://github.com/grafana/loki/releases/download/v3.6.8/promtail-linux-arm64.zip": "c7fdd71c2ddadbf15c8a32cdee064484d8ba7fb253023ffd2e76eb5f3ab4d13b",
   "https://github.com/grafana/loki/releases/download/v3.6.8/promtail-darwin-arm64.zip": "210ada5b4ee6c72f417902a35bb1ff31c1c1a7a424686bfac4c18317ba5baa47",
+  "https://github.com/grafana/loki/releases/download/v3.6.11/promtail-darwin-amd64.zip": "c46ff50490790936f6e8a38b78aed30712033f4a51293c7703ccf95d28315482",
+  "https://github.com/grafana/loki/releases/download/v3.6.11/promtail-darwin-arm64.zip": "4e29d7fd15188539c1c35965c3827d5d21ee6748f18db92c058d7a43f117440a",
+  "https://github.com/grafana/loki/releases/download/v3.6.11/promtail-linux-amd64.zip": "f87d72358531cc7008a23667cc68cc726e75115cd08829507215e49b4ca921ec",
+  "https://github.com/grafana/loki/releases/download/v3.6.11/promtail-linux-arm64.zip": "fc7a2db7f02218e3a51c8d8469b8f0881653ffa56216389865baae8bf978adb5",
 }

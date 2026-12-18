@@ -34,7 +34,11 @@ platform "windows" {
   }
 }
 
-version "2.3.2" "2.4.4" "2.5.4" {
+version "2.3.2" "2.4.4" "2.5.4" {}
+
+version "2.7.4" {
+  source = "https://github.com/openbao/openbao/releases/download/v${version}/openbao_${version}_${os}_${arch}.${ext_}"
+
   auto-version {
     github-release = "openbao/openbao"
   }
@@ -53,4 +57,8 @@ sha256sums = {
   "https://github.com/openbao/openbao/releases/download/v2.4.4/bao_2.4.4_Darwin_arm64.tar.gz": "45f08a9f3faafa77b5d89b2616ef2d1d3f5cbb51da6c3d128f8372d06f2aae5f",
   "https://github.com/openbao/openbao/releases/download/v2.4.4/bao_2.4.4_Linux_arm64.tar.gz": "30a0e40ee4f267f3acf4f4c419ceb4b3f63fa9f460d7d51f747ba26e6abeaba3",
   "https://github.com/openbao/openbao/releases/download/v2.4.4/bao_2.4.4_Linux_x86_64.tar.gz": "a02f6e3e710616ae2687592a65bcbd72989500686d505bbd35ec5402b2847923",
+  "https://github.com/openbao/openbao/releases/download/v2.7.4/openbao_2.7.4_darwin_amd64.tar.gz": "e2a123f91a24b9c068ad5709c3fc5f81b716190a7129b7ec3497a55fc746115e",
+  "https://github.com/openbao/openbao/releases/download/v2.7.4/openbao_2.7.4_darwin_arm64.tar.gz": "b6eeaff4e61f884b497ce7eaf5324e9689747b93f5138dac9f53fdc915859791",
+  "https://github.com/openbao/openbao/releases/download/v2.7.4/openbao_2.7.4_linux_amd64.tar.gz": "07da74902ea02b35acf06dd5e446e02fd8dd982f82ca06a0ae6c4e27a38d0cd4",
+  "https://github.com/openbao/openbao/releases/download/v2.7.4/openbao_2.7.4_linux_arm64.tar.gz": "983ce6e4c9bc431d2f8767f72286bb4989859c3526ecc30c529d2c36a7c098b8",
 }

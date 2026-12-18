@@ -25,7 +25,11 @@ platform "linux" {
   }
 }
 
-version "0.1.1" "0.2.0" {
+version "0.1.1" "0.2.0" {}
+
+version "0.4.0" {
+  source = "https://github.com/uber-go/gopatch/releases/download/v${version}/gopatch_${os_}_${arch_}.tar.gz"
+
   auto-version {
     github-release = "uber-go/gopatch"
   }
@@ -40,4 +44,8 @@ sha256sums = {
   "https://github.com/uber-go/gopatch/releases/download/v0.2.0/gopatch_0.2.0_Darwin_arm64.tar.gz": "0aeec85bf785f3942acfaf37c4922d9f0a1d388b8ca2ed392c65cb4f13c2a395",
   "https://github.com/uber-go/gopatch/releases/download/v0.1.1/gopatch_0.1.1_Linux_arm64.tar.gz": "657371b6eb606211932121f2b1553a6911030d8ab50d220e7ba870ba64fa34a4",
   "https://github.com/uber-go/gopatch/releases/download/v0.2.0/gopatch_0.2.0_Linux_arm64.tar.gz": "815d7f333990d06e3f7dd03b94ab9ecc21078624a2a3f25ad02a5f4b8b7233c7",
+  "https://github.com/uber-go/gopatch/releases/download/v0.4.0/gopatch_Darwin_arm64.tar.gz": "8edde2a0452f0a851d95331098e0806ee48f8cd58e8efd0f39c7841784095a64",
+  "https://github.com/uber-go/gopatch/releases/download/v0.4.0/gopatch_Darwin_x86_64.tar.gz": "369e52ba80a75295ccf7d07b6fa047c30b5964e55c0a419420a2ef367d18bea7",
+  "https://github.com/uber-go/gopatch/releases/download/v0.4.0/gopatch_Linux_arm64.tar.gz": "e0e76dcefdd3cbebd1cbc894dbe2bc61c651ac1ae0370627c74bfb47ba950254",
+  "https://github.com/uber-go/gopatch/releases/download/v0.4.0/gopatch_Linux_x86_64.tar.gz": "4f675c47401d4892b3329d1538e1c94f7abae2b28c0d3f9f1b13de60a8492fd6",
 }

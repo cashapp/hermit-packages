@@ -1,15 +1,27 @@
 description = "OpenTelemetry Go Compile Instrumentation"
 binaries = ["otel-go"]
-source = "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v${version}/otel-${os}-${arch}"
 
-on "unpack" {
-  rename {
-    from = "${root}/otel-${os}-${arch}"
-    to = "${root}/otel-go"
+version "0.1.0" "0.2.0" {
+  source = "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v${version}/otel-${os}-${arch}"
+
+  on "unpack" {
+    rename {
+      from = "${root}/otel-${os}-${arch}"
+      to = "${root}/otel-go"
+    }
   }
 }
 
-version "0.1.0" "0.2.0" {
+version "1.3.0" {
+  source = "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v${version}/otelc-${os}-${arch}"
+
+  on "unpack" {
+    rename {
+      from = "${root}/otelc-${os}-${arch}"
+      to = "${root}/otel-go"
+    }
+  }
+
   auto-version {
     github-release = "open-telemetry/opentelemetry-go-compile-instrumentation"
   }
@@ -24,4 +36,8 @@ sha256sums = {
   "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v0.2.0/otel-linux-amd64": "149133ca47ef20e259a299ace5160cb40ebf87a2c5744df88f98c8a5775e5f8c",
   "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v0.2.0/otel-darwin-amd64": "10cecf10eaf7fa196b62c86331cd197999ac01f418929606f37269d21899f307",
   "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v0.2.0/otel-darwin-arm64": "4917d8335722fbdb0a628801cd208d723de50147218f4c90fc6abc51a17b4d40",
+  "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v1.3.0/otelc-darwin-amd64": "aa51f9054c44c9038ea8a0ecf7f8b91c8c2aaf30ee7ed35dbf50d16226ef6256",
+  "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v1.3.0/otelc-darwin-arm64": "d4a5ce01b0a6161294c1d9ac96d8c11770cd9e5d1a0c5a3d5385608291086159", // sadscan:disable sq.pii.cc.mc
+  "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v1.3.0/otelc-linux-amd64": "cb14e94132868ae95a5f0263df18e32cdc92e20c638234c91cc2461e4c139a47",
+  "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/releases/download/v1.3.0/otelc-linux-arm64": "b769a6c978eeb32ba2da4d5e465ee8c189326562d825eabfaf1759c9ce4d38ac",
 }

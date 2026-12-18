@@ -2,19 +2,27 @@ description = "moq is an Interface mocking tool using the Go programming languag
 binaries = ["moq"]
 test = "moq --version"
 
-darwin {
-  source = "https://github.com/matryer/moq/releases/download/v${version}/moq_${version}_macOS_all.tar.gz"
+source = "https://github.com/matryer/moq/releases/download/v${version}/${prefix}_${target}.tar.gz"
+
+platform "darwin" {
+  vars = { "target": "macOS_all" }
 }
 
 platform "linux" "amd64" {
-  source = "https://github.com/matryer/moq/releases/download/v${version}/moq_${version}_Linux_x86_64.tar.gz"
+  vars = { "target": "Linux_x86_64" }
 }
 
 platform "linux" "arm64" {
-  source = "https://github.com/matryer/moq/releases/download/v${version}/moq_${version}_Linux_arm64.tar.gz"
+  vars = { "target": "Linux_arm64" }
 }
 
 version "0.2.7" "0.3.0" "0.3.1" "0.3.2" {
+  vars = { "prefix": "moq_${version}" }
+}
+
+version "0.8.1" {
+  vars = { "prefix": "moq" }
+
   auto-version {
     github-release = "matryer/moq"
   }
@@ -33,4 +41,7 @@ sha256sums = {
   "https://github.com/matryer/moq/releases/download/v0.3.0/moq_0.3.0_Linux_arm64.tar.gz": "f209b2796792fba5245adc2ca7b0a54abadbb8b98a9e9fedac5f561dba6b2b7d",
   "https://github.com/matryer/moq/releases/download/v0.3.1/moq_0.3.1_Linux_arm64.tar.gz": "49783f85b5ea36c163f2f18c3506444de075f334ccf8b0c0db0e8229abf38deb",
   "https://github.com/matryer/moq/releases/download/v0.3.2/moq_0.3.2_Linux_arm64.tar.gz": "dc6c0dd6f1dea357b18e4bc9e54983327d5d5ad75347ab2f47baeef60e647bc6",
+  "https://github.com/matryer/moq/releases/download/v0.8.1/moq_Linux_arm64.tar.gz": "654860283dd8603279d847cc4c43ae08c0b630caa4a614436cceb857caf0253b",
+  "https://github.com/matryer/moq/releases/download/v0.8.1/moq_Linux_x86_64.tar.gz": "54655d8d53b6d975b3b78cdd8931a4eb59c4d4d99c11815ff3c2eb70d47f186e",
+  "https://github.com/matryer/moq/releases/download/v0.8.1/moq_macOS_all.tar.gz": "cb88fdb23a37908bc41a43aafdbbfbf54c6d3ee9b2151714a7e409a43284e1a6",
 }

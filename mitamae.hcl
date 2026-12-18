@@ -11,7 +11,11 @@ on "unpack" {
 }
 
 version "1.12.9" "1.12.10" "1.13.0" "1.13.1" "1.14.0" "1.14.1" "1.14.2" "1.14.3"
-        "1.14.4" {
+        "1.14.4" {}
+
+version "2.0.7" {
+  source = "https://github.com/itamae-kitchen/mitamae/releases/download/v${version}/mitamae-${xarch}-${os}"
+
   auto-version {
     github-release = "itamae-kitchen/mitamae"
   }
@@ -54,4 +58,8 @@ sha256sums = {
   "https://github.com/itamae-kitchen/mitamae/releases/download/v1.14.4/mitamae-aarch64-linux.tar.gz": "e84f7b00070c6fc64b8fd0242182d4913180764dea699be4adda2cfa2e8d0683",
   "https://github.com/itamae-kitchen/mitamae/releases/download/v1.14.4/mitamae-aarch64-darwin.tar.gz": "db5b2d3ac75e444dfb12aaa1b1074cc820f234b1071bfa08d7328b26d9bcde0f",
   "https://github.com/itamae-kitchen/mitamae/releases/download/v1.14.4/mitamae-x86_64-linux.tar.gz": "a4b80eb74e796b453916dfff739c3eaa8d3d794244a0805a423b22292afa7165",
+  "https://github.com/itamae-kitchen/mitamae/releases/download/v2.0.7/mitamae-aarch64-darwin": "e0090791005d9dbb0f7e45e6d3d522a5fbce718b4b98820c9446576531b5202f",
+  "https://github.com/itamae-kitchen/mitamae/releases/download/v2.0.7/mitamae-aarch64-linux": "57b0b9babfc34c20be1a621d94ba704207d5f2235197ecebf0d1626233c2bfcb",
+  "https://github.com/itamae-kitchen/mitamae/releases/download/v2.0.7/mitamae-x86_64-darwin": "f371ee7cc0564b559b835992cc4403933d374332b7af7fa2245737f16470b48d",
+  "https://github.com/itamae-kitchen/mitamae/releases/download/v2.0.7/mitamae-x86_64-linux": "c35b90de65034e4c2f0d74544ea9a7fd8f6b6450ec913d2b83e41627a1d52386",
 }

@@ -28,7 +28,13 @@ on "unpack" {
 
 version "0.25.1" "0.25.2" "0.25.3" "0.26.0" "0.26.1" "0.26.2" "0.26.3" "0.27.0"
         "0.27.1" "0.27.2" "0.28.0" "0.28.1" "0.28.2" "0.29.0" "0.29.1" "0.30.0" "0.30.1"
-        "0.30.2" "0.31.0" "0.31.1" "0.32.0" "0.32.1" "0.32.2" {
+        "0.30.2" "0.31.0" "0.31.1" "0.32.0" "0.32.1" "0.32.2" {}
+
+version "0.33.2" {
+  platform "darwin" "amd64" {
+    unsupported = true
+  }
+
   auto-version {
     github-release = "apple/pkl"
   }
@@ -127,4 +133,7 @@ sha256sums = {
   "https://github.com/apple/pkl/releases/download/0.32.2/pkl-macos-amd64": "3c4c914a75210d3f3292740b4a8d447f9f832e81b60720bec57221e884717eee",
   "https://github.com/apple/pkl/releases/download/0.32.2/pkl-macos-aarch64": "466952f0b30c93dfa36393a5b3695159917ce4291e3c936a18a0a240cfbe98e9",
   "https://github.com/apple/pkl/releases/download/0.32.2/pkl-linux-aarch64": "e60744e17d4ddc0257a35260998b5f98387b5d6a5e868317cccfbebe8d962ae3",
+  "https://github.com/apple/pkl/releases/download/0.33.2/pkl-linux-aarch64": "c40945073fe071d085bd17559a1d7d5ec105ef2dffff4ed0f93d2e3aa365a932",
+  "https://github.com/apple/pkl/releases/download/0.33.2/pkl-linux-amd64": "bbed52ae778a1b403a919e68587862149bdd4b6b6bbb869df4c92aa30bfb2dce",
+  "https://github.com/apple/pkl/releases/download/0.33.2/pkl-macos-aarch64": "7f9856933d5008707f784f799c9cb06cd2b7c9f154b53354b1b8a43a28dcf636",
 }

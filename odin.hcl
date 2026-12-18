@@ -2,22 +2,39 @@ description = "Odin Programming Language"
 binaries = ["odin"]
 test = "odin --version"
 
-platform "darwin" {
-  source = "https://github.com/odin-lang/Odin/releases/download/dev-${version}/odin-macos-${arch}-dev-${version}.zip"
-}
+version "2024-04" "2024-04a" "2024-05" "2024-06" "2024-07" "2024-08" "2024-09"
+        "2025-01" "2025-03" "2025-04" {
+  platform "darwin" {
+    source = "https://github.com/odin-lang/Odin/releases/download/dev-${version}/odin-macos-${arch}-dev-${version}.zip"
+  }
 
-platform "linux" "amd64" {
-  source = "https://github.com/odin-lang/Odin/releases/download/dev-${version}/odin-ubuntu-${arch}-dev-${version}.zip"
-}
+  platform "linux" "amd64" {
+    source = "https://github.com/odin-lang/Odin/releases/download/dev-${version}/odin-ubuntu-${arch}-dev-${version}.zip"
+  }
 
-on "unpack" {
-  run {
-    cmd = "/bin/bash -c 'unzip dist.zip && mv dist/* .'"
+  on "unpack" {
+    run {
+      cmd = "/bin/bash -c 'unzip dist.zip && mv dist/* .'"
+    }
   }
 }
 
-version "2024-04" "2024-04a" "2024-05" "2024-06" "2024-07" "2024-08" "2024-09"
-        "2025-01" "2025-03" "2025-04" {
+version "2026-12" {
+  test = "odin version"
+  strip = 1
+
+  platform "linux" {
+    source = "https://github.com/odin-lang/Odin/releases/download/dev-${version}/odin-linux-${arch}-dev-${version}.tar.gz"
+  }
+
+  platform "darwin" "arm64" {
+    source = "https://github.com/odin-lang/Odin/releases/download/dev-${version}/odin-macos-arm64-dev-${version}.tar.gz"
+  }
+
+  platform "darwin" "amd64" {
+    unsupported = true
+  }
+
   auto-version {
     github-release = "odin-lang/Odin"
     version-pattern = "dev-(.*)"
@@ -55,4 +72,7 @@ sha256sums = {
   "https://github.com/odin-lang/Odin/releases/download/dev-2025-04/odin-macos-amd64-dev-2025-04.zip": "ea48cb7242055b2eb0f94f715d5913a26e046b12e4637a7c23143b0b5794ddb1",
   "https://github.com/odin-lang/Odin/releases/download/dev-2025-04/odin-ubuntu-amd64-dev-2025-04.zip": "9ae733ee979859448e2393c991874d77f4644de07118dc83abea7f4840112188",
   "https://github.com/odin-lang/Odin/releases/download/dev-2025-04/odin-macos-arm64-dev-2025-04.zip": "edb2d3a9cff433d11438f28a130dedf857c214bb64089a8222293f466aa80066",
+  "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-linux-amd64-dev-2026-12.tar.gz": "ba6a84b22abf05827792352b859a573ddca5c25c7fd1743ca9194609b11fec01",
+  "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-linux-arm64-dev-2026-12.tar.gz": "5355be842234b095c9ba3389f41f269aa8f207046b0027de263fec18f106d935",
+  "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-macos-arm64-dev-2026-12.tar.gz": "bb143e9cfcab34212fe431d40d8b728d75e6d1fd6491d7c0fa91cf97e07ec1fe",
 }

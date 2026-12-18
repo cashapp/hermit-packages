@@ -21,7 +21,17 @@ version "1.4.0" "1.5.0" "1.6.0" "1.7.0" "1.8.0" "1.9.0" "1.10.1" "1.11.0" "1.13.
         "1.53.4" "1.53.5" "1.53.6" "1.53.7" "1.53.8" "1.54.0" "1.54.2" "1.55.0" "1.56.0"
         "1.56.1" "1.56.2" "1.56.3" "1.56.4" "1.56.5" "1.56.6" "1.56.7" "1.56.9" "1.57.4"
         "1.57.5" "1.57.6" "1.57.8" "1.57.9" "1.57.10" "1.57.11" "1.57.13" "1.58.0" "1.58.2"
-        "1.58.4" "1.58.6" "1.58.7" "1.58.8" "1.58.9" "1.58.10" "1.58.11" {
+        "1.58.4" "1.58.6" "1.58.7" "1.58.8" "1.58.9" "1.58.10" "1.58.11" {}
+
+version "2.0.6" {
+  platform "darwin" {
+    source = "https://github.com/encoredev/encore/releases/download/v${version}/encore-${xarch}-apple-darwin.tar.gz"
+  }
+
+  platform "linux" {
+    source = "https://github.com/encoredev/encore/releases/download/v${version}/encore-${xarch}-unknown-linux-gnu.tar.gz"
+  }
+
   auto-version {
     github-release = "encoredev/encore"
   }
@@ -560,4 +570,8 @@ sha256sums = {
   "https://d2f391esomvqpi.cloudfront.net/encore-1.58.11-linux_arm64.tar.gz": "5647d80192f0ceed4a554fe743fef7a48395e31a683579cb260bf2f768743ab8",
   "https://d2f391esomvqpi.cloudfront.net/encore-1.58.11-darwin_amd64.tar.gz": "b34822a887aa97f30592d831bb3ac571a0562c233a8563b0684e755b17be5c29",
   "https://d2f391esomvqpi.cloudfront.net/encore-1.58.11-darwin_arm64.tar.gz": "c14483f258a24ce591d1dfd676c2c4e45d302d6d5032e4bfc9dc184136ffccc6",
+  "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-apple-darwin.tar.gz": "daafcae43a7344e53952ab0c98cd94d029a1148a202cc2dc1f350683399edd7e",
+  "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-unknown-linux-gnu.tar.gz": "4c26fb0ef48b137c1b2f51a94a2692d3c3445682f87ee33eaf790c84455a4694",
+  "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-apple-darwin.tar.gz": "1c34ffe6b022a04e6a5d2ab349ae9e96c3d2a20d3971f86de884f6e07d02175d",
+  "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-unknown-linux-gnu.tar.gz": "024c1ecb79620bad77cfa4be5deaa94c67ee3052217bef5028052d9946a4f63a",
 }

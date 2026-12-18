@@ -8,7 +8,11 @@ platform "darwin" {
   source = "https://github.com/johnkerl/miller/releases/download/v${version}/miller-${version}-macos-${arch}.tar.gz"
 }
 
-version "6.6.0" "6.7.0" "6.8.0" {
+version "6.6.0" "6.7.0" "6.8.0" {}
+
+version "6.24.0" {
+  source = "https://github.com/johnkerl/miller/releases/download/v${version}/miller-${version}-${os}-${arch}.tar.gz"
+
   auto-version {
     github-release = "johnkerl/miller"
   }
@@ -27,4 +31,8 @@ sha256sums = {
   "https://github.com/johnkerl/miller/releases/download/v6.6.0/miller-6.6.0-linux-arm64.tar.gz": "2aeb0d10a441882fadfd0a7faf2a13dd8db72c0316f114a75acfab69fcfc1923",
   "https://github.com/johnkerl/miller/releases/download/v6.7.0/miller-6.7.0-linux-arm64.tar.gz": "ac4eb6f294c04c3e0304315e6b3a128f78e201d1b01e49e842eb10d6099e8abb",
   "https://github.com/johnkerl/miller/releases/download/v6.8.0/miller-6.8.0-linux-arm64.tar.gz": "73b0a5c6d2a7959feb78dd1b23d3ed9fb40f8c7254dfd8e54f3949fbc93b57ee",
+  "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-darwin-amd64.tar.gz": "0dfb23bb7707761c0757a0bf8532a5c12ac7dc6d81892b6723b4ec56332cc2b9",
+  "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-darwin-arm64.tar.gz": "a7dcddfecd6bcc63524586794342f76c70f16988dab94c5d8ae50aafb5791a72",
+  "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-amd64.tar.gz": "2077af0043ad9e65e9037a86d137779c6b48ee4e199810c7d58ddcf2068cb0d9",
+  "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-arm64.tar.gz": "dcceb5ed42e2f19b06886de4122636abe321f28ab01334e6d45675fee0def7f4",
 }

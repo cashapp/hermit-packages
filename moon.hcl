@@ -2,33 +2,44 @@ description = "A build system and repo management tool for the web ecosystem, wr
 binaries = ["moon"]
 test = "moon --version"
 
-platform "darwin" {
-  source = "https://github.com/moonrepo/moon/releases/download/%40moonrepo%2Fcli%40${version}/moon-${xarch}-apple-darwin"
-
-  on "unpack" {
-    rename {
-      from = "${root}/moon-${xarch}-apple-darwin"
-      to = "${root}/moon"
-    }
-  }
-}
-
-platform "linux" {
-  source = "https://github.com/moonrepo/moon/releases/download/%40moonrepo%2Fcli%40${version}/moon-${xarch}-unknown-linux-gnu"
-
-  on "unpack" {
-    rename {
-      from = "${root}/moon-${xarch}-unknown-linux-gnu"
-      to = "${root}/moon"
-    }
-  }
-}
-
 version "0.24.1" "0.24.3" "0.25.1" "0.25.3" "0.25.4" "0.26.0" "0.26.2" "0.26.3"
         "0.26.4" "0.26.5" "0.26.6" {
+  platform "darwin" {
+    source = "https://github.com/moonrepo/moon/releases/download/%40moonrepo%2Fcli%40${version}/moon-${xarch}-apple-darwin"
+
+    on "unpack" {
+      rename {
+        from = "${root}/moon-${xarch}-apple-darwin"
+        to = "${root}/moon"
+      }
+    }
+  }
+
+  platform "linux" {
+    source = "https://github.com/moonrepo/moon/releases/download/%40moonrepo%2Fcli%40${version}/moon-${xarch}-unknown-linux-gnu"
+
+    on "unpack" {
+      rename {
+        from = "${root}/moon-${xarch}-unknown-linux-gnu"
+        to = "${root}/moon"
+      }
+    }
+  }
+}
+
+version "2.6.10" {
+  strip = 1
+
+  platform "darwin" {
+    source = "https://github.com/moonrepo/moon/releases/download/v${version}/moon_cli-${xarch}-apple-darwin.tar.xz"
+  }
+
+  platform "linux" {
+    source = "https://github.com/moonrepo/moon/releases/download/v${version}/moon_cli-${xarch}-unknown-linux-gnu.tar.xz"
+  }
+
   auto-version {
     github-release = "moonrepo/moon"
-    version-pattern = "@moonrepo/cli@(.*)"
   }
 }
 
@@ -77,4 +88,8 @@ sha256sums = {
   "https://github.com/moonrepo/moon/releases/download/%40moonrepo%2Fcli%400.26.4/moon-aarch64-unknown-linux-gnu": "634beb2e4aea13713a9c05a34cb401ce71a29fb15919bee65b3e8aec04675735",
   "https://github.com/moonrepo/moon/releases/download/%40moonrepo%2Fcli%400.26.5/moon-aarch64-unknown-linux-gnu": "a2b002a2d0906fe20127dad78ee13fcd37504866144d0ca671c516cb135f3a57",
   "https://github.com/moonrepo/moon/releases/download/%40moonrepo%2Fcli%400.26.6/moon-aarch64-unknown-linux-gnu": "1cb7eb60cc57543f5c04d39bd5beba479cd84a31d3fa42efd9daff040d630af5",
+  "https://github.com/moonrepo/moon/releases/download/v2.6.10/moon_cli-aarch64-apple-darwin.tar.xz": "15e61ab837d9d8cfc7cabf6815ed5e25c5bb7e88505990a34cc075ec0ae5e026",
+  "https://github.com/moonrepo/moon/releases/download/v2.6.10/moon_cli-aarch64-unknown-linux-gnu.tar.xz": "3f530567efa0d037bed8840c3c5e010f5dacd5e011613d3affdc8dc43a60f68f",
+  "https://github.com/moonrepo/moon/releases/download/v2.6.10/moon_cli-x86_64-apple-darwin.tar.xz": "1e5a3070cc85d78501ce3f59199c10e1cdbae6f8fe7e261aad04e0c158023a76",
+  "https://github.com/moonrepo/moon/releases/download/v2.6.10/moon_cli-x86_64-unknown-linux-gnu.tar.xz": "30f9d112cb25aff4bcaa0752a6a22a31e2c18995514ee80eeda77a9f5989b864",
 }

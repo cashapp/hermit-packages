@@ -32,7 +32,13 @@ on "unpack" {
 
 version "0.17.1" "0.17.2" "0.19.1" "0.19.2" "0.19.3" "0.19.4" "0.19.5" "0.20.0"
         "0.21.0" "0.21.2" "0.21.5" "0.21.6" "0.21.7" "0.21.8" "0.21.9" "0.21.10" "0.22.0"
-        "0.23.0" "0.24.0" "0.24.1" "0.24.2" "0.25.0" "0.26.0" "0.27.0" "0.27.1" "0.27.2" {
+        "0.23.0" "0.24.0" "0.24.1" "0.24.2" "0.25.0" "0.26.0" "0.27.0" "0.27.1" "0.27.2" {}
+
+version "0.30.0" {
+  platform "amd64" {
+    vars = { "arch_": "x64" }
+  }
+
   auto-version {
     github-release = "nalgeon/sqlean"
   }
@@ -127,4 +133,8 @@ sha256sums = {
   "https://github.com/nalgeon/sqlean/releases/download/0.27.2/sqlean-linux-x86.zip": "88453122f516b6d511eb724bfa6ae16c3032ed9cf3c3bc9439a4d9b1a54a9073",
   "https://github.com/nalgeon/sqlean/releases/download/0.27.2/sqlean-macos-x86.zip": "a77f0bc7667e991cb052be9fbdb7c787949732cc435eb4a22811b27df81afafa",
   "https://github.com/nalgeon/sqlean/releases/download/0.27.2/sqlean-linux-arm64.zip": "1dc4a795053288df8cf584fcfcd45c1b733f717bc757f7e9e5219d9c28659f42",
+  "https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-linux-arm64.zip": "876a13061f1e700975c4e2d1717f7b4484c7b0f0854a2128c8412b164720eb0a",
+  "https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-linux-x64.zip": "33b73ddc3fa4391fa3b863cb8aa003ec0c5e2c1e7aa3a80fef66311f948ab648",
+  "https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-arm64.zip": "a4d0e80368fe0887cffc5f5c5b7cc06924f8ad5ae8faec0e97ae43ad5e59aba1",
+  "https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-x64.zip": "d4760c1d35a8c6baec0ee051ae5bfa7b5272f03509deec00069613690a87d1fc",
 }

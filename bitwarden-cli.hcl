@@ -27,7 +27,29 @@ version "2023.7.0" {
 
 version "2025.10.0" "2025.11.0" "2025.12.0" "2025.12.1" "2026.1.0" "2026.2.0"
         "2026.3.0" "2026.4.1" "2026.4.2" "2026.5.0" "2026.6.0" "2026.7.0" "2026.8.0" "2026.9.0"
-        "2026.9.1" "2026.10.0" "2026.10.1" {
+        "2026.9.1" "2026.10.0" "2026.10.1" {}
+
+version "2026.11.2" {
+  platform "linux" "amd64" {
+    source = "https://github.com/bitwarden/clients/releases/download/cli-v${version}/bw-bit-linux-${version}.zip"
+  }
+
+  platform "linux" "arm64" {
+    source = "https://github.com/bitwarden/clients/releases/download/cli-v${version}/bw-bit-linux-arm64-${version}.zip"
+  }
+
+  platform "darwin" "amd64" {
+    source = "https://github.com/bitwarden/clients/releases/download/cli-v${version}/bw-bit-macos-${version}.zip"
+  }
+
+  platform "darwin" "arm64" {
+    source = "https://github.com/bitwarden/clients/releases/download/cli-v${version}/bw-bit-macos-arm64-${version}.zip"
+  }
+
+  platform "windows" {
+    source = "https://github.com/bitwarden/clients/releases/download/cli-v${version}/bw-bit-windows-${version}.zip"
+  }
+
   auto-version {
     github-release = "bitwarden/clients"
     ignore-invalid-versions = true
@@ -90,4 +112,8 @@ sha256sums = {
   "https://github.com/bitwarden/clients/releases/download/cli-v2026.10.1/bw-linux-2026.10.1.zip": "eb09c3715291c21cf744819b873a255c1247b1b8b45bae138621a644ec7ad8f5",
   "https://github.com/bitwarden/clients/releases/download/cli-v2026.10.1/bw-macos-arm64-2026.10.1.zip": "4e595f9da80ef8b30abca808d0c78a1560d9589466d1bccd2b3e70f321fb12bf",
   "https://github.com/bitwarden/clients/releases/download/cli-v2026.10.1/bw-macos-2026.10.1.zip": "0f96f40975972dc0ec568e689d21cdb3cb8caa30ec9bb066a55bf254512fb3c7",
+  "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-bit-linux-2026.11.2.zip": "977bd4e52e0164285cd0567fc1767d5ce768eb325ca3cf6fde07ae0782f480c1",
+  "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-bit-linux-arm64-2026.11.2.zip": "194bb99a8c676440568a432d7411268e4cab5f8eed5a72facf21645f6f2e8730",
+  "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-bit-macos-2026.11.2.zip": "29f34b13344475c6e8eab8692eab014578699c8b3ba5e1656d226a2ecdc7543a",
+  "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-bit-macos-arm64-2026.11.2.zip": "845b659c61251c2b6ac88c2f9ddfe72f7d17f28a27cd4c424f0893a6aea9cbc9",
 }

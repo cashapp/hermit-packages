@@ -1,19 +1,37 @@
 description = "go generate based graphql server library"
-source = "https://github.com/cashapp/hermit-build/releases/download/go-tools/gqlgen-v${version}-${os}-${arch}.bz2"
 homepage = "https://github.com/99designs/gqlgen"
 binaries = ["gqlgen"]
-
-on "unpack" {
-  rename {
-    from = "${root}/gqlgen-v${version}-${os}-${arch}"
-    to = "${root}/gqlgen"
-  }
-}
 
 version "0.17.55" "0.17.56" "0.17.57" "0.17.60" "0.17.61" "0.17.62" "0.17.63"
         "0.17.64" "0.17.66" "0.17.68" "0.17.70" "0.17.73" "0.17.74" "0.17.75" "0.17.76"
         "0.17.79" "0.17.80" "0.17.81" "0.17.82" "0.17.83" "0.17.90" "0.17.91" "0.17.92"
         "0.17.93" "0.17.94" {
+  source = "https://github.com/cashapp/hermit-build/releases/download/go-tools/gqlgen-v${version}-${os}-${arch}.bz2"
+
+  on "unpack" {
+    rename {
+      from = "${root}/gqlgen-v${version}-${os}-${arch}"
+      to = "${root}/gqlgen"
+    }
+  }
+}
+
+version "0.17.98" {
+  source = "https://github.com/99designs/gqlgen/releases/download/v${version}/gqlgen_${os_}_${arch_}.tar.gz"
+  vars = { "arch_": "${arch}" }
+
+  platform "amd64" {
+    vars = { "arch_": "x86_64" }
+  }
+
+  platform "linux" {
+    vars = { "os_": "Linux" }
+  }
+
+  platform "darwin" {
+    vars = { "os_": "Darwin" }
+  }
+
   auto-version {
     github-release = "99designs/gqlgen"
   }
@@ -120,4 +138,8 @@ sha256sums = {
   "https://github.com/cashapp/hermit-build/releases/download/go-tools/gqlgen-v0.17.94-darwin-arm64.bz2": "d6d87826f4db93e04d3432af8ac00fb57839a8bf211b8236f2b0fc2cd942329c",
   "https://github.com/cashapp/hermit-build/releases/download/go-tools/gqlgen-v0.17.94-linux-amd64.bz2": "f16cc81b7ab09ce1c1b4a748612356dce050732d6bbb5d1f21cddfd2e157c8f4",
   "https://github.com/cashapp/hermit-build/releases/download/go-tools/gqlgen-v0.17.94-linux-arm64.bz2": "c0c77325c97eab9cf32657727ffba86cad8d3c4f95adc9bf63680b276806de88",
+  "https://github.com/99designs/gqlgen/releases/download/v0.17.98/gqlgen_Darwin_arm64.tar.gz": "e28f0b9ad4ef3c1c8d562e9790dced8c69c382fcf17f45a1caf92e6da8a1d016",
+  "https://github.com/99designs/gqlgen/releases/download/v0.17.98/gqlgen_Darwin_x86_64.tar.gz": "e692c637df43787676a8e92fe6ade2afb5eed1f216a08339bd09d848ec765172",
+  "https://github.com/99designs/gqlgen/releases/download/v0.17.98/gqlgen_Linux_arm64.tar.gz": "a51c67ecd11db48eac521292d19a19f9fab66de90f3f883d79065349d95bf9c8",
+  "https://github.com/99designs/gqlgen/releases/download/v0.17.98/gqlgen_Linux_x86_64.tar.gz": "97830dc5b90e5ddf0a380a477f9df39fee270033c1b0cfcbd885949a10d9317f",
 }

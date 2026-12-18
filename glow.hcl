@@ -15,7 +15,26 @@ version "1.4.1" "1.5.0" {
   }
 }
 
-version "1.5.1" {
+version "1.5.1" {}
+
+version "3.1.0" {
+  strip = 1
+  source = "https://github.com/charmbracelet/glow/releases/download/v${version}/glow_${version}_${os_}_${arch_}.tar.gz"
+
+  vars = { "arch_": "${arch}" }
+
+  platform "amd64" {
+    vars = { "arch_": "x86_64" }
+  }
+
+  platform "darwin" {
+    vars = { "os_": "Darwin" }
+  }
+
+  platform "linux" {
+    vars = { "os_": "Linux" }
+  }
+
   auto-version {
     github-release = "charmbracelet/glow"
   }
@@ -34,4 +53,8 @@ sha256sums = {
   "https://github.com/charmbracelet/glow/releases/download/v1.4.1/glow_1.4.1_linux_arm64.tar.gz": "f0fd0bc75244875e0e69d1d6bc36e6988b30d90c4bd0c476a611fd8f826c1a51",
   "https://github.com/charmbracelet/glow/releases/download/v1.5.0/glow_1.5.0_linux_arm64.tar.gz": "0581fdeaa901f06c1cdb1aa86605a52c2762ccd4d0b05aefce2ac1f44c82f4c5",
   "https://github.com/charmbracelet/glow/releases/download/v1.5.1/glow_linux_arm64.tar.gz": "33661a7d97925724339d4f06e633df7dbc98e8a70320668236895be1b4c8125f",
+  "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_arm64.tar.gz": "83b9436168493e5bf11b544f17282c1dee7ae68a0048e0d684813395145c9080",
+  "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_x86_64.tar.gz": "a4e47dc3b017558d9da5b6c74908e6ccb535c13d979feaca1bfc93a1cccdde78",
+  "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_arm64.tar.gz": "909b02376eafd60480e19b2549aded0ee7e5533c438aa0bdabafcb144bc16991",
+  "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_x86_64.tar.gz": "cd7d25a9dda31e658b543b22628838f84fb4752d531ddbef882c3ef8133096d7",
 }

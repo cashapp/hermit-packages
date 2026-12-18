@@ -2,20 +2,26 @@ description = "CLI for Crossplane"
 homepage = "https://docs.crossplane.io/latest/cli/"
 binaries = ["crossplane"]
 test = "crossplane --version"
-source = "https://releases.crossplane.io/stable/v${version}/bin/${os}_${arch}/crank"
-
-on "unpack" {
-  rename {
-    from = "${root}/crank"
-    to = "${root}/crossplane"
-  }
-}
 
 version "1.14.5" "1.15.0" "1.14.6" "1.15.1" "1.15.2" "1.16.0" "1.17.0" "1.17.1"
         "1.17.2" "1.18.0" "1.18.1" "1.18.2" "1.19.0" "1.19.1" "1.20.0" "1.20.1" "2.0.2" "2.1.0"
         "2.1.1" "2.1.2" "2.1.3" "2.1.4" "2.2.0" "2.2.1" "2.3.0" "2.3.1" "2.3.2" "2.3.3" "2.3.4" {
+  source = "https://releases.crossplane.io/stable/v${version}/bin/${os}_${arch}/crank"
+
+  on "unpack" {
+    rename {
+      from = "${root}/crank"
+      to = "${root}/crossplane"
+    }
+  }
+}
+
+version "2.5.1" {
+  test = "crossplane version --client"
+  source = "https://cli.crossplane.io/stable/v${version}/bin/${os}_${arch}/crossplane"
+
   auto-version {
-    github-release = "crossplane/crossplane"
+    github-release = "crossplane/cli"
   }
 }
 
@@ -136,4 +142,8 @@ sha256sums = {
   "https://releases.crossplane.io/stable/v2.3.4/bin/darwin_amd64/crank": "c63b833fce67a709032d68a27ae8b75b7ad2a9b645bcc0979fdf562e36374b91",
   "https://releases.crossplane.io/stable/v2.3.4/bin/darwin_arm64/crank": "718abf7ad79712994833ffdf84842649fc10eff393372172646145603de87e4b",
   "https://releases.crossplane.io/stable/v2.3.4/bin/linux_amd64/crank": "5f1c901604319c5ffae5ec63147dfd1e53c09ad30d8d68a1e1f9e48118fccc14",
+  "https://cli.crossplane.io/stable/v2.5.1/bin/darwin_amd64/crossplane": "20dc395237c4588176c7171734d7102f7bfa8a310a7a9f64b6efe72c5a3c46fb",
+  "https://cli.crossplane.io/stable/v2.5.1/bin/darwin_arm64/crossplane": "a77e88a11011ae134eba8fb546eb2853d04b5e54ba2cef3f05a650d0d47c690d",
+  "https://cli.crossplane.io/stable/v2.5.1/bin/linux_amd64/crossplane": "00e56a7a40750d8e6d54c9d9d50bf44a22042f9fb2c27435bebabfbe566d9edb",
+  "https://cli.crossplane.io/stable/v2.5.1/bin/linux_arm64/crossplane": "928f079f121613b04c42c507823e170c2f80446fea58e8be03747cd8ad14c45d",
 }

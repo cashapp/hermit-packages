@@ -2,6 +2,8 @@ description = "simple terminal UI for git commands"
 binaries = ["lazygit"]
 source = "https://github.com/jesseduffield/lazygit/releases/download/v${version}/lazygit_${version}_${os_}_${arch_}.tar.gz"
 
+vars = { "arch_": "${arch}" }
+
 platform "amd64" {
   vars = {
     "arch_": "x86_64",
@@ -26,7 +28,15 @@ platform "windows" {
   }
 }
 
-version "0.43.1" {
+version "0.43.1" {}
+
+version "0.68.0" {
+  source = "https://github.com/jesseduffield/lazygit/releases/download/v${version}/lazygit_${version}_${os}_${arch_}.tar.gz"
+
+  platform "windows" {
+    source = "https://github.com/jesseduffield/lazygit/releases/download/v${version}/lazygit_${version}_windows_${arch_}.zip"
+  }
+
   auto-version {
     github-release = "jesseduffield/lazygit"
   }
@@ -47,4 +57,8 @@ sha256sums = {
   "https://github.com/jessedutfield/lazygit/releases/download/v0.43.1/lazygit_0.43.1_Linux_x86_64.tar.gz": "dee1c7a2dc09801b4d610fffd6ba33a8187fa9ec512696108bc68aa1557f7aee",
   "https://github.com/jessedutfield/lazygit/releases/download/v0.43.1/lazygit_0.43.1_freebsd_32-bit.tar.gz": "ed80ad82bc807b0ce17b1b11248bd3d5f33a7830f681f8b747b8df57b322b1da",
   "https://github.com/jessedutfield/lazygit/releases/download/v0.43.1/lazygit_0.43.1_Windows_arm64.zip": "f360243e284df354016a15d203f50465c65420459b35006605860c966af6aea4",
+  "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz": "fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e",
+  "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz": "c1959acf74a07087eb5892a7064981a16b8438973723950a2936d6e76a3b1901",
+  "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz": "13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce",
+  "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz": "a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4",
 }

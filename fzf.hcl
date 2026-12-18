@@ -13,7 +13,11 @@ linux {
 version "0.27.2" "0.27.3" "0.28.0" "0.29.0" "0.30.0" "0.31.0" "0.32.0" "0.32.1"
         "0.33.0" "0.34.0" "0.35.0" "0.35.1" "0.36.0" "0.37.0" "0.38.0" "0.39.0" "0.40.0"
         "0.41.0" "0.41.1" "0.42.0" "0.43.0" "0.44.0" "0.44.1" "0.45.0" "0.46.0" "0.46.1"
-        "0.47.0" "0.48.0" "0.48.1" "0.49.0" "0.50.0" "0.51.0" "0.52.0" "0.52.1" "0.53.0" {
+        "0.47.0" "0.48.0" "0.48.1" "0.49.0" "0.50.0" "0.51.0" "0.52.0" "0.52.1" "0.53.0" {}
+
+version "0.76.0" {
+  source = "https://github.com/junegunn/fzf/releases/download/v${version}/fzf-${version}-${os}_${arch}.tar.gz"
+
   auto-version {
     github-release = "junegunn/fzf"
   }
@@ -160,4 +164,8 @@ sha256sums = {
   "https://github.com/junegunn/fzf/releases/download/0.53.0/fzf-0.53.0-linux_arm64.tar.gz": "45b4cf8db6433d45cbcb65ffa6b52fd9ea7697fff3209705331514379d94a43b",
   "https://github.com/junegunn/fzf/releases/download/0.29.0/fzf-0.29.0-linux_arm64.tar.gz": "47988d8b68905541cbc26587db3ed1cfa8bc3aa8da535120abb4229b988f259e",
   "https://github.com/junegunn/fzf/releases/download/0.41.1/fzf-0.41.1-linux_arm64.tar.gz": "fa6a4a296e27926b966a877a7e25a1fa92d647fc4e984c74c45b69b716f94291",
+  "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz": "bd9bda839b8c317845f3e1175cf061ec5c2ddf20a29211b3785a866538814bba",
+  "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz": "f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a",
+  "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz": "7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5",
+  "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz": "1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4",
 }

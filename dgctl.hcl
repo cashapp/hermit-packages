@@ -17,9 +17,11 @@ version "0.6.85" "0.6.86" "0.6.87" "0.6.88" "0.6.91" "0.6.92" "0.6.93" "0.6.94"
         "0.6.115" "0.6.116" "0.6.117" "0.6.118" "0.6.119" "0.6.120" "0.6.121" "0.6.123"
         "0.6.124" "0.6.125" "0.6.126" "Latest" "0.6.129" "0.6.134" "0.6.139" "0.6.140"
         "0.6.141" "0.6.142" "0.6.143" "0.6.145" "0.6.146" "0.6.147" "0.6.148" "0.6.149"
-        "0.6.150" "0.6.151" "0.6.152" "0.6.154" "0.6.155" {
+        "0.6.150" "0.6.151" "0.6.152" "0.6.154" "0.6.155" "0.6.157" {
   auto-version {
     github-release = "diggerhq/digger"
+    ignore-invalid-versions = true
+    version-pattern = "^v([0-9]+[.][0-9]+[.][0-9]+)$"
   }
 }
 
@@ -240,4 +242,8 @@ sha256sums = {
   "https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-darwin-amd64": "b436f60d3d901168af55c908940055b1b020d06099fca775c496e2b8625d534f",
   "https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-darwin-arm64": "ae09623702b541a0ab09822312939d05faeb1f250ddd23964cdef6c229ce99dd",
   "https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-linux-amd64": "e378a56263aaebb255f65fcc7446660e08241c0c8355345b1884865cd755df23",
+  "https://github.com/diggerhq/digger/releases/download/v0.6.157/dgctl-darwin-amd64": "42f49ef5832e337f89a214f8d42d95974c0fd795fa1d9d0c80e1b69a3972425c",
+  "https://github.com/diggerhq/digger/releases/download/v0.6.157/dgctl-darwin-arm64": "8ec7104684943bbab46c760570ecbd7e8f28a2fe6f3c861ef6454b0a39972d92",
+  "https://github.com/diggerhq/digger/releases/download/v0.6.157/dgctl-linux-amd64": "d2a53e20b4b247640c695b98b2cb776ec1a51a18ee2a6cb2cf24bbfb0a1ea0d4",
+  "https://github.com/diggerhq/digger/releases/download/v0.6.157/dgctl-linux-arm64": "47189bcd9b9414e0c04486b855eeeebb0a8c3f5ce7934fc54a81d32e33b99d53",
 }

@@ -14,8 +14,11 @@ platform "darwin" {
 version "8.4.1" "8.4.4" "8.4.5" "8.4.6" "8.4.8" "8.4.10" "8.4.11" "8.4.12" "8.4.13"
         "8.4.14" "8.5.3" "8.5.4" "8.5.5" "8.5.6" "8.5.7" "8.5.8" {
   auto-version {
-    github-release = "php/php-src"
-    version-pattern = "php-(.*)"
+    html {
+      url = "https://dl.static-php.dev/static-php-cli/common/"
+      css = "a[href$='-cli-macos-x86_64.tar.gz']"
+    }
+    version-pattern = "^php-([0-9.]+)-cli-"
   }
 }
 
