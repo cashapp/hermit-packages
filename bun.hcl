@@ -27,7 +27,7 @@ version "0.1.8" "0.1.8" "0.1.9" "0.1.10" "0.1.11" "0.1.13" "0.2.0" "0.2.1" "0.2.
         "1.2.13" "1.2.14" "1.2.15" "1.2.16" "1.2.17" "1.2.18" "1.2.19" "1.2.20" "1.2.21"
         "1.2.22" "1.2.23" "1.3.0" "1.3.1" "1.3.2" "1.3.3" "1.3.4" "1.3.5" "1.3.6" "1.3.7"
         "1.3.8" "1.3.9" "1.3.10" "1.3.11" "1.3.12" "1.3.13" "1.3.14" "1.4.0" "1.4.2" "1.4.3"
-        "1.4.4" "1.4.5" {
+        "1.4.4" "1.4.5" "1.5.0" {
   auto-version {
     github-release = "oven-sh/bun"
     version-pattern = "bun-v(.*)"
@@ -663,4 +663,8 @@ sha256sums = {
   "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64.zip": "94559b3b528995a49452f9f2404cec74f2efd7d06e0a000a8cd214b02c3666eb",
   "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-aarch64.zip": "18656a3bf0ea5641f5796ae4213b75255579a70a0fded2f337933785568cdf84",
   "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-x64.zip": "a4972e778cce4b6a194d7d289f326aa61576d71d80b7a53e9da2f3739566e5fd",
+  "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64.zip": "a88270d43012c3dd0bf41f1977af753851c383b179c889ae1dba822c43533b8e",
+  "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-x64.zip": "02fc11bf84ae4fc0ff8b63e744f4e25599a277109e144f65b0e2f491bc9e29d5",
+  "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-aarch64.zip": "f194c2c97c18cf3b1e55b5be86bcc6f31d8fb614e196da266986df44027e6e67",
+  "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-aarch64.zip": "24f0230bcb70747cf48920197a22ba4e057d67636381a3a764b6a77f7062f159",
 }

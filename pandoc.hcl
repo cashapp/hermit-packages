@@ -26,7 +26,7 @@ version "3.1.2" "3.1.3" "3.1.4" "3.1.5" "3.1.6" "3.1.6.1" "3.1.6.2" "3.1.7" "3.1
         "3.1.9" "3.1.10" "3.1.11" "3.1.11.1" "3.1.12" "3.1.12.1" "3.1.12.2" "3.1.12.3"
         "3.1.13" "3.2" "3.2.1" "3.3" "3.4" "3.5" "3.6" "3.6.1" "3.6.2" "3.6.3" "3.6.4" "3.7"
         "3.7.0.1" "3.7.0.2" "3.8" "3.8.1" "3.8.2" "3.8.2.1" "3.8.3" "3.9" "3.9.0.1" "3.9.0.2"
-        "3.10" "3.10.1" "3.10.2" "3.11" "3.12" "3.12.1" "3.13" "3.14" {
+        "3.10" "3.10.1" "3.10.2" "3.11" "3.12" "3.12.1" "3.13" "3.14" "3.15" {
   auto-version {
     github-release = "jgm/pandoc"
   }
@@ -281,4 +281,8 @@ sha256sums = {
   "https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-arm64-macOS.zip": "58d6593884fec9d4424b641b92503c316d9c36decb2891ff8d73ae74dd3b6304",
   "https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-x86_64-macOS.zip": "891708579061e7b1c1a6ce0df30ebb3cb2b6d0ca045ed3c8554ab830c1e0c270",
   "https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-amd64.tar.gz": "c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8",
+  "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.zip": "90e0c66d00fb4dd2333c11d26498f57093548a68e58a1d0f5ffe874dd8624ca8",
+  "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-arm64.tar.gz": "715e5137b7594c243c4f5462ebae6d62d9d3f5bfa826f4ae833ade5e40a07052",
+  "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-arm64-macOS.zip": "71b87dae3a842e217588afcc2a263562eed7e97c262b15793721d7a687f17903",
+  "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz": "b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac",
 }

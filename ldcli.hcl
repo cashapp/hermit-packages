@@ -6,7 +6,7 @@ binaries = ["ldcli"]
 
 version "1.16.0" "1.16.1" "1.16.2" "1.16.3" "1.16.4" "1.17.1" "1.17.2" "1.18.0"
         "2.0.1" "2.1.0" "2.2.0" "3.0.3" "3.0.4" "3.1.0" "3.2.0" "3.3.0" "3.8.0" "3.10.0"
-        "3.11.0" "3.12.0" "3.14.0" "3.15.0" "3.16.0" {
+        "3.11.0" "3.12.0" "3.14.0" "3.15.0" "3.16.0" "4.0.2" {
   auto-version {
     github-release = "launchdarkly/ldcli"
   }
@@ -105,4 +105,8 @@ sha256sums = {
   "https://github.com/launchdarkly/ldcli/releases/download/v3.16.0/ldcli_3.16.0_linux_arm64.tar.gz": "20b8f40731aa80cb59945d2f68ea99fa574533954d62202cfa720fdf62048b83",
   "https://github.com/launchdarkly/ldcli/releases/download/v3.16.0/ldcli_3.16.0_darwin_amd64.tar.gz": "29221884413c241c0da1799ff4868475061e08ff123bbc5e18011b62bb7f9de4",
   "https://github.com/launchdarkly/ldcli/releases/download/v3.16.0/ldcli_3.16.0_linux_amd64.tar.gz": "13db73a68634e180420eb89528573bbec4a262a10f34190429abee8022ff4af2",
+  "https://github.com/launchdarkly/ldcli/releases/download/v4.0.2/ldcli_4.0.2_linux_amd64.tar.gz": "8c46ef4830d2c3fe360b8daca9691c043c93ff832c3cca508e789ac365f56653",
+  "https://github.com/launchdarkly/ldcli/releases/download/v4.0.2/ldcli_4.0.2_darwin_arm64.tar.gz": "b5cd34e442a76a5c8b143225c05ae20db3db85a8d8819a549ebf5f7f1e98a4a8",
+  "https://github.com/launchdarkly/ldcli/releases/download/v4.0.2/ldcli_4.0.2_darwin_amd64.tar.gz": "ca63156440cd7742fa766394afc5323202c0285ab97b7e0aba8f6b45119864ea",
+  "https://github.com/launchdarkly/ldcli/releases/download/v4.0.2/ldcli_4.0.2_linux_arm64.tar.gz": "feca79daa1e6bb7c0273a8c2a8254d27df0a2b3a3bd1a4524d6fb5d135e0b0b4",
 }

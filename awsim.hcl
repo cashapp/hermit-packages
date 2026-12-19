@@ -3,9 +3,10 @@ binaries = ["awsim"]
 source = "https://github.com/sivchari/awsim/releases/download/v${version}/awsim_${version}_${os}_${arch}.tar.gz"
 sha256-source = "https://github.com/sivchari/awsim/releases/download/v${version}/awsim_${version}_checksums.txt"
 
-version "0.4.0" {}
+version "0.4.0" {
+}
 
-version "0.34.0" {
+version "0.34.0" "0.35.0" {
   source = "https://github.com/sivchari/kumo/releases/download/v${version}/kumo_${version}_${os}_${arch}.tar.gz"
   sha256-source = "https://github.com/sivchari/kumo/releases/download/v${version}/kumo_${version}_checksums.txt"
 
@@ -30,4 +31,8 @@ sha256sums = {
   "https://github.com/sivchari/kumo/releases/download/v0.34.0/kumo_0.34.0_darwin_arm64.tar.gz": "5ff04e0fe2d09effd8b9527a9bf16daf3fb537702c5bdcfe2137fadd6cbce080",
   "https://github.com/sivchari/kumo/releases/download/v0.34.0/kumo_0.34.0_linux_amd64.tar.gz": "1c3de9859c4ea89bb6486e26dab3cbbb0d8b8c7f6b0b6e0bbff2ce57aa665afd",
   "https://github.com/sivchari/kumo/releases/download/v0.34.0/kumo_0.34.0_linux_arm64.tar.gz": "c26de8c7095693d1c3dbce6eb6e24830599b5bcbbe819de3c13cb66aad777978",
+  "https://github.com/sivchari/kumo/releases/download/v0.35.0/kumo_0.35.0_darwin_arm64.tar.gz": "813d3ecd4c60845976ba25af56b62db607d72fb8a306a03de31e1d62caad9563",
+  "https://github.com/sivchari/kumo/releases/download/v0.35.0/kumo_0.35.0_linux_amd64.tar.gz": "ec435816111fa7534a545c92508232c390648136d5c6af69bc0b4e8f997b38ab",
+  "https://github.com/sivchari/kumo/releases/download/v0.35.0/kumo_0.35.0_darwin_amd64.tar.gz": "8cab96068543cf53f4679e9d860fc8ccfbd72f7373a6ee15553d02e2b00c5354",
+  "https://github.com/sivchari/kumo/releases/download/v0.35.0/kumo_0.35.0_linux_arm64.tar.gz": "d36251630cb594714110f79d215d732add82d26c6e690c1100731e4a644f0cb6",
 }

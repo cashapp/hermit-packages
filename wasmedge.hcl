@@ -22,7 +22,7 @@ version "0.13.5" "0.14.0" "0.14.1" {
   }
 }
 
-version "0.18.2" {
+version "0.18.2" "0.19.0" {
   platform "linux" {
     source = "https://github.com/WasmEdge/WasmEdge/releases/download/${version}/WasmEdge-${version}-manylinux_2_28_${xarch}.tar.gz"
   }
@@ -56,4 +56,7 @@ sha256sums = {
   "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-darwin_arm64.tar.gz": "2008e6f8f00e6341256d22571de460230ed201d6dee0e0862095bd491c9baecc",
   "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_aarch64.tar.gz": "ab34ec54254b7a923feb16316b37a2a20807b737728e955bb7e965c833aba200",
   "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_x86_64.tar.gz": "1d898bc1f69f4deee18b833ee32d39e1a2461ea95660eee33eb78f70aff12fec",
+  "https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-darwin_arm64.tar.gz": "ff468efd15ce4851f597a9c28c58bdcfddf328afdda1f975ab1d2d06ce81d168",
+  "https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-manylinux_2_28_x86_64.tar.gz": "975db8d1f126d3f86c3bcea793c497db47197b5d0f8ac8d451e9a085923ab9ee",
+  "https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-manylinux_2_28_aarch64.tar.gz": "72b9171f345b0e6ba2e40563dcc8a396469468e327ac5274a638ffdb329124fb",
 }

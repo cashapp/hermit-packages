@@ -23,7 +23,7 @@ version "1.0.4" "1.0.5" "1.0.6" "1.0.7" "1.0.8" "1.0.9" "1.0.10" "1.0.11" "1.0.1
         "1.37.0" "1.38.0" "1.39.0" "1.41.0" "1.42.0" "1.43.0" "1.44.0" "1.45.0" "1.46.0"
         "1.47.0" "1.48.0" "1.49.0" "1.50.0" "1.50.1" "1.51.0" "1.52.0" "1.53.0" "1.54.0"
         "1.55.0" "1.56.0" "1.57.0" "1.58.0" "1.59.0" "1.59.1" "1.60.1" "1.60.2" "1.61.1"
-        "1.62.0" "1.63.0" {
+        "1.62.0" "1.63.0" "1.64.0" {
   auto-version {
     github-release = "block/goose"
   }
@@ -514,4 +514,8 @@ sha256sums = {
   "https://github.com/block/goose/releases/download/v1.63.0/goose-x86_64-apple-darwin.tar.bz2": "0d8f91cfcd2401536cecd824b6219c64c9ba580830bbfaa58418e838336eee8c",
   "https://github.com/block/goose/releases/download/v1.63.0/goose-aarch64-unknown-linux-gnu.tar.bz2": "d60d2370e79d35cc60232c83f35f30a6e80798a9ba19a9f9f64f4c231225464c",
   "https://github.com/block/goose/releases/download/v1.63.0/goose-aarch64-apple-darwin.tar.bz2": "3214239bc516c2b4ce91b9362d3d9cc39368e61e0aafe841e8182244abf5761e",
+  "https://github.com/block/goose/releases/download/v1.64.0/goose-aarch64-apple-darwin.tar.bz2": "b9bd8c8618e0d3d09786c541f80fca02b20e05e1b62b938f3d8d558f0ebbca4c",
+  "https://github.com/block/goose/releases/download/v1.64.0/goose-x86_64-unknown-linux-gnu.tar.bz2": "60d18abe7a93a38b4986192e317e11346761c4d25a5bd6faf831a1fc3246f4ad",
+  "https://github.com/block/goose/releases/download/v1.64.0/goose-x86_64-apple-darwin.tar.bz2": "d761d4af9fdc9adb544a7cf523f97e67d0120004f08e59084da8a8915942afce",
+  "https://github.com/block/goose/releases/download/v1.64.0/goose-aarch64-unknown-linux-gnu.tar.bz2": "0249f932e4018d6989e6ab5333c4fbfc6c886e1e2fffe9f250610008737da0f2",
 }

@@ -26,7 +26,7 @@ description = "Semantic versioning tool for git based on conventional commits"
 
 version "2.0.0" "2.0.1" "2.0.2" "2.0.3" "2.0.4" "2.0.5" "2.0.6" "2.0.7" "2.0.8" "2.0.9"
         "2.0.10" "2.0.11" "2.1.0" "2.1.1" "2.1.2" "2.1.3" "3.0.0" "3.0.1" "3.0.2" "3.0.3"
-        "3.0.4" "3.0.5" "3.0.6" "3.0.7" "3.0.8" {
+        "3.0.4" "3.0.5" "3.0.6" "3.0.7" "3.0.8" "3.0.9" {
   auto-version {
     github-release = "thegeeklab/git-sv"
   }
@@ -133,4 +133,8 @@ sha256sums = {
   "https://github.com/thegeeklab/git-sv/releases/download/v3.0.8/git-sv-darwin-10.12-amd64": "84c3206215ec4ed03424bce713eefe6d85201e3621fc76dd0c55ab3f130c4a8b",
   "https://github.com/thegeeklab/git-sv/releases/download/v3.0.8/git-sv-darwin-10.12-arm64": "fdd8fde3cbe676a75eccddfa1e76a519ff7e597c212a2ab3ae06bcb34eb7eff4",
   "https://github.com/thegeeklab/git-sv/releases/download/v3.0.8/git-sv-linux-amd64": "a5d90ee93c0fa1677731fb0f6fdfbd6f5fc8760c7bcbea4ebd02c6101262ced5",
+  "https://github.com/thegeeklab/git-sv/releases/download/v3.0.9/git-sv-darwin-10.12-amd64": "d12ef660e66ce9e0f308b69e1341776d0caffaaaafafcafae2ccf130a86f6d32",
+  "https://github.com/thegeeklab/git-sv/releases/download/v3.0.9/git-sv-linux-arm64": "342032e1fd1651168b17643b93fa7a773a3a1af80a618978829ccb871819b37c",
+  "https://github.com/thegeeklab/git-sv/releases/download/v3.0.9/git-sv-darwin-10.12-arm64": "6b96220770c2cf409a57c44ec514c2a40cf91e294054f494752b8f9430f1f8df",
+  "https://github.com/thegeeklab/git-sv/releases/download/v3.0.9/git-sv-linux-amd64": "581318c976b1dfe8ac8bf0e7a6ab9ea61ee62d9a92fd20a5136c97b480d03209",
 }
