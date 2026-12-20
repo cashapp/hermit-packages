@@ -9,7 +9,7 @@ platform "windows" {
 source = "https://github.com/F1bonacc1/process-compose/releases/download/v${version}/process-compose_${os}_${arch}.tar.gz"
 
 version "1.76.1" "1.78.0" "1.85.0" "1.87.0" "1.90.0" "1.94.0" "1.100.0" "1.103.0"
-        "1.110.0" "1.116.0" "1.120.0" "1.122.0" "1.124.0" {
+        "1.110.0" "1.116.0" "1.120.0" "1.122.0" "1.124.0" "1.130.0" {
   auto-version {
     github-release = "F1bonacc1/process-compose"
   }
@@ -68,4 +68,8 @@ sha256sums = {
   "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_darwin_arm64.tar.gz": "818e29bdb75ec5c5e1fa9af64773964f513c8d0fe995c2e48328b4eaa1ea4789",
   "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_amd64.tar.gz": "487ce011d5324b4578d3ec1860aaa1dd3a95bd4b2b433e03791f73a23d215fd3",
   "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_arm64.tar.gz": "98e02400a05d1da74a6506a4ffb2682b1205b18f02ecfbfdea1005f9389fc52d",
+  "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_amd64.tar.gz": "b95b4f5285824252dbc57bad847d44c87abf9e14e2d5f8eb4e530d526c792504",
+  "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_arm64.tar.gz": "a25a32ef5736efe34ed6f18829b63479782654e9dadc9a11fe1fa11e7d4a2b29",
+  "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_arm64.tar.gz": "dfc9200f1d27f07a89598e82a6bca47325c14885b7d8f0c8df3fcbebcdc271ee",
+  "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_amd64.tar.gz": "da659f04011cf4a03556f487114328d9ab8d46e2a5f61a2f158d1fed968e9191",
 }
