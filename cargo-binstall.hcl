@@ -24,7 +24,7 @@ version "1.6.4" "1.6.5" "1.6.6" "1.6.7" "1.6.8" "1.6.9" "1.7.0" "1.7.1" "1.7.2" 
         "1.17.3" "1.17.4" "1.17.5" "1.17.6" "1.17.7" "1.17.8" "1.17.9" "1.18.0" "1.18.1"
         "1.19.0" "1.19.1" "1.20.0" "1.20.1" "1.21.0" "1.21.1" "1.22.0" "1.23.0" "1.24.0"
         "1.25.1" "1.25.2" "1.25.3" "1.26.0" "1.26.1" "1.26.2" "1.27.0" "1.28.0" "1.29.0"
-        "1.30.0" {
+        "1.30.0" "1.31.0" {
   auto-version {
     github-release = "cargo-bins/cargo-binstall"
   }
@@ -331,4 +331,7 @@ sha256sums = {
   "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-universal-apple-darwin.zip": "eec7c2bd2fd1199ffd0f8e4e9e22cf0624b3aea6dea614b34b855bee969804b0",
   "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-unknown-linux-gnu.tgz": "e469056e76921e9b09201e170a84970a62f2bac91cdb6e58db722f5d478cb9fe",
   "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-aarch64-unknown-linux-gnu.tgz": "2cd9442a9e63aa054c2480c348b734c4199d99e36309224d88fcdf34a04a2d42",
+  "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-universal-apple-darwin.zip": "f3824826ba52da9ebeee8428d76aa1868f09cf81e92bf880993df801199faa08",
+  "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-aarch64-unknown-linux-gnu.tgz": "bfcb4a82e38fb8275dd314c26934e67f03bae51d4c92b1011af55676d943664b",
+  "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-x86_64-unknown-linux-gnu.tgz": "1d847cf0f8ef1a8ef8fca22efd0a0978ef1f3d5e999e24b6b0f3b8570179c76a",
 }

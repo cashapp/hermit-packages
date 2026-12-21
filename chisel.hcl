@@ -11,7 +11,7 @@ on "unpack" {
 }
 
 version "1.7.6" "1.7.7" "1.8.1" "1.9.0" "1.9.1" "1.10.0" "1.10.1" "1.11.3" "1.11.4"
-        "1.11.5" "1.11.7" "1.11.8" "1.12.0" {
+        "1.11.5" "1.11.7" "1.11.8" "1.12.0" "1.13.1" {
   auto-version {
     github-release = "jpillora/chisel"
   }
@@ -70,4 +70,8 @@ sha256sums = {
   "https://github.com/jpillora/chisel/releases/download/v1.12.0/chisel_1.12.0_darwin_amd64.gz": "4aeae36c867f11c8e8c3f2b913a0e063ea3c6d29e1c14a52ed2e6eef8cfc4395",
   "https://github.com/jpillora/chisel/releases/download/v1.12.0/chisel_1.12.0_linux_arm64.gz": "2ec6152cd2c74fe0146d4d79e4e7aa174521368c56e433d55e023a92ea404ec3",
   "https://github.com/jpillora/chisel/releases/download/v1.12.0/chisel_1.12.0_darwin_arm64.gz": "707a4b932eea214765146504a0df246cefc415b4297af65a80dd67cf69ba85a9",
+  "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_darwin_amd64.gz": "88f5bc1907629a2e001596ded6885802bda1904fbfdd6ab84503f9c702219c6e",
+  "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_darwin_arm64.gz": "83bb6be45b741cc6e392731fd84a73100cdfcea8f9bab4e8677195b965f441e8",
+  "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_arm64.gz": "6b820301588e7ba20929d9305a687cd8a960ba6fd087dcdf4c9616d2c995bc6b",
+  "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_amd64.gz": "7bf37f8e577d702eecf8c479d56a8aef14f75a34e46d0c91f5072dca47be4c61",
 }

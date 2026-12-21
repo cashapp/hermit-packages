@@ -40,7 +40,7 @@ version "3.33.2" "3.34.0" "3.34.1" "3.35.0" "3.35.1" "3.35.2" "3.35.3" "3.36.0"
         "3.250.0" "3.251.0" "3.252.0" "3.253.0" "3.254.0" "3.255.0" "3.256.0" "3.257.0"
         "3.258.0" "3.259.0" "3.260.0" "3.261.0" "3.262.0" "3.263.0" "3.264.0" "3.265.0"
         "3.267.0" "3.268.0" "3.269.0" "3.270.0" "3.272.0" "3.273.0" "3.274.0" "3.274.1"
-        "3.276.0" "3.277.0" "3.278.0" "3.279.0" "3.280.0" "3.281.0" {
+        "3.276.0" "3.277.0" "3.278.0" "3.279.0" "3.280.0" "3.281.0" "3.282.0" {
   auto-version {
     github-release = "pulumi/pulumi"
   }
@@ -1167,4 +1167,8 @@ sha256sums = {
   "https://github.com/pulumi/pulumi/releases/download/v3.281.0/pulumi-v3.281.0-darwin-x64.tar.gz": "2a8bcc3e2c9fd91e693610dcea2e4a577d59058b7bb68d0a53623a1d1636c5d2",
   "https://github.com/pulumi/pulumi/releases/download/v3.281.0/pulumi-v3.281.0-linux-x64.tar.gz": "8518ab4ea43bc32825b4c618d80657e201258e16c32f98b745b51cf8ef28a8da",
   "https://github.com/pulumi/pulumi/releases/download/v3.281.0/pulumi-v3.281.0-darwin-arm64.tar.gz": "c685087e18880747bc721503af5a6cf8523b3728c48c7d7e154d1407450e7194",
+  "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-darwin-x64.tar.gz": "640483c5da552cce31e16342ed6ffcfae0dad330c44fefa1141fdfc99668cf19",
+  "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-darwin-arm64.tar.gz": "82ac2d6d018695ee69b30f030382f677ac6975a649dc8a8b2b4cced3bbd1dcfb",
+  "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-linux-x64.tar.gz": "6168fab330f12ffc33db930d171a83f85059d959ad20c9931a4d14755c4f3f3b",
+  "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-linux-arm64.tar.gz": "c8984998410f081d75461963a3020f0cfaf71bb0da05f2f400d65f47d23ef13e",
 }
