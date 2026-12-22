@@ -15,7 +15,7 @@ version "0.1.6" "0.1.8" "0.1.9" "0.1.10" "0.1.13" "0.1.14" "0.1.16" "0.1.17" "0.
   }
 }
 
-version "4.0.9" "4.0.11" {
+version "4.0.9" "4.0.11" "4.0.12" {
   source = "https://github.com/stategraph/releases/releases/download/${version}/stategraph-${version}-${os_}-${arch}.tar.gz"
   vars = {
     "os_": "${os}",
@@ -203,4 +203,7 @@ sha256sums = {
   "https://github.com/stategraph/releases/releases/download/4.0.11/stategraph-4.0.11-linux-arm64.tar.gz": "0f8083c908d5eda9310e977dbcdf5622492a15bab4d8554db8e7ec578ebd65bb",
   "https://github.com/stategraph/releases/releases/download/4.0.11/stategraph-4.0.11-macos-arm64.tar.gz": "d9902ba6e2ce72acaf6caf876c62ef906a1fc5ee0b2150b4848ad02880c87fa7",
   "https://github.com/stategraph/releases/releases/download/4.0.11/stategraph-4.0.11-linux-amd64.tar.gz": "62fbf14688991473d3c2350d5d04efa3e0482cb084619f6272c7619f56972a57",
+  "https://github.com/stategraph/releases/releases/download/4.0.12/stategraph-4.0.12-linux-amd64.tar.gz": "c79a6944764dd0e43287cf3a23c3b39864e1314da0336a05029e46455cfe8e3c",
+  "https://github.com/stategraph/releases/releases/download/4.0.12/stategraph-4.0.12-linux-arm64.tar.gz": "1c0083c97e5044a4a4a9391877c84aec8814f845c67faab03bac0dc08e4c9a44",
+  "https://github.com/stategraph/releases/releases/download/4.0.12/stategraph-4.0.12-macos-arm64.tar.gz": "3b3f71bc70e90b2c829796617bc717972c821e4c4c67625c6149746645f32b35",
 }

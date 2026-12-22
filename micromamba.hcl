@@ -12,7 +12,7 @@ version "1.5.3-0" "1.5.5-0" "1.5.6-0" "1.5.7-0" "1.5.8-0" "1.5.9-0" "1.5.9-1"
         "2.0.4-0" "2.0.5-0" "1.5.12-0" "2.0.6-0" "2.0.7-0" "2.0.8-0" "2.1.0-0" "2.1.1-0"
         "2.2.0-0" "2.3.0-1" "2.3.1-0" "2.3.2-0" "2.3.3-0" "2.4.0-0" "2.4.0-1" "2.5.0-1"
         "2.5.0-2" "2.6.0-0" "2.6.1-0" "2.6.2-1" "2.7.0-0" "2.8.0-0" "2.8.1-0" "2.8.1-1"
-        "2.9.0-0" "2.10.0-0" {
+        "2.9.0-0" "2.10.0-0" "2.10.0-1" {
   auto-version {
     github-release = "mamba-org/micromamba-releases"
   }
@@ -178,4 +178,7 @@ sha256sums = {
   "https://github.com/mamba-org/micromamba-releases/releases/download/2.10.0-0/micromamba-osx-arm64": "c547639f5caf742236641c362746abb4a3505774753ecd08fe341643670c4c01",
   "https://github.com/mamba-org/micromamba-releases/releases/download/2.10.0-0/micromamba-linux-64": "701f39c06f8e6a670a0e186c8479b9e5c0502a2f0cda6cef65d83bdd2875e8bd",
   "https://github.com/mamba-org/micromamba-releases/releases/download/2.10.0-0/micromamba-osx-64": "8421462a1ef1df9f7acd114f9e2a24c1332ce4f4e29f44465b4acb44e2755172",
+  "https://github.com/mamba-org/micromamba-releases/releases/download/2.10.0-1/micromamba-osx-64": "0d6a447ffb45a422089b10da0ee284a975e3c511e8445d561ce527626c542324",
+  "https://github.com/mamba-org/micromamba-releases/releases/download/2.10.0-1/micromamba-osx-arm64": "488515013ecdeb3756bb81439a58d612866abecd0b3f3bbbc69de5e31a04efff",
+  "https://github.com/mamba-org/micromamba-releases/releases/download/2.10.0-1/micromamba-linux-64": "73ffc9f5294c552c6abf3c647a014e3076a19e6dccd01286302e923a1cba9d1d",
 }
