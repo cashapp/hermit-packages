@@ -15,11 +15,7 @@ platform "linux" "arm64" {
   source = "https://github.com/XAMPPRocky/tokei/releases/download/v${version}/tokei-aarch64-unknown-linux-gnu.tar.gz"
 }
 
-version "12.1.2" "13.0.0-alpha.0" {
-  auto-version {
-    github-release = "XAMPPRocky/tokei"
-  }
-}
+version "12.1.2" "13.0.0-alpha.0" {}
 
 sha256sums = {
   "https://github.com/XAMPPRocky/tokei/releases/download/v13.0.0-alpha.0/tokei-x86_64-unknown-linux-gnu.tar.gz": "5c039120797e3e00168f245f9ea857001c647315ecaa9bd810dcb6d0b80409d4",

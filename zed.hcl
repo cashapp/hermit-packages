@@ -5,11 +5,7 @@ source = "https://github.com/brimdata/zed/releases/download/v${version}/zed-v${v
 
 version "1.1.0" "1.2.0" "1.3.0" "1.4.0" "1.5.0" "1.6.0" "1.7.0" "1.8.0" "1.8.1" "1.9.0"
         "1.10.0" "1.11.0" "1.11.1" "1.12.0" "1.13.0" "1.14.0" "1.15.0" "1.16.0" "1.17.0"
-        "1.18.0" {
-  auto-version {
-    github-release = "brimdata/zed"
-  }
-}
+        "1.18.0" {}
 
 sha256sums = {
   "https://github.com/brimdata/zed/releases/download/v1.1.0/zed-v1.1.0.linux-amd64.tar.gz": "025229e7e74df8cb4669f2081d37b866bb0b4f64e1a17f1ac65972ed1f50c816",

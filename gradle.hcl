@@ -10,16 +10,17 @@ version "6.7" "6.8.3" "7.0" "7.1" "7.2" "7.3.2" "7.4.2" "7.5" "7.6" "7.6.1" "7.6
         "8.8" "8.9" "8.10" "8.10.1" "8.10.2" "8.11" "8.11.1" "8.12" "8.12.1" "8.13" "8.14"
         "8.14.1" "8.14.2" "8.14.3" "8.14.4" "8.14.5" "9.0.0" "9.1.0" "9.2.0" "9.2.1" "9.3.0"
         "9.3.1" "9.4.0" "9.4.1" "9.5.0" "9.5.1" "9.6.0" "9.6.1" "9.7.0" "9.7.1" "9.8.0" "9.8.1"
-        "9.8.2" "9.9.0" "9.9.1" {
+        "9.8.2" "9.9.0" "9.9.1" "9.9.4" {
   auto-version {
-    html {
-      url = "https://gradle.org/releases/"
-      css = "body > div.site-layout__body > div > main > div > h3 > span:nth-child(2) > a"
+    json {
+      url = "https://services.gradle.org/versions/current"
+      jq = ".version"
     }
   }
 }
 
 // # Checksum reference: https://gradle.org/release-checksums/.
+
 sha256sums = {
   "https://services.gradle.org/distributions/gradle-6.7-bin.zip": "8ad57759019a9233dc7dc4d1a530cefe109dc122000d57f7e623f8cf4ba9dfc4",
   "https://services.gradle.org/distributions/gradle-6.8.3-bin.zip": "7faa7198769f872826c8ef4f1450f839ec27f0b4d5d1e51bade63667cbccd205",
@@ -79,4 +80,5 @@ sha256sums = {
   "https://services.gradle.org/distributions/gradle-9.8.2-bin.zip": "21bd5da2de49b642904077f38c0efdc7778e92b3ed0889392dca61b97e389607",
   "https://services.gradle.org/distributions/gradle-9.9.0-bin.zip": "0b00b0ffe07c4d4789c12d4935a44a7057d55774b7540bd4a3f76f336deb177a",
   "https://services.gradle.org/distributions/gradle-9.9.1-bin.zip": "d8a18a7a841dd5df825d35a685fad6f2d7f12ac0c280e57b67c27b4a520ba228",
+  "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
 }

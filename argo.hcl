@@ -13,7 +13,7 @@ on "unpack" {
 
 version "3.6.5" "3.6.6" "3.6.7" "3.6.10" "3.7.0" "3.7.1" "3.7.2" "3.7.3" "3.7.4"
         "3.7.6" "3.7.7" "3.7.8" "3.7.9" "4.0.0" "4.0.1" "4.0.2" "4.0.3" "4.0.4" "4.0.5" "4.0.6"
-        "4.0.7" "4.0.8" "4.1.0" "4.1.1" "4.1.2" "4.1.3" "4.1.4" "4.1.5" "4.1.6" "4.1.7" {
+        "4.0.7" "4.0.8" "4.1.0" "4.1.1" "4.1.2" "4.1.3" "4.1.4" "4.1.5" "4.1.6" "4.1.7" "4.1.8" {
   auto-version {
     github-release = "argoproj/argo-workflows"
   }
@@ -140,4 +140,8 @@ sha256sums = {
   "https://github.com/argoproj/argo-workflows/releases/download/v4.1.7/argo-linux-arm64.gz": "048f6fa3d435fcf3e0bb488c512ccb16e5761394dd1bbbfca2ab6470759a7a59",
   "https://github.com/argoproj/argo-workflows/releases/download/v4.1.7/argo-darwin-amd64.gz": "41bf60bf99754971d56fdde152f46893e4e6689fe9be4f5868fa1919cd1c422a",
   "https://github.com/argoproj/argo-workflows/releases/download/v4.1.7/argo-darwin-arm64.gz": "fba06e0e8972e814802303d01b2f5bd729095dadc29983859633f563c7c7aa1d",
+  "https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-darwin-amd64.gz": "b01d383c087f1dc0758b28593aa5a4d39235128a1923b9302fedb582b9ca6a5e",
+  "https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-darwin-arm64.gz": "5f6ac6552ef238871184bb89539c97eeb438ce368a050405855246b60d04ac14",
+  "https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-linux-arm64.gz": "90a2a80bb11613577e2a992b0f819de88646549d26ef6f8fffa0f72f64b1cf26",
+  "https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-linux-amd64.gz": "a7932add1d2b5b6f709fb0ac295a9759aab801efe4222ff3cfe53ffbaee7e28e",
 }

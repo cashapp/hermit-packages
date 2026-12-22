@@ -6,7 +6,11 @@ version "1.0.4" "1.0.6" "1.0.8" "1.0.9" "1.0.10" "1.0.11" "1.0.13" "1.1.0" "1.2.
         "1.2.2" "1.2.3" "1.3.1" "1.3.2" "1.3.3" "1.3.4" "1.3.5" "1.3.8" "1.3.9" "1.3.10"
         "1.3.11" "1.3.12" "1.3.13" "1.3.14" "1.4.0" "1.4.1" "1.4.2" "1.4.3" "1.5.0" "1.5.1"
         "1.5.3" "1.5.4" "1.6.0" "1.6.1" "1.6.2" "1.6.3" "1.7.0" "1.7.1" "1.7.2" "1.7.3" "1.7.4"
-        "1.7.5" "1.7.6" "1.7.7" "1.7.8" "1.7.9" "1.8.0" "1.8.1" "1.9.0" "1.9.1" {
+        "1.7.5" "1.7.6" "1.7.7" "1.7.8" "1.7.9" "1.8.0" "1.8.1" "1.9.0" "1.9.1" {}
+
+version "1.15.0" {
+  source = "https://github.com/Zxilly/go-size-analyzer/releases/download/v${version}/go-size-analyzer_${version}_${os}_${arch}.tar.gz"
+
   auto-version {
     github-release = "Zxilly/go-size-analyzer"
   }
@@ -209,4 +213,8 @@ sha256sums = {
   "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.9.1/go-size-analyzer_darwin_arm64.tar.gz": "283d8cc88117477a2db522e2830b578ec397bc7ae3446a61d378d7a885d1f9e8",
   "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.9.1/go-size-analyzer_linux_arm64.tar.gz": "db14248a5c8fe09bdc068574545cb9f05a02e30e634e6b3c8f58c0479d31d14a",
   "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.9.1/go-size-analyzer_linux_amd64.tar.gz": "52eba53df720edc231031397a02ba9f682ff89312956315f8f2518e12109a236",
+  "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.15.0/go-size-analyzer_1.15.0_darwin_amd64.tar.gz": "e026a1d197b5dd66293c2259c5f81b051b64e640ec0984b36b7a48a073d7460e",
+  "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.15.0/go-size-analyzer_1.15.0_darwin_arm64.tar.gz": "9dcdd3228a8a73a05d8e763996ebcb321f077016a83bc532f2f8b4c325a7cae5",
+  "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.15.0/go-size-analyzer_1.15.0_linux_amd64.tar.gz": "951dbf1cb21abb0229969d3e855b07cba05d5309d80b13babb57120fc5cf7f1f",
+  "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.15.0/go-size-analyzer_1.15.0_linux_arm64.tar.gz": "2b5f39cb7abee3d5824eb3e479ebf994c67b8dfa1b7c4479fcc2cb47370c17b4",
 }

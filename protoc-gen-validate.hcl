@@ -3,7 +3,7 @@ binaries = ["protoc-gen-validate"]
 sha256-source = "https://github.com/bufbuild/protoc-gen-validate/releases/download/v${version}/protoc-gen-validate_${version}_checksums.txt"
 source = "https://github.com/bufbuild/protoc-gen-validate/releases/download/v${version}/protoc-gen-validate_${version}_${os}_${arch}.tar.gz"
 
-version "1.0.1" "1.0.2" "1.2.1" "1.3.0" "1.3.3" {
+version "1.0.1" "1.0.2" "1.2.1" "1.3.0" "1.3.3" "1.3.4" {
   auto-version {
     github-release = "bufbuild/protoc-gen-validate"
   }
@@ -30,4 +30,8 @@ sha256sums = {
   "https://github.com/bufbuild/protoc-gen-validate/releases/download/v1.3.3/protoc-gen-validate_1.3.3_linux_amd64.tar.gz": "6f851d3636b0c12a9fb5f99bf5c57651319f6a4c1d695f304269f1204dc9e13c",
   "https://github.com/bufbuild/protoc-gen-validate/releases/download/v1.3.3/protoc-gen-validate_1.3.3_darwin_arm64.tar.gz": "0ae7bb4cdc6eb357e721db8f8f9b07b10a87fcb234899704d4eab33ee2b793ee",
   "https://github.com/bufbuild/protoc-gen-validate/releases/download/v1.3.3/protoc-gen-validate_1.3.3_linux_arm64.tar.gz": "e34b7526405741d7fafbf6f1c68cdda429b9420190b180a0b023016651215190",
+  "https://github.com/bufbuild/protoc-gen-validate/releases/download/v1.3.4/protoc-gen-validate_1.3.4_linux_amd64.tar.gz": "c7899e16b57b27b9e0ebb5bef3231825324512dccb7fac95c84cfab3e98ae2e5",
+  "https://github.com/bufbuild/protoc-gen-validate/releases/download/v1.3.4/protoc-gen-validate_1.3.4_darwin_amd64.tar.gz": "872c1c90e1be6dec975c706cb1351501079172a5588d057847ead67d10602be0",
+  "https://github.com/bufbuild/protoc-gen-validate/releases/download/v1.3.4/protoc-gen-validate_1.3.4_darwin_arm64.tar.gz": "71f3e9f07f060220dcb3c68ec086e38f90381ef4e0cde5ec19ebd41f27c517fa",
+  "https://github.com/bufbuild/protoc-gen-validate/releases/download/v1.3.4/protoc-gen-validate_1.3.4_linux_arm64.tar.gz": "29359d1868a2476ef59d87f1cf22b6e8faa0e2b0e2b918fd5d2f114bc4517fbd",
 }

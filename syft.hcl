@@ -21,7 +21,7 @@ version "0.36.0" "0.37.10" "0.38.0" "0.39.3" "0.40.0" "0.40.1" "0.41.0" "0.41.1"
         "1.38.0" "1.38.2" "1.39.0" "1.40.0" "1.40.1" "1.41.0" "1.41.1" "1.41.2" "1.42.0"
         "1.42.1" "1.42.2" "1.42.3" "1.42.4" "1.43.0" "1.44.0" "1.45.0" "1.45.1" "1.46.0"
         "1.48.0" "1.49.0" "1.50.0" "1.51.0" "1.51.1" "1.52.0" "1.54.0" "1.54.1" "1.55.0"
-        "1.56.0" "1.57.0" "1.57.1" "1.57.2" {
+        "1.56.0" "1.57.0" "1.57.1" "1.57.2" "1.58.0" {
   auto-version {
     github-release = "anchore/syft"
   }
@@ -732,4 +732,8 @@ sha256sums = {
   "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_arm64.tar.gz": "8efe605309c98798e1ee0cffdcf8c05ca26819b4cd44c0b03650f1e963e9bdb6",
   "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_amd64.tar.gz": "ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b",
   "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_darwin_amd64.tar.gz": "73c6100bc43fbcc1c99aed3428d859c6289c4076be7e296dde7e427324c15908",
+  "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_amd64.tar.gz": "8bf6b1b9f1cd0b9eaca595f8f4b45f5d2815850a5b0f78d31fac0023772d24e8",
+  "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_arm64.tar.gz": "24818be31c9473ad791e80802412e0942da8a2747facb53432b0c3053a699053",
+  "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_amd64.tar.gz": "2c9a9b71cc4437e3cf32a4f1ff05867cb4afc8a8f7fa93ee1dc4dcd6de632cc4",
+  "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_arm64.tar.gz": "3d9c44f7ce58599d3bd81461dfec1db79d0df5590485376831b079896448b1e2",
 }

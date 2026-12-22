@@ -24,7 +24,7 @@ version "0.16.0" "0.16.1" "0.17.0" "0.18.2" "0.24.0" "0.24.1" "0.24.2" "0.24.4"
         "0.25.1" "0.26.0" "0.27.0" "0.29.0" "0.30.0" "0.31.0" "0.32.0" "0.33.0" "0.34.1"
         "0.34.2" "0.35.0" "0.36.1" "0.36.2" "0.37.0" "0.37.1" "0.38.0" "0.38.1" "0.39.1"
         "0.40.0" "0.48.5" "0.48.10" "0.48.11" "0.48.12" "0.49.0" "0.50.0" "0.50.2" "0.51.0"
-        "0.52.0" "0.53.0" "0.54.0" "0.54.1" "0.55.0" "0.56.0" "0.56.1" {
+        "0.52.0" "0.53.0" "0.54.0" "0.54.1" "0.55.0" "0.56.0" "0.56.1" "0.57.0" {
   auto-version {
     github-release = "neilotoole/sq"
   }
@@ -160,4 +160,7 @@ sha256sums = {
   "https://github.com/neilotoole/sq/releases/download/v0.56.1/sq-0.56.1-macos-arm64.tar.gz": "225add8bbe36e3f03bbcdcfc16f3ec38498ba99fd54d93a7e812b12a4e0fb943",
   "https://github.com/neilotoole/sq/releases/download/v0.56.1/sq-0.56.1-macos-amd64.tar.gz": "e75fb0d781a20ff64b059f0f83db5bf820d8e879d52ce3d60542dad170a7127a",
   "https://github.com/neilotoole/sq/releases/download/v0.56.1/sq-0.56.1-linux-amd64.tar.gz": "3a4fbb5fe20011ff2650b8915e98def62600bd3229cb50514948cfdb48ebb8e0",
+  "https://github.com/neilotoole/sq/releases/download/v0.57.0/sq-0.57.0-macos-amd64.tar.gz": "11e173e51ecc9cdc63bb83100938721392ebdf7966d6ce6b08f43ba65a354fdc",
+  "https://github.com/neilotoole/sq/releases/download/v0.57.0/sq-0.57.0-linux-amd64.tar.gz": "26808727becf7d647d9e30478364164446176f6511ae4d105ac334d626c1c0bb",
+  "https://github.com/neilotoole/sq/releases/download/v0.57.0/sq-0.57.0-macos-arm64.tar.gz": "da4b654528a8967a1b355c07bf81703b89cbd9b50341196547dbcfa559445ff3",
 }

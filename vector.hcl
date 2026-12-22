@@ -33,7 +33,13 @@ on "unpack" {
   }
 }
 
-version "0.47.0" "0.46.1" "0.48.0" "0.49.0" "0.50.0" {
+version "0.47.0" "0.46.1" "0.48.0" "0.49.0" "0.50.0" {}
+
+version "0.64.0" {
+  platform "darwin" "amd64" {
+    unsupported = true
+  }
+
   auto-version {
     github-release = "vectordotdev/vector"
   }
@@ -60,4 +66,7 @@ sha256sums = {
   "https://github.com/vectordotdev/vector/releases/download/v0.50.0/vector-0.50.0-x86_64-unknown-linux-gnu.tar.gz": "951ceb14f2382c1438696552745221c5584d6895f9aa2b0e12ff0e30271d4b0e",
   "https://github.com/vectordotdev/vector/releases/download/v0.50.0/vector-0.50.0-x86_64-apple-darwin.tar.gz": "14b7525b9fda86856e24ac9f52035852ae4168511709080d8081ad9f01f3dec4",
   "https://github.com/vectordotdev/vector/releases/download/v0.50.0/vector-0.50.0-aarch64-unknown-linux-gnu.tar.gz": "ed73245a88638962093b9b5eb92ba3e17681a7b641e26eac674d07b137a605b8",
+  "https://github.com/vectordotdev/vector/releases/download/v0.64.0/vector-0.64.0-aarch64-unknown-linux-gnu.tar.gz": "608693a8282198e7949cda0b3ac4ed0a81442dfc38e0271e71f384f10351d2e2",
+  "https://github.com/vectordotdev/vector/releases/download/v0.64.0/vector-0.64.0-arm64-apple-darwin.tar.gz": "2a17942206bbcf349865a92fe89765eaf2db1c106058d9b46754e23c0e74d68a",
+  "https://github.com/vectordotdev/vector/releases/download/v0.64.0/vector-0.64.0-x86_64-unknown-linux-gnu.tar.gz": "d84f6c3bf3faa3e07ab9af4149ebf68428ec062d197851078070a87d3895615b",
 }

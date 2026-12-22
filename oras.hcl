@@ -15,7 +15,7 @@ platform "linux" "amd64" {
 
 version "0.12.0" "0.13.0" "0.14.0" "0.14.1" "0.15.0" "0.15.1" "0.16.0" "1.0.0" "1.0.1"
         "1.1.0" "1.2.0" "1.2.1" "1.2.2" "1.2.3" "1.3.0" "1.3.1" "1.3.2" "1.3.3" "1.3.4" "1.3.5"
-        "1.3.6" "1.4.0" {
+        "1.3.6" "1.4.0" "1.5.0" {
   auto-version {
     github-release = "oras-project/oras"
   }
@@ -89,4 +89,7 @@ sha256sums = {
   "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_linux_amd64.tar.gz": "d8e1dce2fd8ce996f1d901845b688eb0cf505a6082897606f053825bb47935d1",
   "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_darwin_arm64.tar.gz": "0a7f499bb28793a97bd0939de8654607e753ff6082fd72697a700868b9cdab53",
   "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_darwin_amd64.tar.gz": "17d5c1b435023fe86c3a36bfbf048ac352c61484350c5250ce31131f104a2802",
+  "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_linux_amd64.tar.gz": "a3f9600ede822fa0eacc1160cb27243c1253f62cf2ddada7bebe203c551e6bb6",
+  "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_darwin_arm64.tar.gz": "a863b01fcd45366c9eb203a4a3665675d23201ea50c86c180cfcd66c25d00360",
+  "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_darwin_amd64.tar.gz": "4a3b4f6840243bdcc0b7ec6680daf55fbfa5b925182255901fc5175d65fda2f2",
 }

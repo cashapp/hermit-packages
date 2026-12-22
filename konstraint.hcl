@@ -1,18 +1,51 @@
 description = "Konstraint is a CLI tool to assist with the creation and management of templates and constraints when using Gatekeeper."
 binaries = ["konstraint"]
-source = "https://github.com/plexsystems/konstraint/releases/download/v${version}/konstraint-${os}-${arch}"
 test = "konstraint --version"
 
-on "unpack" {
-  rename {
-    from = "${root}/konstraint-${os}-${arch}"
-    to = "${root}/konstraint"
+version "0.23.0" "0.24.0" "0.25.0" "0.25.1" "0.26.0" "0.26.1" "0.27.0" {
+  source = "https://github.com/plexsystems/konstraint/releases/download/v${version}/konstraint-${os}-${arch}"
+
+  on "unpack" {
+    rename {
+      from = "${root}/konstraint-${os}-${arch}"
+      to = "${root}/konstraint"
+    }
+  }
+
+  platform "linux" "arm64" {
+    unsupported = true
   }
 }
 
-version "0.23.0" "0.24.0" "0.25.0" "0.25.1" "0.26.0" "0.26.1" "0.27.0" "0.27.1"
+version "0.27.1"
         "0.28.0" "0.29.0" "0.29.1" "0.30.0" "0.31.0" "0.33.0" "0.34.0" "0.35.0" "0.36.0"
         "0.37.0" "0.38.0" "0.39.0" {
+  source = "https://github.com/plexsystems/konstraint/releases/download/v${version}/konstraint-${os}-${arch}"
+
+  on "unpack" {
+    rename {
+      from = "${root}/konstraint-${os}-${arch}"
+      to = "${root}/konstraint"
+    }
+  }
+}
+
+version "0.43.0" {
+  source = "https://github.com/plexsystems/konstraint/releases/download/v${version}/konstraint_${os_}_${arch_}.tar.gz"
+  vars = { "arch_": "${arch}" }
+
+  platform "amd64" {
+    vars = { "arch_": "x86_64" }
+  }
+
+  platform "linux" {
+    vars = { "os_": "Linux" }
+  }
+
+  platform "darwin" {
+    vars = { "os_": "Darwin" }
+  }
+
   auto-version {
     github-release = "plexsystems/konstraint"
   }
@@ -92,4 +125,8 @@ sha256sums = {
   "https://github.com/plexsystems/konstraint/releases/download/v0.39.0/konstraint-linux-arm64": "397cd2f1e0288867f3808fd8b3c1dc73035d634bfe6a6ef5435ad2dbc3a2c207",
   "https://github.com/plexsystems/konstraint/releases/download/v0.29.1/konstraint-linux-arm64": "72802039a6526f4a488bae6f36917d92b116b82c87b7555806d2b7280de06a98",
   "https://github.com/plexsystems/konstraint/releases/download/v0.37.0/konstraint-linux-arm64": "2a117c79dd7f1a515ebf599c40a677fde6c6eb76717a0f8eee78ba4b75f301b4",
+  "https://github.com/plexsystems/konstraint/releases/download/v0.43.0/konstraint_Darwin_arm64.tar.gz": "eb4ead0a83cf8e40d1225b29dbd5138a2b1a7bbfbc51316c4d367f6256d1617e",
+  "https://github.com/plexsystems/konstraint/releases/download/v0.43.0/konstraint_Darwin_x86_64.tar.gz": "c19a90e1ca561a8c4d69d453f77ac52e51573113331b94e7a14f91b43e05d71a",
+  "https://github.com/plexsystems/konstraint/releases/download/v0.43.0/konstraint_Linux_arm64.tar.gz": "42aec098a8d9216960fe98f8d4fd3a296fabbffdeb7d693986a75a66a8ed7239",
+  "https://github.com/plexsystems/konstraint/releases/download/v0.43.0/konstraint_Linux_x86_64.tar.gz": "587b27b8fc44ee3de05e8a38970b867c4a31113d27bc2118cf84ccd09afd7459",
 }

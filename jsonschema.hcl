@@ -24,7 +24,7 @@ version "10.0.0" "9.6.1" "11.0.0" "11.0.2" "11.1.0" "11.1.1" "11.2.0" "11.3.0"
         "14.19.0" "14.20.2" "15.0.0" "15.2.0" "15.4.0" "15.5.0" "15.6.0" "15.6.1" "15.6.2"
         "15.6.3" "15.7.0" "15.8.0" "15.9.0" "15.10.1" "15.11.0" "16.0.0" "16.1.0" "16.2.0"
         "16.2.1" "16.3.0" "16.4.0" "16.5.0" "16.7.0" "16.8.0" "16.9.0" "16.10.0" "16.11.0"
-        "16.12.0" "17.0.0" "17.1.1" "17.2.0" "17.2.1" "17.3.0" "17.3.2" "17.3.3" {
+        "16.12.0" "17.0.0" "17.1.1" "17.2.0" "17.2.1" "17.3.0" "17.3.2" "17.3.3" "17.3.4" {
   auto-version {
     github-release = "sourcemeta/jsonschema"
   }
@@ -447,4 +447,8 @@ sha256sums = {
   "https://github.com/sourcemeta/jsonschema/releases/download/v17.3.3/jsonschema-17.3.3-linux-x86_64.zip": "2b2f91d5b429ee8f440d11c0413a24d6acc1406d209989fb618e39f4ff1157ed",
   "https://github.com/sourcemeta/jsonschema/releases/download/v17.3.3/jsonschema-17.3.3-darwin-arm64.zip": "bfe9d3ed08e0c9f779a9ac1e6c88f045ecac7adb20710338e28856d850e268b4",
   "https://github.com/sourcemeta/jsonschema/releases/download/v17.3.3/jsonschema-17.3.3-darwin-x86_64.zip": "0adb42dce7c60b0e5d28351c25b2caf72cad10a2d9f7c04ae08e5c2b6dc9a45a",
+  "https://github.com/sourcemeta/jsonschema/releases/download/v17.3.4/jsonschema-17.3.4-linux-arm64.zip": "9e6ec9c1e88bff1e323afa2907581e931153e712f8d9da3c4cb6952a8b51d432",
+  "https://github.com/sourcemeta/jsonschema/releases/download/v17.3.4/jsonschema-17.3.4-darwin-arm64.zip": "0e0ba7dcb0cbf40745621735183e8122b23a8f1ab9765b8af5271f4048e9ff28",
+  "https://github.com/sourcemeta/jsonschema/releases/download/v17.3.4/jsonschema-17.3.4-linux-x86_64.zip": "826becd7951e087b954d873554ae2d6f690e9508b0f411afa7524b5a47e827fa",
+  "https://github.com/sourcemeta/jsonschema/releases/download/v17.3.4/jsonschema-17.3.4-darwin-x86_64.zip": "9cef81b635712a3a27aba725127e565817f5193b5637a9b92bb13f68d2027335",
 }

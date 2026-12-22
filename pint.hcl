@@ -6,7 +6,7 @@ source = "https://github.com/cloudflare/pint/releases/download/v${version}/pint-
 
 version "0.77.1" "0.78.0" "0.79.0" "0.80.0" "0.81.1" "0.82.1" "0.82.2" "0.82.3"
         "0.83.0" "0.84.0" "0.85.0" "0.86.0" "0.87.0" "0.88.0" "0.89.0" "0.89.2" "0.89.3"
-        "0.89.4" "0.90.0" {
+        "0.89.4" "0.90.0" "0.91.0" {
   auto-version {
     github-release = "cloudflare/pint"
   }
@@ -96,4 +96,8 @@ sha256sums = {
   "https://github.com/cloudflare/pint/releases/download/v0.90.0/pint-0.90.0-darwin-arm64.tar.gz": "041ee41a905cee71dccc10a98689bb8e8392dc430467bec18e3928223358aeda",
   "https://github.com/cloudflare/pint/releases/download/v0.90.0/pint-0.90.0-linux-arm64.tar.gz": "fa6b05c512141b47cd2e31d3228cf152e92a2098346343ff8de62afd2cb2f8a3",
   "https://github.com/cloudflare/pint/releases/download/v0.90.0/pint-0.90.0-darwin-amd64.tar.gz": "3a6e45cba4d97f7c57d746b722401b471d8fb4c72188d256188806bf792ab49f",
+  "https://github.com/cloudflare/pint/releases/download/v0.91.0/pint-0.91.0-linux-amd64.tar.gz": "fd424e5b44fa7520a8e4bfa9a946a7a401b795e02a6a3b4bcd327b418cf0ef4b",
+  "https://github.com/cloudflare/pint/releases/download/v0.91.0/pint-0.91.0-darwin-amd64.tar.gz": "16c492d288d9221601f3f23620e54be8f3c22d7be2686a8cb243fc539ce1a1d3",
+  "https://github.com/cloudflare/pint/releases/download/v0.91.0/pint-0.91.0-darwin-arm64.tar.gz": "0d183070518fd71c8ab0944a4b9a20ef1261129d8f232f2940d0fd8934fc49cd",
+  "https://github.com/cloudflare/pint/releases/download/v0.91.0/pint-0.91.0-linux-arm64.tar.gz": "332a98328864df2eafc3bf270f700b99bfd50bf929f0e385c54999b7798001fd",
 }

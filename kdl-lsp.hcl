@@ -11,11 +11,7 @@ platform "linux" {
   source = "https://github.com/kdl-org/kdl-rs/releases/download/v${version}/kdl-lsp-${xarch}-unknown-linux-gnu.tar.xz"
 }
 
-version "6.3.2" "6.3.3" {
-  auto-version {
-    github-release = "kdl-org/kdl-rs"
-  }
-}
+version "6.3.2" "6.3.3" {}
 
 sha256sums = {
   "https://github.com/kdl-org/kdl-rs/releases/download/v6.3.2/kdl-lsp-aarch64-unknown-linux-gnu.tar.xz": "d65ca4cec257622a01bbe4bbf978c40829825e7f48d5acdefab4d5fbbd43bb49",

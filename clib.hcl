@@ -61,11 +61,7 @@ platform "darwin" {
   source = "https://github.com/clibs/clib/releases/download/${version}/clib-macos-${version}.zip"
 }
 
-version "2.7.0" "2.8.2" "2.8.3" {
-  auto-version {
-    github-release = "clibs/clib"
-  }
-}
+version "2.7.0" "2.8.2" "2.8.3" {}
 
 sha256sums = {
   "https://github.com/clibs/clib/releases/download/2.7.0/clib-linux-2.7.0.zip": "564ff1fa4a922cb070f9eb66795581fdf459e92ab333b082b9d6f3c739cb6f4d",

@@ -29,7 +29,7 @@ version "7.0.0-dev.20250530.1" "7.0.0-dev.20250629.1" {
   }
 }
 
-version "7.0.2" {
+version "7.0.2" "7.1.2" {
   source = "https://github.com/microsoft/TypeScript/releases/download/v${version}/typescript-${os_}-${arch_}.tgz"
 
   auto-version {
@@ -50,4 +50,8 @@ sha256sums = {
   "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-darwin-x64.tgz": "eba158cb54050f723d5ff781438f33de5640054440bb4f2bd170cfe9bc2eb551",
   "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-darwin-arm64.tgz": "902e2fe1cf0799198ef902c6b8c310a450fef629a6baba41d45641ef75c04ebd",
   "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-linux-arm64.tgz": "c83d931ac9dd7549cde6e71246aa9d6a9812843023df3e277fe3b5dcf41dd0ea",
+  "https://github.com/microsoft/TypeScript/releases/download/v7.1.2/typescript-darwin-x64.tgz": "d1765962e9176fda231636bcf6e7b42ac0db538dcf52f01c93786a6cd27a1c60",
+  "https://github.com/microsoft/TypeScript/releases/download/v7.1.2/typescript-darwin-arm64.tgz": "2b7fe05be9042551561fe37c9e5e9056d2dd44682593e236246a99c45698e673",
+  "https://github.com/microsoft/TypeScript/releases/download/v7.1.2/typescript-linux-x64.tgz": "aebf2043dea481bfe914e5c5243c3cd988ab3b390a412340de0f96583938e866",
+  "https://github.com/microsoft/TypeScript/releases/download/v7.1.2/typescript-linux-arm64.tgz": "4a04ab4ee5df406b2de7fa09e8c32bdb6992d759cb7d646e176e19bbd8f2d7ea",
 }

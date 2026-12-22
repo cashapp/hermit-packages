@@ -31,12 +31,12 @@ jobs:
           #   hermit manifest add-digests $file
           # done
 
-          # Check one half of the packages per run to limit download/API load,
-          # alternating the halves by day so that every package is checked
-          # every second night. The halves are the even and odd lines of the
-          # sorted file list; a random draw can skip a package for many nights.
+          # Alternate buckets by UTC day to limit download/API load. Hash each
+          # filename so adding or removing packages never shifts other packages.
           half=$(( $(date -u +%s) / 86400 % 2 ))
-          hermit -d manifest auto-version --continue-on-error --update-digests $(ls -1 *.hcl | awk -v h="$half" 'NR % 2 == h')
+          manifests=$(python3 .github/scripts/autoversion-manifests.py "$half" *.hcl)
+          mapfile -t files <<< "$manifests"
+          hermit -d manifest auto-version --continue-on-error --update-digests "${files[@]}"
 
           curl --header "Authorization: Bearer $GITHUB_TOKEN" https://api.github.com/rate_limit
           if git diff --exit-code HEAD; then

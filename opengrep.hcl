@@ -26,22 +26,22 @@ platform "darwin" "arm64" {
 }
 
 platform "linux" "amd64" {
-  source = "https://github.com/opengrep/opengrep/releases/download/v${version}/opengrep_manylinux_x86"
+  source = "https://github.com/opengrep/opengrep/releases/download/v${version}/opengrep_${linux_name}_x86"
 
   on "unpack" {
     rename {
-      from = "${root}/opengrep_manylinux_x86"
+      from = "${root}/opengrep_${linux_name}_x86"
       to = "${root}/opengrep"
     }
   }
 }
 
 platform "linux" "arm64" {
-  source = "https://github.com/opengrep/opengrep/releases/download/v${version}/opengrep_manylinux_aarch64"
+  source = "https://github.com/opengrep/opengrep/releases/download/v${version}/opengrep_${linux_name}_aarch64"
 
   on "unpack" {
     rename {
-      from = "${root}/opengrep_manylinux_aarch64"
+      from = "${root}/opengrep_${linux_name}_aarch64"
       to = "${root}/opengrep"
     }
   }
@@ -54,6 +54,12 @@ version "1.2.2" "1.3.0" "1.3.1" "1.4.0" "1.4.1" "1.4.2" "1.5.0" "1.6.0" "1.7.0" 
         "1.18.0" "1.19.0" "1.20.0" "1.21.0" "1.22.0" "1.23.0" "1.24.0" "1.25.0" "1.26.0"
         "1.27.0" "1.27.1" "1.28.0" "1.29.0" "1.30.0" "1.30.2" "1.31.0" "1.32.0" "1.33.0"
         "1.33.1" {
+  vars = { "linux_name": "manylinux" }
+}
+
+version "2.2.0" {
+  vars = { "linux_name": "linux" }
+
   auto-version {
     github-release = "opengrep/opengrep"
   }
@@ -288,4 +294,8 @@ sha256sums = {
   "https://github.com/opengrep/opengrep/releases/download/v1.33.1/opengrep_manylinux_x86": "46e8133cc490f9f50518061590ce2f6be5a08afaeda034471c0ceda4b3899808",
   "https://github.com/opengrep/opengrep/releases/download/v1.33.1/opengrep_manylinux_aarch64": "d1433f63a90b8bc0b6ad4b498a13b372b856ce9a754a43484ba4920fe2d76dcf",
   "https://github.com/opengrep/opengrep/releases/download/v1.33.1/opengrep_osx_x86": "c3bd18e0d898d44e28419d95dad57c8928bb46ab32889a0ee1f72a87ad9627af",
+  "https://github.com/opengrep/opengrep/releases/download/v2.2.0/opengrep_linux_aarch64": "135a399a546e555f386dec49fd66ccd4a569245d0e304b0109974c98d97470ca",
+  "https://github.com/opengrep/opengrep/releases/download/v2.2.0/opengrep_linux_x86": "c5c4eaa125fb86348107e90faedee4fb8dfcd69b02eede3d035a7dd798e73a74",
+  "https://github.com/opengrep/opengrep/releases/download/v2.2.0/opengrep_osx_arm64": "d7883ca87e3f6370cf3c86719ac478c688bbc91a6a959b52ed513b4e55f26618",
+  "https://github.com/opengrep/opengrep/releases/download/v2.2.0/opengrep_osx_x86": "764387bef0eab6ce0ce211c4e7c515530a772c1bd08c28e6863963bbe77035fc",
 }

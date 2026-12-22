@@ -18,10 +18,29 @@ linux {
 }
 
 version "20.3.0" "21.1.0" "21.2.0" "21.0.0.2" "21.3.0" "19.3.6" "22.0.0.2" "22.1.0"
-        "22.2.0" "22.3.0" "22.3.1" "22.3.2" {
+        "22.2.0" "22.3.0" "22.3.1" "22.3.2" {}
+
+// SDKMAN maps the GraalVM release number to the separate JDK build number in the archive name.
+version "25.6.5.1" {
+  platform "linux" "amd64" {
+    source = "https://api.sdkman.io/2/broker/download/java/${version}-graalce/linuxx64"
+  }
+
+  platform "linux" "arm64" {
+    source = "https://api.sdkman.io/2/broker/download/java/${version}-graalce/linuxarm64"
+  }
+
+  platform "darwin" "arm64" {
+    source = "https://api.sdkman.io/2/broker/download/java/${version}-graalce/darwinarm64"
+  }
+
+  platform "darwin" "amd64" {
+    unsupported = true
+  }
+
   auto-version {
     github-release = "graalvm/graalvm-ce-builds"
-    version-pattern = "vm-(.*)"
+    version-pattern = "^graal-([0-9.]+)$"
   }
 }
 
@@ -50,4 +69,7 @@ sha256sums = {
   "https://github.com/graalvm/graalvm-ce-builds/releases/download/vm-22.3.1/graalvm-ce-java11-darwin-amd64-22.3.1.tar.gz": "325afad5f1c4a07a458c95e7c444cff63514a6afa6f2655c12b4f494dccf2228",
   "https://github.com/graalvm/graalvm-ce-builds/releases/download/vm-22.3.2/graalvm-ce-java11-darwin-amd64-22.3.2.tar.gz": "da3c52cc68ce0fb4dcc27dba3c59beadafb7588fec9e9d2812f5bc7c7d00ab63",
   "https://github.com/graalvm/graalvm-ce-builds/releases/download/vm-22.3.2/graalvm-ce-java11-linux-amd64-22.3.2.tar.gz": "0e638d2b7406fabc15a1079fc65431a4f33f6f754da77e4073de8433b40e7c4a",
+  "https://api.sdkman.io/2/broker/download/java/25.6.5.1-graalce/darwinarm64": "19ef5175f18fe2a957a5ec4cc3dd263a164e88ae621cf80ee1c715ede72469f0",
+  "https://api.sdkman.io/2/broker/download/java/25.6.5.1-graalce/linuxarm64": "d8e6edf0009bb5d70c6a670eb030d36aa804795427306434c0f7f63c01435307",
+  "https://api.sdkman.io/2/broker/download/java/25.6.5.1-graalce/linuxx64": "d792848db26f1602f0a5cf2cd9279d9a652d32ab450d891ce616c9ca67e359d0",
 }

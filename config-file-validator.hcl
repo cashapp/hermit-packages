@@ -7,7 +7,23 @@ platform "windows" {
   source = "https://github.com/Boeing/config-file-validator/releases/download/v${version}/validator-v${version}-${os}-${arch}.zip"
 }
 
-version "1.7.1" "1.8.0" "1.8.1" "1.9.0" "1.10.0" "1.11.0" "2.0.0" "2.1.0" {
+version "1.7.1" "1.8.0" "1.8.1" "1.9.0" "1.10.0" "1.11.0" "2.0.0" "2.1.0" {}
+
+version "3.0.0" {
+  source = "https://github.com/Boeing/config-file-validator/releases/download/v${version}/cfv-${version}-${os}-${arch}.${ext}"
+  vars = { "ext": "tar.gz", "exe": "" }
+
+  platform "windows" {
+    vars = { "ext": "zip", "exe": ".exe" }
+  }
+
+  on "unpack" {
+    rename {
+      from = "${root}/cfv${exe}"
+      to = "${root}/validator${exe}"
+    }
+  }
+
   auto-version {
     github-release = "Boeing/config-file-validator"
   }
@@ -46,4 +62,8 @@ sha256sums = {
   "https://github.com/Boeing/config-file-validator/releases/download/v2.1.0/validator-v2.1.0-darwin-amd64.tar.gz": "ab33b042d2b06fe1ac79dcc7d89f43369c681edb98717b6ab3cbb405dc46906c",
   "https://github.com/Boeing/config-file-validator/releases/download/v2.1.0/validator-v2.1.0-darwin-arm64.tar.gz": "66222b09b2ac3d4e87a990dd9c3c094a7938b7e351c9c35a3bfc1539e2d47a13",
   "https://github.com/Boeing/config-file-validator/releases/download/v2.1.0/validator-v2.1.0-linux-arm64.tar.gz": "2713c644fd173b3da4f6a78d7254dcc774fd886f7efeba01867bb56c0471b3ed",
+  "https://github.com/Boeing/config-file-validator/releases/download/v3.0.0/cfv-3.0.0-darwin-amd64.tar.gz": "b0a67b78b97de966721005900c89fd53538f5d0ee6ebaa9671f144345b39ec5b",
+  "https://github.com/Boeing/config-file-validator/releases/download/v3.0.0/cfv-3.0.0-darwin-arm64.tar.gz": "7deddf7bee262e541a5c72b701696003b765f81d61897c614c8d7e69f409d5a1",
+  "https://github.com/Boeing/config-file-validator/releases/download/v3.0.0/cfv-3.0.0-linux-amd64.tar.gz": "d4a294ac2e334ff723f8df4eb5957e8dcc3563563ee8fe37897eeb826c5cc42c",
+  "https://github.com/Boeing/config-file-validator/releases/download/v3.0.0/cfv-3.0.0-linux-arm64.tar.gz": "0d3bfbb14d62ec566a4cb4424c540586db9e870260b7247175c0f2a2389e64e4",
 }

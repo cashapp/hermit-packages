@@ -13,7 +13,7 @@ platform "linux" {
 
 version "0.107.0" "0.108.0" "0.109.0" "0.109.1" "0.110.0" "0.111.0" "0.112.1"
         "0.112.2" "0.113.0" "0.113.1" "0.114.0" "0.114.1" "0.115.0" "0.115.1" "0.116.0"
-        "0.116.1" "0.117.0" {
+        "0.116.1" "0.117.0" "0.118.0" {
   auto-version {
     github-release = "nushell/nushell"
   }
@@ -88,4 +88,8 @@ sha256sums = {
   "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-apple-darwin.tar.gz": "f44a99227d1fd19d7da9b4a60adbe32bf45700dc25f1a3cb08e4979dee0c1b2f",
   "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz": "e1a4ff6baa2d7976bb51eccfd44295a871cdd0bc69890a5e9b3b83a0abd9acb1",
   "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-apple-darwin.tar.gz": "1d0e642ef3bff22113a82749a0fa24a0126f4fea0db46a5909e56e94a4b57527",
+  "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-unknown-linux-gnu.tar.gz": "914a5c3ba77a5c9395400247fd132de523b94026c16ff26921434a7ecd67c010",
+  "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-apple-darwin.tar.gz": "452089261daf2f75bdba437c99c90d335ef93030ba3805decc0ebf7109964a05",
+  "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-unknown-linux-gnu.tar.gz": "0e79af5dd5d67b76015e6f28e87d2e7ae214ecfe084fdae77cf63352945d4956",
+  "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-apple-darwin.tar.gz": "c5068c9eb4f4d78504ac8acf5899655964db42ee6aa443256970bf02e89a046c",
 }

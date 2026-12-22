@@ -1,27 +1,36 @@
 description = "A graph-aware Terraform/OpenTofu CLI with parallel execution and SQL-queryable state."
 binaries = ["stategraph"]
 
-platform "darwin" "arm64" {
-  source = "https://github.com/stategraph/releases/releases/download/${version}/stategraph-macos-arm64.tar.gz"
-}
-
-platform "darwin" "amd64" {
-  source = "https://github.com/stategraph/releases/releases/download/${version}/stategraph-macos-amd64.tar.gz"
-}
-
-platform "linux" "arm64" {
-  source = "https://github.com/stategraph/releases/releases/download/${version}/stategraph-linux-arm64.tar.gz"
-}
-
-platform "linux" "amd64" {
-  source = "https://github.com/stategraph/releases/releases/download/${version}/stategraph-linux-amd64.tar.gz"
-}
-
 version "0.1.6" "0.1.8" "0.1.9" "0.1.10" "0.1.13" "0.1.14" "0.1.16" "0.1.17" "0.1.18"
         "0.1.22" "0.1.23" "0.1.25" "0.1.26" "0.1.27" "0.1.29" "0.1.31" "0.1.32" "0.1.35"
         "0.1.36" "0.1.37" "1.0.0" "1.0.3" "1.0.4" "1.0.5" "1.0.6" "1.0.7" "1.0.9" "1.1.0"
         "1.2.1" "1.2.2" "2.0.0" "2.0.1" "2.0.2" "2.1.0" "2.1.1" "2.1.3" "2.2.0" "2.2.1" "2.2.2"
         "2.2.3" {
+  platform "darwin" {
+    source = "https://github.com/stategraph/releases/releases/download/${version}/stategraph-macos-${arch}.tar.gz"
+  }
+
+  platform "linux" {
+    source = "https://github.com/stategraph/releases/releases/download/${version}/stategraph-linux-${arch}.tar.gz"
+  }
+}
+
+version "4.0.9" "4.0.11" "4.0.12" {
+  source = "https://github.com/stategraph/releases/releases/download/${version}/stategraph-${version}-${os_}-${arch}.tar.gz"
+  vars = {
+    "os_": "${os}",
+  }
+
+  platform "darwin" "arm64" {
+    vars = {
+      "os_": "macos",
+    }
+  }
+
+  platform "darwin" "amd64" {
+    unsupported = true
+  }
+
   auto-version {
     github-release = "stategraph/releases"
   }
@@ -188,4 +197,13 @@ sha256sums = {
   "https://github.com/stategraph/releases/releases/download/2.2.3/stategraph-macos-arm64.tar.gz": "87e7226d7ac8e87dca95df3b95a29b5a592772a17a1d57781e1300dad7e1f246",
   "https://github.com/stategraph/releases/releases/download/2.2.3/stategraph-macos-amd64.tar.gz": "70a6f3fe025f7ba8983b861e758050013c507559956c88bc290dc56f2867545c",
   "https://github.com/stategraph/releases/releases/download/2.2.3/stategraph-linux-arm64.tar.gz": "a1e331ad23b9eb0cd6740fcb5ca6f1c231dc18b5bfb11b02b521ec82604060cf",
+  "https://github.com/stategraph/releases/releases/download/4.0.9/stategraph-4.0.9-linux-amd64.tar.gz": "7d6d452cfbe9cfe4c11fd75776b128f4726d21b48de3c1392d4fed68850d2918",
+  "https://github.com/stategraph/releases/releases/download/4.0.9/stategraph-4.0.9-linux-arm64.tar.gz": "2f5a3715b1cdbfdddf1a8231378764278f60475b2af6040bc2b4f3dbac7363e0",
+  "https://github.com/stategraph/releases/releases/download/4.0.9/stategraph-4.0.9-macos-arm64.tar.gz": "8c0a5f52b6e7df5b77f503e1d07dbdcc0c3efb81079f6c3bc25999b48381bce5",
+  "https://github.com/stategraph/releases/releases/download/4.0.11/stategraph-4.0.11-linux-arm64.tar.gz": "0f8083c908d5eda9310e977dbcdf5622492a15bab4d8554db8e7ec578ebd65bb",
+  "https://github.com/stategraph/releases/releases/download/4.0.11/stategraph-4.0.11-macos-arm64.tar.gz": "d9902ba6e2ce72acaf6caf876c62ef906a1fc5ee0b2150b4848ad02880c87fa7",
+  "https://github.com/stategraph/releases/releases/download/4.0.11/stategraph-4.0.11-linux-amd64.tar.gz": "62fbf14688991473d3c2350d5d04efa3e0482cb084619f6272c7619f56972a57",
+  "https://github.com/stategraph/releases/releases/download/4.0.12/stategraph-4.0.12-linux-amd64.tar.gz": "c79a6944764dd0e43287cf3a23c3b39864e1314da0336a05029e46455cfe8e3c",
+  "https://github.com/stategraph/releases/releases/download/4.0.12/stategraph-4.0.12-linux-arm64.tar.gz": "1c0083c97e5044a4a4a9391877c84aec8814f845c67faab03bac0dc08e4c9a44",
+  "https://github.com/stategraph/releases/releases/download/4.0.12/stategraph-4.0.12-macos-arm64.tar.gz": "3b3f71bc70e90b2c829796617bc717972c821e4c4c67625c6149746645f32b35",
 }

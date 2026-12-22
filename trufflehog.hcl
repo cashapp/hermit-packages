@@ -9,7 +9,7 @@ version "3.90.12" "3.90.13" "3.91.0" "3.91.1" "3.91.2" "3.92.1" "3.92.2" "3.92.3
         "3.93.7" "3.93.8" "3.94.0" "3.94.1" "3.94.2" "3.94.3" "3.95.2" "3.95.3" "3.95.5"
         "3.95.6" "3.95.7" "3.95.8" "3.95.9" "3.96.0" "3.97.0" "3.97.1" "3.97.4" "3.97.5"
         "3.97.9" "3.98.0" "3.99.0" "3.99.2" "3.99.3" "3.99.4" "3.99.7" "3.99.8" "3.99.9"
-        "3.100.0" "3.100.1" {
+        "3.100.0" "3.100.1" "3.100.2" {
   auto-version {
     github-release = "trufflesecurity/trufflehog"
   }
@@ -200,4 +200,8 @@ sha256sums = {
   "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_arm64.tar.gz": "017b4f2124199c164579caff85c07839be1c79f6e5908b0f1dd3bccc775c6452",
   "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_amd64.tar.gz": "b2460688116f29ce33f1afe16d14fef3fa3db928e74ba55a6c9fed392c60ad69",
   "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_darwin_amd64.tar.gz": "928cb350c72861077e1e05cca1570513418c54ad22a4fd61141f9fc97634c62f",
+  "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_darwin_arm64.tar.gz": "a80f1a5414c21d37ca9d3a02db71f5a104e6e0107e2214caed75136475a8786c",
+  "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_darwin_amd64.tar.gz": "abd5a73baabf48339625fcda60c460db47947614248ef6042e21fa48498cb0fe",
+  "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_arm64.tar.gz": "50c31206b9a4e8db118b673af3085d5b4d326d73e472219232724bf0a2685a63",
+  "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_amd64.tar.gz": "95768c11ecada399e88df145e9ea00fee3a83f473a63498892b492b168b06ee6",
 }

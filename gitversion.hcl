@@ -20,7 +20,7 @@ platform "darwin" "arm64" {
 
 version "5.12.0" "6.0.0-beta.7" "6.0.0" "6.0.1" "6.0.2" "6.0.3" "6.0.4" "6.0.5"
         "6.1.0" "6.2.0" "6.3.0" "6.4.0" "6.5.0" "6.5.1" "6.6.0" "6.6.1" "6.6.2" "6.7.0" "6.8.0"
-        "6.8.1" "6.8.2" "7.0.0" "7.0.1" {
+        "6.8.1" "6.8.2" "7.0.0" "7.0.1" "7.0.2" {
   auto-version {
     github-release = "GitTools/GitVersion"
   }
@@ -119,4 +119,8 @@ sha256sums = {
   "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-osx-x64-7.0.1.tar.gz": "52c9ca5efe0240acb0234d2778fb964f8b3b23e9d43117db10f82cb10a12ac10",
   "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-linux-arm64-7.0.1.tar.gz": "720d6f6c7365b4029582f28184739f914e60364dca53e1222436809ce5c2614f",
   "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-osx-arm64-7.0.1.tar.gz": "5ad5456ad1721cf7f80ce3cf3a19947eb2cc8252bd700568aa6e34a48298bf0c",
+  "https://github.com/GitTools/GitVersion/releases/download/7.0.2/gitversion-linux-arm64-7.0.2.tar.gz": "a35aa943cc18971f71793c122d2498ceffadb3093ff4075dc520482ec55e4644",
+  "https://github.com/GitTools/GitVersion/releases/download/7.0.2/gitversion-linux-x64-7.0.2.tar.gz": "5daa10b4c58f18f26d85e3c35435b926f180f60feb910d4cf59993231135044b",
+  "https://github.com/GitTools/GitVersion/releases/download/7.0.2/gitversion-osx-x64-7.0.2.tar.gz": "8d30c0406430aa8deed6f9f99cb2be869aa67c140105899e82f2d8cd681b5d2a",
+  "https://github.com/GitTools/GitVersion/releases/download/7.0.2/gitversion-osx-arm64-7.0.2.tar.gz": "d6b460701a0c5205527450f940a8d2b40aac84c9bfab7104458674a7b1460e87",
 }

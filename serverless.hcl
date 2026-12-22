@@ -1,33 +1,48 @@
 description = "The Serverless Framework – Build applications on AWS Lambda and other next-gen cloud services, that auto-scale and only charge you when they run. This lowers the total cost of running and operating your apps, enabling you to build more and manage less."
 test = "serverless --version"
-
-linux {
-  source = "https://github.com/serverless/serverless/releases/download/v${version}/serverless-linux-x64"
-
-  on "unpack" {
-    rename {
-      from = "${root}/serverless-linux-x64"
-      to = "${root}/serverless"
-    }
-  }
-}
-
-darwin {
-  source = "https://github.com/serverless/serverless/releases/download/v${version}/serverless-macos-x64"
-
-  on "unpack" {
-    rename {
-      from = "${root}/serverless-macos-x64"
-      to = "${root}/serverless"
-    }
-  }
-}
-
 binaries = ["serverless"]
 
 version "3.35.2" "3.36.0" "3.37.0" "3.38.0" "3.39.0" {
+  linux {
+    source = "https://github.com/serverless/serverless/releases/download/v${version}/serverless-linux-x64"
+
+    on "unpack" {
+      rename {
+        from = "${root}/serverless-linux-x64"
+        to = "${root}/serverless"
+      }
+    }
+  }
+
+  darwin {
+    source = "https://github.com/serverless/serverless/releases/download/v${version}/serverless-macos-x64"
+
+    on "unpack" {
+      rename {
+        from = "${root}/serverless-macos-x64"
+        to = "${root}/serverless"
+      }
+    }
+  }
+}
+
+version "4.50.0" {
+  source = "https://install.serverless.com/archives/serverless-${version}.tgz"
+  runtime-dependencies = ["node@lts"]
+  strip = 1
+
+  on "unpack" {
+    symlink {
+      from = "${root}/dist/sf-core.js"
+      to = "${root}/serverless"
+    }
+  }
+
   auto-version {
-    github-release = "serverless/serverless"
+    json {
+      url = "https://install.serverless.com/versions.json"
+      jq = "(.supportedVersions - .blockedVersions)[]"
+    }
   }
 }
 
@@ -42,4 +57,5 @@ sha256sums = {
   "https://github.com/serverless/serverless/releases/download/v3.38.0/serverless-macos-x64": "ed342a1da9265607486893a041b0905a77b3fa13feae574c04c1f1b65edf96c3",
   "https://github.com/serverless/serverless/releases/download/v3.39.0/serverless-linux-x64": "9fbf00492374370d255cfd8ca1b1a6dcefeef849e45d6786986cd01ac4bdfcb1",
   "https://github.com/serverless/serverless/releases/download/v3.39.0/serverless-macos-x64": "0edf70c8da985f4d0ed1451e20fa42a7e8b6e3c1ad7d3837a790f619862296f1",
+  "https://install.serverless.com/archives/serverless-4.50.0.tgz": "685a56a757dd5c47e7bed3b2ed495959d996745fb61cbcab5a8ca350d64db427",
 }

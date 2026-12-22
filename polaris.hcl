@@ -5,7 +5,8 @@ source = "https://github.com/FairwindsOps/polaris/releases/download/v${version}/
 sha256-source = "https://github.com/FairwindsOps/polaris/releases/download/v${version}/checksums.txt"
 test = "polaris version"
 
-version "10.2.0" "10.2.1" "10.2.2" "10.2.4" "10.2.5" "10.2.6" "10.2.7" "10.2.8" {
+version "10.2.0" "10.2.1" "10.2.2" "10.2.4" "10.2.5" "10.2.6" "10.2.7" "10.2.8"
+        "10.2.9" {
   auto-version {
     github-release = "FairwindsOps/polaris"
   }
@@ -44,4 +45,8 @@ sha256sums = {
   "https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_amd64.tar.gz": "a7770afb70a7993c18aed0df75dbc39520c643bb57d38df5182534cf3d202b35",
   "https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_darwin_amd64.tar.gz": "5631d33efb3e8d4e21d60c802ed66a809a8b6a046ee8c3d5eed74120c51d7d1f",
   "https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_arm64.tar.gz": "e1f714fa60565abfcf6bb1327e7c19e5dcb4e9f0e50ea37f939dd1945eceda83",
+  "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_arm64.tar.gz": "55dcf2e21aa868e1a5aaa9608499f302444bd06c7cf059976a2385e661990e47",
+  "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_amd64.tar.gz": "640b40ab485fd4bf139ab7f3b0cecaa2ac678955d6dd165f09d2eacac1b9f666",
+  "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_amd64.tar.gz": "5c963736fde1432a15864c28fd9e02af832cd17edcf8cc99aaa05502f94cdf92",
+  "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_arm64.tar.gz": "6396de22cf91113cf313b574a23bbe8e28cb20facf5eefb0b11e8491e63b10ea",
 }

@@ -11,11 +11,7 @@ on "unpack" {
   }
 }
 
-version "0.84.0" {
-  auto-version {
-    github-release = "templui/templui"
-  }
-}
+version "0.84.0" {}
 
 sha256sums = {
   "https://github.com/cashapp/hermit-build/releases/download/go-tools/templui-v0.84.0-linux-amd64.bz2": "3f87a39c1e5398ef6be029c0a2d61bd0a468521c835a85876b8cf502c46f5a3f",

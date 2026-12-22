@@ -7,6 +7,10 @@ vars = {
   "_os": "${os}",
 }
 
+platform "linux" "arm64" {
+  unsupported = true
+}
+
 darwin {
   vars = {
     "_os": "macosx",
@@ -29,7 +33,11 @@ version "9.14.0" "9.14.1" "9.15.0" "9.15.1" "9.15.2" "9.16.1" "9.16.2" "9.17.0"
         "10.17.0" "10.17.1" "10.17.2" "10.17.3" "10.18.0" "10.18.1" "10.18.2" "10.19.0"
         "10.20.0" "10.20.1" "10.22.0" "11.0.0" "11.0.1" "11.1.0" "11.1.1" "11.2.0" "11.3.0"
         "11.3.1" "11.3.2" "11.3.3" "11.3.4" "11.4.0" "11.4.1" "11.5.0" "11.6.0" "11.7.0"
-        "11.7.1" "11.7.2" "11.8.0" "11.8.1" "11.8.2" {
+        "11.7.1" "11.7.2" "11.8.0" "11.8.1" "11.8.2" {}
+
+version "13.15.0" {
+  source = "https://github.com/flyway/flyway/releases/download/flyway-${version}/flyway-commandline-${version}-${_os}-${_arch}.tar.gz"
+
   auto-version {
     github-release = "flyway/flyway"
     version-pattern = "flyway-(.*)"
@@ -259,4 +267,7 @@ sha256sums = {
   "https://repo1.maven.org/maven2/org/flywaydb/flyway-commandline/11.8.2/flyway-commandline-11.8.2-linux-x64.tar.gz": "66cb1221fbb467484b40d137e45d2a92a5a2e2a4f37b73c3aba3afd81b39d909",
   "https://repo1.maven.org/maven2/org/flywaydb/flyway-commandline/11.8.2/flyway-commandline-11.8.2-macosx-x64.tar.gz": "6267f6b572c1cd21785f01ca7d941a51af0bdf6362442f2cd80a819e27b42a39",
   "https://repo1.maven.org/maven2/org/flywaydb/flyway-commandline/11.8.2/flyway-commandline-11.8.2-macosx-arm64.tar.gz": "eb7d5a949f343cf54e730265af25563855f81c52a81ffb62d2eead790b831a26",
+  "https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-linux-x64.tar.gz": "e28c2663a5931f6177433593523101a9f56f93abf43b69a4e5b15ecb6ac07444",
+  "https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-macosx-arm64.tar.gz": "d5d2b7818084499732f03d1923c4a4224e9b9c53cefb52d7d741932603ccd230",
+  "https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-macosx-x64.tar.gz": "ed885e49891c16f6765df11ad4b44bbe5660d6c22342f158ad9f7f801025296d",
 }

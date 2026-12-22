@@ -13,6 +13,8 @@ on "unpack" {
 version "0.3" "0.4.0" {
   auto-version {
     github-release = "openllb/hlb"
+    ignore-invalid-versions = true
+    version-pattern = "^v([0-9.]+)$"
   }
 }
 

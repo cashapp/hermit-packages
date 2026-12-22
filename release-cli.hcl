@@ -10,14 +10,11 @@ on "unpack" {
   }
 }
 
-version "0.15.0" "0.16.0" "0.17.0" "0.18.0" {
+version "0.15.0" "0.16.0" "0.17.0" "0.18.0" "0.24.0" {
   auto-version {
-    version-pattern = "^v(.*)"
-    ignore-invalid-versions = true
-
-    html {
-      url = "https://gitlab.com/gitlab-org/release-cli/-/tags"
-      xpath = "*//a[contains(@class, 'ref-name')]/text()"
+    json {
+      url = "https://gitlab.com/api/v4/projects/gitlab-org%2Frelease-cli/releases/permalink/latest"
+      jq = ".tag_name"
     }
   }
 }
@@ -39,4 +36,8 @@ sha256sums = {
   "https://gitlab.com/gitlab-org/release-cli/-/releases/v0.16.0/downloads/bin/release-cli-linux-arm64": "eb3dcae5e34a194c0a7785787857ba9058c01ad099fbcc24e239637eae42b242",
   "https://gitlab.com/gitlab-org/release-cli/-/releases/v0.17.0/downloads/bin/release-cli-linux-arm64": "f7b0de967104300e50d14ad9b99696036fa62469ce9bdda513612d17de7939b6",
   "https://gitlab.com/gitlab-org/release-cli/-/releases/v0.18.0/downloads/bin/release-cli-linux-arm64": "04c2e012fa936dcad708cc2ce99de396bd09d4ce7db3c8fe1e2cd763d7be9a96",
+  "https://gitlab.com/gitlab-org/release-cli/-/releases/v0.24.0/downloads/bin/release-cli-darwin-amd64": "6ccbe643801f13ba2a32810536449c721666937086100cf4a9eabca2ffca753a",
+  "https://gitlab.com/gitlab-org/release-cli/-/releases/v0.24.0/downloads/bin/release-cli-darwin-arm64": "c7a6d8b0f2c5ec5eaf2a68d50bd2a779d9b98b9d120318bf658b7f8768adf95a",
+  "https://gitlab.com/gitlab-org/release-cli/-/releases/v0.24.0/downloads/bin/release-cli-linux-amd64": "f979ef752c648b2804051b052a3a7624e06f6fd278b077905b3a51b6e86f0221",
+  "https://gitlab.com/gitlab-org/release-cli/-/releases/v0.24.0/downloads/bin/release-cli-linux-arm64": "5eb3edb45bd5496ceb9195226ef88cdeb85d131b619dd955872cd75f4eb95379",
 }

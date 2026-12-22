@@ -2,14 +2,30 @@ description = "The Nature Programming Language"
 homepage = "https://nature-lang.org"
 strip = 1
 binaries = ["bin/*"]
-source = "https://github.com/nature-lang/nature/releases/download/v${version}/nature-v${version}-${os}-${arch}.tar.gz"
-env = {
-  "NATURE_ROOT": "${root}",
-}
 
 version "0.5.0" "0.6.0" "0.7.0" "0.7.1" "0.7.2" "0.7.3" {
+  source = "https://github.com/nature-lang/nature/releases/download/v${version}/nature-v${version}-${os}-${arch}.tar.gz"
+  env = {
+    "NATURE_ROOT": "${root}",
+  }
+}
+
+version "2026.51" "2026.52" {
+  source = "https://github.com/naxlang/nax/releases/download/weekly.${version}/nax-weekly.${version}-${os}-${arch}.tar.gz"
+  env = {
+    "NAX_ROOT": "${root}",
+  }
+
+  on "unpack" {
+    symlink {
+      from = "${root}/bin/nax"
+      to = "${root}/bin/nature"
+    }
+  }
+
   auto-version {
-    github-release = "nature-lang/nature"
+    github-release = "naxlang/nax"
+    version-pattern = "^weekly[.]([0-9]+[.][0-9]+)$"
   }
 }
 
@@ -38,4 +54,12 @@ sha256sums = {
   "https://github.com/nature-lang/nature/releases/download/v0.7.3/nature-v0.7.3-linux-amd64.tar.gz": "4cb9dd8f3ecc719ad9566c54baa5f534f5e70a996808e6a182c5e2504f4a5db0",
   "https://github.com/nature-lang/nature/releases/download/v0.7.3/nature-v0.7.3-darwin-amd64.tar.gz": "2a488c9732ffa051fa000998d02b58e416844ba8a76fb37936744da09ce8bb63",
   "https://github.com/nature-lang/nature/releases/download/v0.7.3/nature-v0.7.3-linux-arm64.tar.gz": "2f4fc0961bc03c0c5265b39264847afae8841338262ad196fc1b9a5d2e85497a",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.51/nax-weekly.2026.51-darwin-amd64.tar.gz": "72e4ce7b45a665a7bc3cfe3ed5ad699df613a88e1e65d2d93fd188531de058d2",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.51/nax-weekly.2026.51-darwin-arm64.tar.gz": "7f75d43377fe0b65096b4ef7b6ffd7aa7dd2918f01e15d8fb12de43f33356edb",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.51/nax-weekly.2026.51-linux-amd64.tar.gz": "5435af249abb53324fe721c628a7011b3cd8eb7a3585d5c4633ec1b437ef2dc7",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.51/nax-weekly.2026.51-linux-arm64.tar.gz": "f7b8d20741557da0364115b45804cdc3fea0656141fc6842ae32ae1af470b0a2",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.52/nax-weekly.2026.52-linux-amd64.tar.gz": "c1b55df84894467668b094b2709996ccee24b15f0a4f648f7f69cfc151f52bd2",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.52/nax-weekly.2026.52-linux-arm64.tar.gz": "61bafc0d484b0613db4d8eaa9778ca87b961a20a18f1e696485240dde0fd3868",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.52/nax-weekly.2026.52-darwin-arm64.tar.gz": "dda4f83d7552eda313a50ffafad2f36650f3be37d94ca2eeb91bc2e97eba4d83",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.52/nax-weekly.2026.52-darwin-amd64.tar.gz": "5587cebe3c1a85132119340c8d85cadb431665e2cd9b55a762062469da222caa",
 }

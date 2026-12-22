@@ -18,7 +18,7 @@ version "0.12.0" "0.13.0" "0.13.1" "0.14.1" "0.14.2" "0.14.4" "0.15.0" "0.16.0"
         "0.31.0" "0.32.0" "0.33.0" "0.34.1" "0.35.0" "0.36.1" "0.36.2" "0.36.3" "0.36.4"
         "0.36.6" "0.37.0" "0.38.0" "0.39.0" "0.39.1" "0.40.0" "0.41.0" "0.42.0" "0.43.1"
         "0.43.2" "0.44.0" "0.45.0" "0.46.0" "0.46.1" "0.46.2" "0.48.0" "0.48.1" "0.49.0"
-        "0.50.0" {
+        "0.50.0" "0.51.0" {
   auto-version {
     github-release = "chrismatix/grog"
   }
@@ -277,4 +277,8 @@ sha256sums = {
   "https://github.com/chrismatix/grog/releases/download/v0.50.0/grog-linux-arm64": "4a9a3721ac9f18beae6a4589a0a5b110a8a7c81efce05955b93a46420939d9f4",
   "https://github.com/chrismatix/grog/releases/download/v0.50.0/grog-darwin-arm64": "b1922ddf6b713fec1b3d14f115d441c2b06d9e7819c56e0c7b7c68f7ab717083",
   "https://github.com/chrismatix/grog/releases/download/v0.50.0/grog-darwin-amd64": "3a75ae30f8ce09023076211630afbbc265b0623e839bf35f9700d38b5894bf30",
+  "https://github.com/chrismatix/grog/releases/download/v0.51.0/grog-linux-amd64": "90b3380f2aa0b3cdb50bb010d55bcf1c837d09b093b97146f98d087f2819c7aa",
+  "https://github.com/chrismatix/grog/releases/download/v0.51.0/grog-linux-arm64": "3320d96a193bf727bfdb1ca6a8899c493584f4d15a60504c48525e4f61f9139d",
+  "https://github.com/chrismatix/grog/releases/download/v0.51.0/grog-darwin-amd64": "9f5e2ce07bcda3e63991fac24fd51cc7bcdd93fe295e16a1849e6b5cae5bc175",
+  "https://github.com/chrismatix/grog/releases/download/v0.51.0/grog-darwin-arm64": "365527ed8acdd458e482e4e35750de0af84b0f580d7562695b7767d60e12c20d",
 }

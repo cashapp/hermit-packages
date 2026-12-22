@@ -15,7 +15,7 @@ on "unpack" {
 }
 
 version "1.9.1" "2.0.0" "2.0.1" "2.1.0" "2.1.2" "2.2.1" "2.2.2" "2.2.3" "2.2.5" "2.2.7"
-        "2.3.0" "2.3.1" "2.4.0" "2.5.0" {
+        "2.3.0" "2.3.1" "2.4.0" "2.5.0" "2.5.1" {
   auto-version {
     github-release = "josephburnett/jd"
   }
@@ -78,4 +78,8 @@ sha256sums = {
   "https://github.com/josephburnett/jd/releases/download/v2.5.0/jd-arm64-darwin": "ff8d095f9b5cacfac2cf54c30b227b6535dabd1b6cc41dfe1a4bb4784136835c",
   "https://github.com/josephburnett/jd/releases/download/v2.5.0/jd-amd64-darwin": "8d9842a654c90842fca6f14fff18c29c9b28ca04867afce0f18ee390fa467c7e",
   "https://github.com/josephburnett/jd/releases/download/v2.5.0/jd-amd64-linux": "785dbbb8af613269539de952f7444f66f7cfbeb886c037495c4f0b2c3680db27",
+  "https://github.com/josephburnett/jd/releases/download/v2.5.1/jd-arm64-darwin": "e4d125862ae8c83ab9412f15e45d0fca28a3aa3efdea9ad390f7c5c8449687b9",
+  "https://github.com/josephburnett/jd/releases/download/v2.5.1/jd-arm64-linux": "a9c7323a67f4a2f16f5ee8f0d88c6eba948595a6bf22eb8594ff0f5627fca9f5",
+  "https://github.com/josephburnett/jd/releases/download/v2.5.1/jd-amd64-darwin": "ff11ac5c31b81d969e8a714016d9b2abaac38c82cfa6e90e49b7caa1b63f0ddf",
+  "https://github.com/josephburnett/jd/releases/download/v2.5.1/jd-amd64-linux": "9e249675f3ee9e2f04dc8ca3d82418ad8d0f2af3994139c6f482b6c9365fbb04",
 }

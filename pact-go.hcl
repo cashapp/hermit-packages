@@ -5,7 +5,7 @@ source = "https://github.com/pact-foundation/pact-go/releases/download/v${versio
 test = "pact-go version"
 
 version "2.0.8" "2.1.0" "2.2.0" "2.3.0" "2.4.1" "2.4.2" "2.4.3" "2.5.0" "2.5.1" "2.6.0"
-        "2.7.0" "2.7.1" "2.8.0" "2.9.0" "2.9.1" {
+        "2.7.0" "2.7.1" "2.8.0" "2.9.0" "2.9.1" "2.9.2" {
   auto-version {
     github-release = "pact-foundation/pact-go"
   }
@@ -72,4 +72,8 @@ sha256sums = {
   "https://github.com/pact-foundation/pact-go/releases/download/v2.9.1/pact-go_2.9.1_linux_arm64.tar.gz": "36953c6ed12a117970f55c7a9c144f8a8f099b2a147411319e9c17b0a1eca20f",
   "https://github.com/pact-foundation/pact-go/releases/download/v2.9.1/pact-go_2.9.1_linux_amd64.tar.gz": "c86ef1f7515143ef406c596d525ddbc73bfc8c3b7f05ba05c8bd659a526758b7",
   "https://github.com/pact-foundation/pact-go/releases/download/v2.9.1/pact-go_2.9.1_darwin_arm64.tar.gz": "f8227043a7364d4ed63181c1e46006c1078b54a7eab31bf92ab6ceb106fb287f",
+  "https://github.com/pact-foundation/pact-go/releases/download/v2.9.2/pact-go_2.9.2_linux_amd64.tar.gz": "fa98e101c1f253cecc73527f3228c5fa78573fa77164dd4e0e4748de5cc37e9e",
+  "https://github.com/pact-foundation/pact-go/releases/download/v2.9.2/pact-go_2.9.2_darwin_amd64.tar.gz": "c43284a9bf6631ee7b23b63c349981511fc2c55d3dff1e8744f9fac80876ca06",
+  "https://github.com/pact-foundation/pact-go/releases/download/v2.9.2/pact-go_2.9.2_darwin_arm64.tar.gz": "f9b1eacba800eb934e57f0b713ab938ec64074184b43028143a48ef8cc87bcc2",
+  "https://github.com/pact-foundation/pact-go/releases/download/v2.9.2/pact-go_2.9.2_linux_arm64.tar.gz": "0d77f174a3e6d8e811f86244d7a85aa537b7c46133d07b863275725ad29c0af6",
 }

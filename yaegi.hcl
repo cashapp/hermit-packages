@@ -5,11 +5,7 @@ source = "https://github.com/traefik/yaegi/releases/download/v${version}/yaegi_v
 sha256-source = "https://github.com/traefik/yaegi/releases/download/v${version}/yaegi_${version}_checksums.txt"
 
 version "0.11.2" "0.11.3" "0.12.0" "0.13.0" "0.14.0" "0.14.1" "0.14.2" "0.14.3"
-        "0.15.0" "0.15.1" "0.16.0" "0.16.1" "0.16.3" {
-  auto-version {
-    github-release = "traefik/yaegi"
-  }
-}
+        "0.15.0" "0.15.1" "0.16.0" "0.16.1" "0.16.3" {}
 
 sha256sums = {
   "https://github.com/traefik/yaegi/releases/download/v0.11.2/yaegi_v0.11.2_linux_amd64.tar.gz": "310d686640fbdecc6d4202fa2034b2e6e56c2553d5828d5b189f1be29459cbcb",

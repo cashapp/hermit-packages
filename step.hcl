@@ -13,7 +13,7 @@ on "unpack" {
 version "0.18.2" "0.19.0" "0.20.0" "0.21.0" "0.22.0" "0.23.0" "0.23.1" "0.23.2"
         "0.23.3" "0.23.4" "0.24.1" "0.24.3" "0.24.4" "0.25.0" "0.25.1" "0.25.2" "0.26.0"
         "0.26.1" "0.26.2" "0.27.1" "0.27.2" "0.27.4" "0.27.5" "0.28.0" "0.28.2" "0.28.3"
-        "0.28.5" "0.28.6" "0.28.7" "0.29.0" "0.30.1" "0.30.2" "0.30.6" "0.31.0" {
+        "0.28.5" "0.28.6" "0.28.7" "0.29.0" "0.30.1" "0.30.2" "0.30.6" "0.31.0" "0.31.1" {
   auto-version {
     github-release = "smallstep/cli"
   }
@@ -156,4 +156,8 @@ sha256sums = {
   "https://dl.step.sm/gh-release/cli/gh-release-header/v0.31.0/step_darwin_0.31.0_amd64.tar.gz": "4b928a936e9d2ff3bfa6f7638003a9e46c702a27cf515169c6e5996ade8cd23e",
   "https://dl.step.sm/gh-release/cli/gh-release-header/v0.31.0/step_linux_0.31.0_arm64.tar.gz": "9937964c7d47de47a511cd775bd07101b8ee9854db210abd402c69093f0a6fd4",
   "https://dl.step.sm/gh-release/cli/gh-release-header/v0.31.0/step_linux_0.31.0_amd64.tar.gz": "a7e13726efa8782f3d5459174dacf602ab3514b9431f2d42a6a75950b7685e5f",
+  "https://dl.step.sm/gh-release/cli/gh-release-header/v0.31.1/step_linux_0.31.1_amd64.tar.gz": "8144fbbfb63ed28516ede7d13c09c6d3f108b78cf127f6c0394a4d72ae545cb0",
+  "https://dl.step.sm/gh-release/cli/gh-release-header/v0.31.1/step_darwin_0.31.1_amd64.tar.gz": "7ad6d76992ff2f0c71ea74ea3e95242a5906d436521ce0360034345930529830",
+  "https://dl.step.sm/gh-release/cli/gh-release-header/v0.31.1/step_linux_0.31.1_arm64.tar.gz": "8472edb64146a65b1806efb30067e8cfc064c511e60d8c63a41d402f5d88caae",
+  "https://dl.step.sm/gh-release/cli/gh-release-header/v0.31.1/step_darwin_0.31.1_arm64.tar.gz": "143f182df2c9ee0912ea67c34fdd1bd003e13492abb7657e0395aafb9a41144f",
 }

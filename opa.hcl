@@ -35,7 +35,7 @@ version "0.38.1" "0.43.0" "0.44.0" "0.45.0" "0.46.1" "0.47.0" "0.47.3" "0.47.4"
         "1.12.2" "1.12.3" "1.13.1" "1.13.2" "1.14.0" "1.14.1" "1.15.0" "1.15.1" "1.15.2"
         "1.16.0" "1.16.1" "1.16.2" "1.17.0" "1.17.1" "1.18.0" "1.18.1" "1.18.2" "1.19.0"
         "1.19.1" "1.20.0" "1.20.1" "1.20.2" "1.21.0" "1.21.1" "1.21.2" "1.21.3" "1.21.4"
-        "1.22.0" "1.22.2" "1.22.3" "1.22.4" "1.23.0" "1.23.2" {
+        "1.22.0" "1.22.2" "1.22.3" "1.22.4" "1.23.0" "1.23.2" "1.23.3" {
   source = "https://github.com/open-policy-agent/opa/releases/download/v${version}/opa_${os}_${arch}${suffix}"
 
   on "unpack" {
@@ -424,4 +424,8 @@ sha256sums = {
   "https://github.com/open-policy-agent/opa/releases/download/v1.23.2/opa_darwin_arm64_static": "be2c309fcc165ff6a8b265ff04b5e96be8b7898c9e3f655542d3a40999479088",
   "https://github.com/open-policy-agent/opa/releases/download/v1.23.2/opa_linux_amd64_static": "287fd4055e516c612d6beaf04d29413cdea2c3bcbac57d8e0b385f83ec025c5b",
   "https://github.com/open-policy-agent/opa/releases/download/v1.23.2/opa_linux_arm64_static": "180f52928b6463ea98c00888bcc2b099cfe2a0bbe1ba167d30c3fe9a1ea050cb",
+  "https://github.com/open-policy-agent/opa/releases/download/v1.23.3/opa_darwin_amd64": "dd9596c39197c7aed6d828c96e44dab7014897f0dc50de1cb2f9c62a7fb8198d",
+  "https://github.com/open-policy-agent/opa/releases/download/v1.23.3/opa_linux_amd64_static": "eb9f15fa31dcef64b0becae753dbd3e27ec6fe7641748614d4ea7903af50bd1c",
+  "https://github.com/open-policy-agent/opa/releases/download/v1.23.3/opa_linux_arm64_static": "74ebcc877967025eefbf609436ae620470ddb6a504547d577b717c5610fc85c5",
+  "https://github.com/open-policy-agent/opa/releases/download/v1.23.3/opa_darwin_arm64_static": "25bb390076004088c21f5f8ecf99ff75f3d7510a208217301d8d009bc7d384f1",
 }
