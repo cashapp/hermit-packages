@@ -19,7 +19,8 @@ version "0.2.6" "0.2.7" "0.2.8" "0.2.9" "0.2.10" "0.2.11" "0.2.12" "0.2.13" "0.2
         "0.18.14" "0.18.15" "0.18.16" "0.18.17" "0.18.18" "0.18.19" "0.19.0" "0.19.1" "0.19.2"
         "0.19.3" "0.19.4" "0.19.5" "0.19.6" "0.19.7" "0.19.8" "0.19.9" "0.19.10" "0.19.11"
         "0.20.0" "0.20.1" "0.20.3" "0.20.5" "0.20.6" "0.20.7" "0.20.8" "0.21.0" "0.21.3"
-        "0.21.4" "0.21.5" "0.21.6" "0.21.7" "0.21.8" "0.21.9" "0.21.10" "0.21.11" "0.21.12" {
+        "0.21.4" "0.21.5" "0.21.6" "0.21.7" "0.21.8" "0.21.9" "0.21.10" "0.21.11" "0.21.12"
+        "1.0.0" {
   auto-version {
     github-release = "dagger/dagger"
   }
@@ -662,4 +663,8 @@ sha256sums = {
   "https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_linux_amd64.tar.gz": "1c8a2949b461c488506e5e668d6e3a0ff3b90ad588fb151f9a8fe77845bc9d7f",
   "https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_linux_arm64.tar.gz": "922a6644d91f1e0db6d86bd3ffd6d4ffe9624c1b776d780198dbd5f4fcb2cf9f",
   "https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_darwin_amd64.tar.gz": "bfe036218d3ce8d19b3d46e2c8124e3dd6fc7a7b6c7c1c991c2e249f5bbdee16",
+  "https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_amd64.tar.gz": "c904337c5b2bb118dfbb56531a36e927bc32310211a13550c2c23bcb2de7db9d",
+  "https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_arm64.tar.gz": "3bd21392876d756babee16db158187a142f774a9c30f74a6cd04f4c5994053b0",
+  "https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_darwin_amd64.tar.gz": "8dfffd28c0baabf663710bac76be50af1cc2a488a7ed002d01879b3ea3066643",
+  "https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_darwin_arm64.tar.gz": "6dde9653f8d1427c4a96bdaf9c50df3a1bf09e0058dfa0dc11bcb1cde6314d76",
 }

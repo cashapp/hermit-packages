@@ -36,7 +36,7 @@ platform "windows" {
   }
 }
 
-version "0.7.9" "0.8.1" "0.9.0" "0.9.1" "0.10.0" {
+version "0.7.9" "0.8.1" "0.9.0" "0.9.1" "0.10.0" "0.11.0" {
   auto-version {
     github-release = "DonIsaac/zlint"
   }
@@ -63,4 +63,8 @@ sha256sums = {
   "https://github.com/DonIsaac/zlint/releases/download/v0.10.0/zlint-linux-x86_64": "0b331646d5e40bec3cfcb0694c5da0b13b9de8b10af12937a777ab3144b70b65",
   "https://github.com/DonIsaac/zlint/releases/download/v0.10.0/zlint-linux-aarch64": "ec5e31eacc889540dbfa0a32f0e694199d06c16f640b832bf2a3bd8ecc07c3e3",
   "https://github.com/DonIsaac/zlint/releases/download/v0.10.0/zlint-macos-x86_64": "59f6ad25c625dabdfb4bed6cb640e400c4235fdd5475608966060e548c208b3b",
+  "https://github.com/DonIsaac/zlint/releases/download/v0.11.0/zlint-macos-x86_64": "d250e007f0b278f6dc4fa61a8e1145b4f311fac91a03bbeb044761b4fed6ccb4",
+  "https://github.com/DonIsaac/zlint/releases/download/v0.11.0/zlint-macos-aarch64": "9b1d845b48594f2983598b089048d1cfa09161cd0530edcd46187c4fa051ed8f",
+  "https://github.com/DonIsaac/zlint/releases/download/v0.11.0/zlint-linux-x86_64": "50f5c93f4a1e38a38a4d0aa5f86b79cbf092202bd52c5c570d775aa81b66280f",
+  "https://github.com/DonIsaac/zlint/releases/download/v0.11.0/zlint-linux-aarch64": "b82d8c296f04aef4b25e5df00f855f5a2449dd1e2c264f7ccce265dc7c5ae7cb",
 }

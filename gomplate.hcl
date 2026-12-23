@@ -26,7 +26,7 @@ darwin {
 
 version "3.10.0" "3.11.0" "3.11.1" "3.11.2" "3.11.3" "3.11.4" "3.11.5" "3.11.6"
         "3.11.7" "3.11.8" "4.0.0" "4.0.1" "4.1.0" "4.2.0" "4.3.0" "4.3.1" "4.3.2" "4.3.3"
-        "5.0.0" "5.1.0" "5.2.0" "5.3.0" "5.3.1" "5.3.2" {
+        "5.0.0" "5.1.0" "5.2.0" "5.3.0" "5.3.1" "5.3.2" "5.3.3" {
   auto-version {
     github-release = "hairyhenderson/gomplate"
   }
@@ -129,4 +129,8 @@ sha256sums = {
   "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_darwin-arm64": "d3c2f70843714507ffbb057ebfe5deb87abf4002b2d081814ae0996e810baa1a",
   "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-arm64": "2bf1665283ae4bed549fbe39e97bd57cfeac50b4baf028d0b345f50a99632f78",
   "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_darwin-amd64": "b6bb11826fe5df9b134a0749814c81efa40f622963e069bd90f2465f076c6b8b",
+  "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-amd64": "8e79f0edc79d4fed2f8cd8f2d7510077a7a68e23068f00696a5b04efd4e76250",
+  "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-arm64": "28bad5260e83e507bb8d8808cf3dca933506d15c2851720d5ce514453cee2b7d",
+  "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-amd64": "a4529577fa3d4de396a6ab35090105f5549da7d4a9ce2b1f737d4b672d023827",
+  "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-arm64": "e9bbb64efaf109a74d1a024c2030578f6eecec5c4185492a244f29223baf4741",
 }

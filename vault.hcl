@@ -9,7 +9,7 @@ version "1.15.1" "1.15.2" "1.15.3" "1.15.4" "1.15.5" "1.15.6" "1.16.0" "1.16.1"
         "1.18.0" "1.18.1" "1.18.2" "1.18.3" "1.18.4" "1.18.5" "1.19.0" "1.19.1" "1.19.2"
         "1.19.3" "1.19.4" "1.19.5" "1.20.0" "1.20.1" "1.20.2" "1.20.3" "1.20.4" "1.21.0"
         "1.21.1" "1.21.2" "1.21.3" "1.21.4" "2.0.0" "2.0.2" "2.0.3" "2.0.4" "2.1.0" "2.1.1"
-        "2.1.2" "2.2.0" "2.2.1" "2.2.2" {
+        "2.1.2" "2.2.0" "2.2.1" "2.2.2" "2.2.3" {
   auto-version {
     github-release = "hashicorp/vault"
   }
@@ -212,4 +212,8 @@ sha256sums = {
   "https://releases.hashicorp.com/vault/2.2.2/vault_2.2.2_linux_arm64.zip": "78634c8672601ad1ca9b27f24e76c54224d12521c59ece957ab8d23976ddca12",
   "https://releases.hashicorp.com/vault/2.2.2/vault_2.2.2_darwin_arm64.zip": "75843ff0559dfa4d69bfde073f98caaa22674c27fd80446d092ad2069d7f25f8",
   "https://releases.hashicorp.com/vault/2.2.2/vault_2.2.2_linux_amd64.zip": "5700edf139113609962fe371af7d2a53de8ecb720d545dc39b43de204515d3c4",
+  "https://releases.hashicorp.com/vault/2.2.3/vault_2.2.3_linux_amd64.zip": "20510e55f84c231b78d216539fa0fc8e0116ce1e67ddd6b0f6d57eb730fc3216",
+  "https://releases.hashicorp.com/vault/2.2.3/vault_2.2.3_darwin_amd64.zip": "6325de220c11acb339bf45d314e03b40cd4aaf3dd9a7cbe1892e6fc439ec85da",
+  "https://releases.hashicorp.com/vault/2.2.3/vault_2.2.3_darwin_arm64.zip": "445baece1ce189f415bddfd266b69698163ed8aa7168a530d6d20bf4ebf8fffe",
+  "https://releases.hashicorp.com/vault/2.2.3/vault_2.2.3_linux_arm64.zip": "1bb6a68dfd5fb237048c5214efd47456b91ab77783cadcf6e7f71495b5ed5eef",
 }

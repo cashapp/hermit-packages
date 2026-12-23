@@ -20,7 +20,7 @@ version "2.24.2" "2.23.4" "2.24.3" "2.25.1" "2.25.2" "2.25.3" "2.26.1" "2.26.2"
         "2.32.5" "2.33.6" "2.33.7" "2.33.8" "2.33.9" "2.33.10" "2.33.11" "2.34.5" "2.34.6"
         "2.34.7" "2.35.3" "2.35.4" "2.35.6" "2.36.4" "2.36.5" "2.36.6" "2.36.7" "2.37.4"
         "2.37.5" "2.37.6" "2.37.7" "2.37.8" "2.37.9" "2.38.6" "2.38.7" "2.38.8" "2.38.10"
-        "2.38.11" "2.39.5" "2.39.6" "2.39.7" {
+        "2.38.11" "2.39.5" "2.39.6" "2.39.7" "2.39.8" {
   auto-version {
     github-release = "coder/coder"
   }
@@ -291,4 +291,8 @@ sha256sums = {
   "https://github.com/coder/coder/releases/download/v2.39.7/coder_2.39.7_linux_arm64.tar.gz": "9ec68a8c096b815f729ae5b3f4cce19f69f3e3834cb40edf2c45622558e57616",
   "https://github.com/coder/coder/releases/download/v2.39.7/coder_2.39.7_darwin_amd64.zip": "4da25eaf3c297f53e6e0583d96b11f2fbc897df33b4e26d6c948dd04ba171c80",
   "https://github.com/coder/coder/releases/download/v2.39.7/coder_2.39.7_linux_amd64.tar.gz": "f1fe57b42d3421bad54fc4be95fa6ec79ed8f197b6bb6d1fce9378b9adf457b0",
+  "https://github.com/coder/coder/releases/download/v2.39.8/coder_2.39.8_darwin_arm64.zip": "0d1817eb0babf789c55534b5e6308a18ef3d6af4833acbcbd537a4b36233f012",
+  "https://github.com/coder/coder/releases/download/v2.39.8/coder_2.39.8_linux_amd64.tar.gz": "7f09e114182aac3238000d1dc213d74ed868dafc9cefb911ccb7095e5d1a229c",
+  "https://github.com/coder/coder/releases/download/v2.39.8/coder_2.39.8_darwin_amd64.zip": "54509172d377702377c8343735dd5e72283d4dbb9e5e7a536e75e7089d2cd8f6",
+  "https://github.com/coder/coder/releases/download/v2.39.8/coder_2.39.8_linux_arm64.tar.gz": "fb72c6ee08ec7e3a7f8c0a3fbc1c2ad2ffd92b025a84ec8daa6564cb1809aa09",
 }

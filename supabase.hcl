@@ -21,7 +21,7 @@ version "1.62.3" "1.62.4" "1.62.5" "1.63.1" "1.63.2" "1.64.2" "1.64.3" "1.64.8"
         "2.98.1" "2.98.2" "2.100.0" "2.100.1" "2.101.0" "2.102.0" "2.104.0" "2.105.0"
         "2.106.0" "2.107.0" "2.108.0" "2.109.0" "2.109.1" "2.110.0" "2.111.0" "2.112.0"
         "2.113.0" "2.114.0" "2.115.0" "2.116.0" "2.117.0" "2.118.0" "2.119.0" "2.120.0"
-        "2.121.0" "2.122.0" "3.0.0" "3.1.0" "3.2.0" "3.4.0" "3.5.0" "3.6.0" "3.7.0" {
+        "2.121.0" "2.122.0" "3.0.0" "3.1.0" "3.2.0" "3.4.0" "3.5.0" "3.6.0" "3.7.0" "3.8.0" {
   auto-version {
     github-release = "supabase/cli"
   }
@@ -672,4 +672,8 @@ sha256sums = {
   "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_darwin_amd64.tar.gz": "63010d0833a76479addfc65ed63ea2aecd9a9c9d37d3f057ad94198dc589ca49",
   "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_linux_amd64.tar.gz": "d2e87eaf79f96dce47c3fbfb116e0e83afdd8d4bc8c5ef83261d4eb074e6b3c1",
   "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_linux_arm64.tar.gz": "98d9d1c94236349feb9b160625249077d759d66ea79ecadcceec77a493b6b5f3",
+  "https://github.com/supabase/cli/releases/download/v3.8.0/supabase_linux_amd64.tar.gz": "2400039a779e802bd6b347e153162b6bc22e9961d160e3fabe14d032a9dffc96",
+  "https://github.com/supabase/cli/releases/download/v3.8.0/supabase_darwin_amd64.tar.gz": "6cb87c24ab871703afc77b49cf99bfbe57d46cc7d4ae975b0d5141157bf35e1c",
+  "https://github.com/supabase/cli/releases/download/v3.8.0/supabase_darwin_arm64.tar.gz": "47258dedf2e2d59ad8ae4ba6854fd841362b8d942c41289a88998aeb431d0d79",
+  "https://github.com/supabase/cli/releases/download/v3.8.0/supabase_linux_arm64.tar.gz": "d2486d8b98861b051b54a68f6e8dfa79248d30eb3cf4902f6e980749324abe90",
 }

@@ -14,7 +14,7 @@ platform "linux" "arm64" {
   source = "https://github.com/biscuit-auth/biscuit-cli/releases/download/${version}/biscuit-${version}-arm-unknown-linux-gnueabihf.tar.gz"
 }
 
-version "0.5.0" "0.6.0" "0.7.0" {
+version "0.5.0" "0.6.0" "0.7.0" "0.7.1" {
   auto-version {
     github-release = "biscuit-auth/biscuit-cli"
   }
@@ -30,4 +30,7 @@ sha256sums = {
   "https://github.com/biscuit-auth/biscuit-cli/releases/download/0.7.0/biscuit-0.7.0-arm-unknown-linux-gnueabihf.tar.gz": "29b8907e14f8a0df91579801b13e87fce70ad041730e8d7e15fc8c648394658f",
   "https://github.com/biscuit-auth/biscuit-cli/releases/download/0.7.0/biscuit-0.7.0-x86_64-unknown-linux-musl.tar.gz": "4e20b22f6f8b97206643cba4c1c582fed3a9e7c9cfedd51cece9ce04ff9bac44",
   "https://github.com/biscuit-auth/biscuit-cli/releases/download/0.7.0/biscuit-0.7.0-x86_64-apple-darwin.tar.gz": "492a58ecf9072272ac754ebebb0786198b543f4455e578d77ea7be2c7a5dca31",
+  "https://github.com/biscuit-auth/biscuit-cli/releases/download/0.7.1/biscuit-0.7.1-x86_64-unknown-linux-musl.tar.gz": "8e95e4c1b462dbbca6704375f420aef14079cbad63a27dcbf6ec60b8b692b578",
+  "https://github.com/biscuit-auth/biscuit-cli/releases/download/0.7.1/biscuit-0.7.1-x86_64-apple-darwin.tar.gz": "d9fd7b06ef4a8c7a4332b427b48d6a07e4676982707f6fe268e594c18c355dbc",
+  "https://github.com/biscuit-auth/biscuit-cli/releases/download/0.7.1/biscuit-0.7.1-arm-unknown-linux-gnueabihf.tar.gz": "3ce6225666946302c19cd23314c9d8b9a2674b708d233d901a753dcde097d32f",
 }

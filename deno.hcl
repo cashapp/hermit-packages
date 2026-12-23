@@ -40,7 +40,7 @@ version "1.18.0" "1.18.1" "1.18.2" "1.19.0" "1.19.1" "1.19.2" "1.19.3" "1.20.1"
         "2.6.7" "2.6.8" "2.6.9" "2.6.10" "2.7.1" "2.7.2" "2.7.3" "2.7.4" "2.7.5" "2.7.6"
         "2.7.7" "2.7.8" "2.7.9" "2.7.10" "2.7.11" "2.7.12" "2.7.13" "2.7.14" "2.8.0" "2.8.1"
         "2.8.2" "2.8.3" "2.9.0" "2.9.1" "2.9.2" "2.9.3" "2.9.4" "2.9.5" "2.9.6" "2.9.7" "2.9.8"
-        "2.9.9" {
+        "2.9.9" "2.9.10" {
   auto-version {
     github-release = "denoland/deno"
   }
@@ -680,4 +680,7 @@ sha256sums = {
   "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip": "96d071a7efe3104f3aab665ea4cfd7be8268a9b0e1ecdb4648b0108da91dd909",
   "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip": "09a92f9c78ae8f6215631156dd5585f038aa81f9e20d185d6f8a7dcfe925e17f",
   "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip": "a9b39ef1fb1839eb3a5c37573f3967ce43be4ea0cc0592cacec7a924b2f9e6cb",
+  "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.zip": "ca251cc3a3e5372d6e3e45fe897f618b85b810996d23397d5c07c2581e7d0b85",
+  "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.zip": "23cf3f22b41bed39eb3b417f75420125241a6813f82d2e13c582b3d7da54f26c",
+  "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-unknown-linux-gnu.zip": "8ce63c0f2940d01c56d01c24669876398f2308ace98791f0648e882e09cb2b63",
 }
