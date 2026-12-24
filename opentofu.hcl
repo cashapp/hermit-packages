@@ -9,7 +9,7 @@ version "1.6.1" "1.6.0" "1.6.2" "1.7.0" "1.7.1" "1.7.2" "1.7.3" "1.8.0" "1.8.1" 
         "1.10.2" "1.10.3" "1.10.4" "1.10.5" "1.10.6" "1.10.7" "1.10.8" "1.11.0" "1.11.1"
         "1.11.2" "1.11.3" "1.11.4" "1.11.5" "1.11.6" "1.11.7" "1.12.0" "1.12.1" "1.12.2"
         "1.12.3" "1.12.4" "1.12.5" "1.12.6" "1.13.1" "1.13.2" "1.13.9" "1.13.10" "1.13.11"
-        "1.13.12" {
+        "1.13.12" "1.13.13" {
   auto-version {
     github-release = "opentofu/opentofu"
   }
@@ -208,4 +208,8 @@ sha256sums = {
   "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip": "8b3aaaedb04ee0744419d9af85b19f86f7c2e9573c1624bb6cadd3d7ed4634db",
   "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip": "b7e63253f186194c3b6f3a394dc6b80ee3eda728d65014997cc38cec9d40f6cc",
   "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip": "2c49affe9dee02d066c03ea3c5f50222e89d3116bde0153029f6ce4d9295d033",
+  "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_arm64.zip": "166c14e6ac6f13425a17f6167a2871f319ce6064c010d80b20138cc9047da235",
+  "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_darwin_arm64.zip": "d39cfabd01ff768439b70e4fe8b69f10ae4dd79f8ef97d4c05f0023a43e93588",
+  "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_darwin_amd64.zip": "29af1ac8edae4e0a2ec9d04a115de371bde4fa03f104d31992547c0507c13e49",
+  "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_amd64.zip": "fd5382d25a14f19fd03c6190407bd1e940492b81cbf72c00a6d0743a0eba7068",
 }

@@ -5,9 +5,10 @@ source = "https://github.com/micro/micro/releases/download/v${version}/micro-v${
 
 version "3.13.0" "3.14.0" "3.15.0" "3.15.1" "3.16.0" "3.18.0" "3.18.2" "3.18.5"
         "3.19.0" "4.0.0-alpha" "4.1.0-alpha" "4.2.0-alpha" "4.3.0" "4.3.1" "4.4.0" "4.5.0"
-        "4.6.0" "5.0.0" "5.1.2" "5.6.1" "5.7.0" "5.8.0" {}
+        "4.6.0" "5.0.0" "5.1.2" "5.6.1" "5.7.0" "5.8.0" {
+}
 
-version "6.18.0" {
+version "6.18.0" "6.19.0" {
   source = "https://github.com/micro/go-micro/releases/download/v${version}/micro_${os}_${arch}.tar.gz"
 
   auto-version {
@@ -108,4 +109,8 @@ sha256sums = {
   "https://github.com/micro/go-micro/releases/download/v6.18.0/micro_darwin_arm64.tar.gz": "c49ee0c8ccd63269cc487a90ddd4668e0d9afe888c11d9f77984311b9c7c14c2",
   "https://github.com/micro/go-micro/releases/download/v6.18.0/micro_linux_amd64.tar.gz": "fe2fbf5c2a64e02ed3644ccafbe7181305e21d522ee7c8ae320ff147f2ece56a",
   "https://github.com/micro/go-micro/releases/download/v6.18.0/micro_linux_arm64.tar.gz": "f6fed624727edb07b09b4e43c0e07e443f406d8f8d6c21f8fef533df1aa66102",
+  "https://github.com/micro/go-micro/releases/download/v6.19.0/micro_linux_amd64.tar.gz": "7b745f67b31dd908bab2738314d533adbacea04db60d5e8512c7e3bdd13e05d8",
+  "https://github.com/micro/go-micro/releases/download/v6.19.0/micro_darwin_amd64.tar.gz": "0b5c63a7c88bcb92669e2fe5410bbb51e9dac6d2f11ef9778146c41375d29456",
+  "https://github.com/micro/go-micro/releases/download/v6.19.0/micro_linux_arm64.tar.gz": "4ec19a76b69623a8c2f6576f330c452c6c6034c83c25f06519a3198b2bcca77c",
+  "https://github.com/micro/go-micro/releases/download/v6.19.0/micro_darwin_arm64.tar.gz": "3d44a84128a23ded7b263112d862723ddc74dc5022d487d304e64cee10812135",
 }

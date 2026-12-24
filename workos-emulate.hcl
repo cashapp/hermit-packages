@@ -34,7 +34,7 @@ platform "windows" {
 
 version "0.5.0" "0.7.0" "0.7.1" "0.8.0" "0.10.0" "0.11.0" "0.12.0" "0.13.0" "0.13.1"
         "0.14.0" "0.15.0" "0.16.0" "0.17.0" "0.17.1" "0.18.0" "0.19.0" "0.19.1" "0.20.0"
-        "0.20.1" "0.21.0" "0.22.0" "0.23.0" "0.24.0" {
+        "0.20.1" "0.21.0" "0.22.0" "0.23.0" "0.24.0" "0.25.0" {
   auto-version {
     github-release = "workos/emulate"
   }
@@ -135,4 +135,8 @@ sha256sums = {
   "https://github.com/workos/emulate/releases/download/v0.24.0/workos-emulate-darwin-x64": "68e6acf84ebc9546f5b0a039189cd601116a15f9b9da58780a1ad64540d0ac73",
   "https://github.com/workos/emulate/releases/download/v0.24.0/workos-emulate-darwin-arm64": "e85786c8382a36725cb23217895b66c9a6d65ae6cb036b3a0da0c01071f901a2",
   "https://github.com/workos/emulate/releases/download/v0.24.0/workos-emulate-linux-arm64": "cb5c020bab5dad546ab06260d506b4dab7c14e015d16a506ad8e79ad969ae9c2",
+  "https://github.com/workos/emulate/releases/download/v0.25.0/workos-emulate-linux-arm64": "018b1ac16570c877c0958ab5026c302e3d356e31e3e6916f63e7849b17cfc729",
+  "https://github.com/workos/emulate/releases/download/v0.25.0/workos-emulate-linux-x64": "7c0c0f68db40120c9eacf5ec0f5b905b822991dfc97bc06022d555b74c4c9d5a",
+  "https://github.com/workos/emulate/releases/download/v0.25.0/workos-emulate-darwin-x64": "513b835f848b5f58a9a008b1e50131aa2f53267379c98bfa80c3b1f7c438bddf",
+  "https://github.com/workos/emulate/releases/download/v0.25.0/workos-emulate-darwin-arm64": "9008a84d9e0bcec68ea30499809432c39d3b3abb5eb2913dab070ea54dff33f5",
 }

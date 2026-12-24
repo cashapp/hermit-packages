@@ -42,7 +42,7 @@ version "3.2.262" "3.2.263" "3.2.265" "3.2.267" "3.2.270" "3.2.280" "3.2.282"
         "3.16.49" "3.16.54" "3.16.56" "3.16.59" "3.16.70" "3.16.71" "3.17.0" "3.17.1" "3.17.5"
         "3.17.6" "3.17.17" "3.17.24" "3.17.25" "3.17.35" "3.17.39" "3.17.45" "3.17.60"
         "3.17.61" "3.17.65" "3.17.74" "3.17.97" "3.17.98" "3.17.111" "3.17.116" "3.17.120"
-        "3.17.129" "3.17.130" "3.17.143" "3.17.145" "3.17.149" {
+        "3.17.129" "3.17.130" "3.17.143" "3.17.145" "3.17.149" "3.17.155" {
   auto-version {
     github-release = "jenkins-x/jx"
   }
@@ -1108,4 +1108,8 @@ sha256sums = {
   "https://github.com/jenkins-x/jx/releases/download/v3.17.149/jx-linux-arm64.tar.gz": "e75a362f5040a39754c3b68e4a371ae6162c2aa22bc0c516bce93dbf7e5c0996",
   "https://github.com/jenkins-x/jx/releases/download/v3.17.149/jx-linux-amd64.tar.gz": "99b4fe6fbc111b48b91f8cf0db7b079ffb67c50fc45ecb1e50f88ab37af6f081",
   "https://github.com/jenkins-x/jx/releases/download/v3.17.149/jx-darwin-arm64.tar.gz": "663580cdb83ffe4085a9030b377f855f1b6e1a259fa8d2d789e03a277e68d25c",
+  "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-linux-arm64.tar.gz": "064c3bfce0eb10c968dae9dbc77cdf870ffe4cf052e39fd99fb8c10f104e25b2",
+  "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-linux-amd64.tar.gz": "d974d716fb1d7101d63c7464fe1ece79de6827ab27d8736eb757155f8fadd6c6",
+  "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-darwin-amd64.tar.gz": "017009537b8b122f30e210149a1fb34f9c4b5b8fa53d7bfc45e1a5ea3ad9e3ac",
+  "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-darwin-arm64.tar.gz": "21977edd0a1225f0809626c6cdc9fd8860074eb3402f9530439edc2363ed24bc",
 }

@@ -16,7 +16,7 @@ version "0.61.3" "0.62.0" "0.61.4" "0.62.1" "0.62.2" "0.61.5" "0.63.0" "0.63.1"
         "1.2.2" "1.2.3" "1.3.0" "1.3.1" "1.3.2" "1.4.0" "1.4.1" "1.5.0" "1.5.1" "1.5.2" "1.6.0"
         "1.6.1" "1.7.0" "1.7.1" "1.7.2" "1.8.0" "1.8.1" "1.8.2" "1.8.3" "1.8.4" "1.9.0" "1.9.1"
         "1.9.2" "1.10.0" "1.10.1" "1.10.2" "1.11.0" "1.11.1" "1.11.2" "1.12.0" "1.12.1"
-        "1.13.0" {
+        "1.13.0" "1.13.1" {
   auto-version {
     github-release = "mesonbuild/meson"
   }
@@ -73,4 +73,5 @@ sha256sums = {
   "https://github.com/mesonbuild/meson/releases/download/1.12.0/meson-1.12.0.tar.gz": "88afe0c20e52030218924ac37d0c81c59b4b5f3ae3752c8c6d7470c7d365886c",
   "https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-1.12.1.tar.gz": "ab0a6ca09f8ef70c564c8241fb5a23957886a0b53fb58412b5e07eaf07dba743",
   "https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz": "9c689a80a73bd51d98868f463f3554a64e4def838a609c2bfd223f048b0c2d02",
+  "https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-1.13.1.tar.gz": "5d9174368bcbd90902a8283311ac28f8d8a4aca7e0a01a8da4d547917add3cf2",
 }

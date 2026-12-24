@@ -79,7 +79,7 @@ version "0.103.0" "0.103.1" "0.104.0" "0.104.1" "0.104.2" "0.104.3" "0.105.0"
         "0.150.0" "0.150.1" "0.151.0" "0.151.1" "0.151.2" "0.152.0" "0.152.1" "0.152.2" {
 }
 
-version "0.172.3" "0.172.4" {
+version "0.172.3" "0.172.4" "0.173.0" {
   platform "darwin" {
     source = "https://github.com/gohugoio/hugo/releases/download/v${version}/hugo_${version}_darwin-universal.pkg"
   }
@@ -589,4 +589,7 @@ sha256sums = {
   "https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_0.172.4_darwin-universal.pkg": "d32965a69a149b006b2ae404092cf992e02f37e00e7aa1b01f889dda4e90cd22",
   "https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_extended_0.172.4_linux-arm64.tar.gz": "71d0878bd8bc87d4e7ea287286cba5d2d12bb54a81f58a630323fe425eb8c0a6",
   "https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_extended_0.172.4_linux-amd64.tar.gz": "e7a5c3373338eea0dad89f13a612ea2885cf60b25d72f33ce772f4a6f9a82a14",
+  "https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_darwin-universal.pkg": "8050f4a6eeb88ce20849ceefcf8888cfc490ea3cbef27531de43aa5d7f054539",
+  "https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_extended_0.173.0_linux-arm64.tar.gz": "c5359c4ede403213267ed8c833ef428c4d91c799be3d42aeea9a0953c27636a5",
+  "https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_extended_0.173.0_linux-amd64.tar.gz": "9fbb26f0856f77526827852818a34afd336b7739cbb48a9780177741dd596f22",
 }

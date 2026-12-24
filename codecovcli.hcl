@@ -40,7 +40,7 @@ platform "windows" "amd64" {
   }
 }
 
-version "10.4.0" "11.0.6" "11.1.0" "11.2.8" "11.3.1" "11.3.2" {
+version "10.4.0" "11.0.6" "11.1.0" "11.2.8" "11.3.1" "11.3.2" "11.4.0" {
   auto-version {
     github-release = "codecov/codecov-cli"
   }
@@ -65,4 +65,7 @@ sha256sums = {
   "https://github.com/codecov/codecov-cli/releases/download/v11.3.2/codecovcli_macos": "c7957a4c7a0f80eee58f53cd8ec7ec6cbdacffdbabb427bdfc2ce2a23f794164",
   "https://github.com/codecov/codecov-cli/releases/download/v11.3.2/codecovcli_linux_arm64": "a4b71cac685742e272e7cfd4a390cafc3736f57ebc3cf7ba2e24010f19c7f23f",
   "https://github.com/codecov/codecov-cli/releases/download/v11.3.2/codecovcli_linux": "8e1bfb71661378530f6ea21e82b414095899e565cbb4cf555c613064be17b973",
+  "https://github.com/codecov/codecov-cli/releases/download/v11.4.0/codecovcli_macos": "33eeb996b643598331e26157c367c243a627e5c51871653fbdb989e9fd6fbfb7",
+  "https://github.com/codecov/codecov-cli/releases/download/v11.4.0/codecovcli_linux_arm64": "3d59a1d8b2a1bcf400990e66d3929d5dac339cf68738391b556342a39dc6e7dd",
+  "https://github.com/codecov/codecov-cli/releases/download/v11.4.0/codecovcli_linux": "d52b21992a19872bc3fb3f2561eb90957a79fe33580e8467b53a48838e5c87e1",
 }
