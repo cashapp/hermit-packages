@@ -39,7 +39,8 @@ version "1.51.0" "1.52.1" "1.53.0" "1.54.0" "1.55.0" "1.56.0" "1.57.0" "1.58.0"
         "1.77.1" "1.77.2" "1.78.0" "1.79.0" "1.80.0" "1.80.1" "1.81.0" "1.82.0" "1.83.0"
         "1.84.0" "1.84.1" "1.85.0" "1.85.1" "1.86.0" "1.87.0" "1.88.0" "1.89.0" "1.90.0"
         "1.91.0" "1.91.1" "1.92.0" "1.93.0" "1.93.1" "1.94.0" "1.94.1" "1.95.0" "1.96.0"
-        "1.96.1" "1.97.0" "1.97.1" "1.98.0" "1.98.1" "1.99.0" "1.99.1" "1.100.0" "1.100.1" {
+        "1.96.1" "1.97.0" "1.97.1" "1.98.0" "1.98.1" "1.99.0" "1.99.1" "1.100.0" "1.100.1"
+        "1.101.0" {
   auto-version {
     github-release = "rust-lang/rust"
   }
@@ -330,4 +331,8 @@ sha256sums = {
   "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-apple-darwin.tar.xz": "d3ef86b9c27587497485824d8d485146c6759041c6f343e81f962213b3ea6752",
   "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-unknown-linux-gnu.tar.xz": "480fe52727ce7372f0b2597c24e462bb3f25d1dc534a05c3e003cf7254e69153",
   "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-apple-darwin.tar.xz": "fcc73fde72f0b89120cf4a163cd0632da8c1b244a962af74c37ae7c330180de4",
+  "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-apple-darwin.tar.xz": "279c17ca6467d205bac29a80c2fdb9d9bb70b72c8228fa81614700deae88c404",
+  "https://static.rust-lang.org/dist/rust-1.101.0-aarch64-unknown-linux-gnu.tar.xz": "e220bb96590b2916669dc431dda267366907fdedfc5a9e6877cf47cb70e93d17",
+  "https://static.rust-lang.org/dist/rust-1.101.0-aarch64-apple-darwin.tar.xz": "c0fdffa51b000e7f7a4bb80d3d230a83cf2da4d7161793093d379fe8c1ec2a9e",
+  "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-unknown-linux-gnu.tar.xz": "1ca5a637c974ee38f38baf6d2bc697d87dc9c221579982d00b44a179f67a8858",
 }

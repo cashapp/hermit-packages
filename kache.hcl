@@ -29,7 +29,7 @@ source = "https://github.com/kunobi-ninja/kache/releases/download/v${version}/ka
 
 version "0.11.0" "0.12.0" "0.13.0" "0.14.0" "0.14.2" "0.16.0" "0.18.0" "0.19.0"
         "0.20.0" "0.22.0" "0.23.0" "0.25.0" "0.26.3" "0.28.0" "0.28.1" "1.0.0" "1.1.1" "1.2.1"
-        "1.2.2" "2.0.0" "2.1.1" "2.2.0" "2.3.0" "2.3.1" "2.4.0" "2.5.0" "2.5.1" {
+        "1.2.2" "2.0.0" "2.1.1" "2.2.0" "2.3.0" "2.3.1" "2.4.0" "2.5.0" "2.5.1" "2.6.0" {
   auto-version {
     github-release = "kunobi-ninja/kache"
   }
@@ -146,4 +146,8 @@ sha256sums = {
   "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-x86_64-unknown-linux-musl.tar.gz": "af8c4f205bde66cf650efd35d9d912f9d631e3a19cbe410850600186cb9d00f1",
   "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-x86_64-apple-darwin.tar.gz": "dcf87ab0ccaeba1402cac9b371c221ee507ec4e0eaab9399c42453a178fb8c8b",
   "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-aarch64-apple-darwin.tar.gz": "012c57eb31c29f6ee29d575bf70a8fd5b27dce86a0c89447a40619b1c517a809",
+  "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-x86_64-unknown-linux-musl.tar.gz": "8777f1ed84f04a5951e1d556599e5ab5fbd25ce7f547e324a9392b7c82db958f",
+  "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-aarch64-unknown-linux-musl.tar.gz": "5e7e27f5fedf0370003ea36f1c18b5493d58f0802830026a6d818fd2748cf7f0",
+  "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-aarch64-apple-darwin.tar.gz": "19aaff0c47a40168ca41e633975be12f4b19e8df1dac288d7c787094f82d1f4f",
+  "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-x86_64-apple-darwin.tar.gz": "77d0ec57093c79df1ae6401455e96a37f896d8bd6dbdeae361d75d04553f9eb2",
 }

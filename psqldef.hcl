@@ -26,7 +26,7 @@ version "0.15.22" "0.15.23" "0.15.24" "0.15.25" "0.15.26" "0.15.27" "0.16.0" "0.
         "3.9.7" "3.9.8" "3.10.0" "3.10.1" "3.11.0" "3.11.1" "3.11.2" "3.11.3" "3.11.4"
         "3.11.6" "3.11.9" "3.11.11" "3.11.12" "3.11.13" "3.11.14" "3.11.15" "3.11.16"
         "3.11.17" "3.11.18" "3.11.19" "3.11.20" "3.11.21" "3.11.22" "3.11.23" "3.11.24"
-        "3.11.25" "3.11.26" "3.11.27" "3.11.28" "3.11.29" "3.11.30" "3.11.31" {
+        "3.11.25" "3.11.26" "3.11.27" "3.11.28" "3.11.29" "3.11.30" "3.11.31" "3.12.0" {
   auto-version {
     github-release = "sqldef/sqldef"
   }
@@ -661,4 +661,8 @@ sha256sums = {
   "https://github.com/sqldef/sqldef/releases/download/v3.11.31/psqldef_linux_arm64.tar.gz": "e543286fe88ba8a195673394a89d1a7541c2b658cc77a5ddea2830c5f46082ba",
   "https://github.com/sqldef/sqldef/releases/download/v3.11.31/psqldef_linux_amd64.tar.gz": "a07782adec908cfebf2f70bb8651d95d9a8adb526faf69192c7edfedfedb0b05",
   "https://github.com/sqldef/sqldef/releases/download/v3.11.31/psqldef_darwin_arm64.zip": "dd1d27c58c6708efb6b8bcf00f5a693ddd3d06ab977d38ac95c5461acb2efef6",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/psqldef_darwin_amd64.zip": "123fa26e761ee35909f11f551c0aea0f360eed694d7001a8482c465479ed491b",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/psqldef_linux_amd64.tar.gz": "2c254a707e1089c90d86d843f4339865159a5097578848fe11af659b1ba9ba4a",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/psqldef_linux_arm64.tar.gz": "73a5a32d70eb43bc95fa586f3c1491f94bcd4021d12c295e0adacb614ee17780",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/psqldef_darwin_arm64.zip": "7a2ddbd35a06e133ea33cb0fdafeea683e5e1c7cd5c345406181d9cee30507b3",
 }

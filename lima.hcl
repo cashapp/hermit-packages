@@ -16,7 +16,7 @@ version "0.6.4" "0.7.1" "0.7.2" "0.7.3" "0.7.4" "0.8.0" "0.8.1" "0.8.2" "0.8.3" 
         "0.19.0" "0.19.1" "0.20.0" "0.20.1" "0.20.2" "0.21.0" "0.22.0" "0.23.1" "0.23.2"
         "1.0.0" "1.0.1" "1.0.2" "1.0.3" "1.0.4" "1.0.5" "1.0.6" "1.0.7" "1.1.0" "1.1.1" "1.2.0"
         "1.2.1" "2.0.1" "2.0.2" "2.0.3" "2.1.0" "2.1.1" "2.1.2" "2.1.3" "2.1.4" "2.2.0" "2.2.1"
-        "2.3.0" "2.3.1" {
+        "2.3.0" "2.3.1" "2.3.2" {
   auto-version {
     github-release = "lima-vm/lima"
   }
@@ -206,4 +206,7 @@ sha256sums = {
   "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-darwin-x86_64.tar.gz": "56a2c9f6a78267d333ebd48da3e254898dc5dce81eb16757e8908404de909baf",
   "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-darwin-arm64.tar.gz": "79d2b6c357cfd1c4a93ead440d7f545c5b5e159d1c2090c4a2b418cfa4198bc1",
   "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-linux-x86_64.tar.gz": "7689effbf7725295236084c620d8f6c53e3a5a8d262f14c92fd2e19459e51f13",
+  "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-linux-x86_64.tar.gz": "3abeb717581deae347d8ef0ae3e27483ece12b21416000774f6865008dafe399",
+  "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-darwin-arm64.tar.gz": "40fcf4757d218735382c25ac69b82eb6cff87e85f55eb476352372080d92cf51",
+  "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-darwin-x86_64.tar.gz": "ee8fdd7001c04ae27056b212cef451a5453fa9533858a2d74773dc8a179f9f6f",
 }

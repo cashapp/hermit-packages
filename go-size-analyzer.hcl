@@ -6,9 +6,10 @@ version "1.0.4" "1.0.6" "1.0.8" "1.0.9" "1.0.10" "1.0.11" "1.0.13" "1.1.0" "1.2.
         "1.2.2" "1.2.3" "1.3.1" "1.3.2" "1.3.3" "1.3.4" "1.3.5" "1.3.8" "1.3.9" "1.3.10"
         "1.3.11" "1.3.12" "1.3.13" "1.3.14" "1.4.0" "1.4.1" "1.4.2" "1.4.3" "1.5.0" "1.5.1"
         "1.5.3" "1.5.4" "1.6.0" "1.6.1" "1.6.2" "1.6.3" "1.7.0" "1.7.1" "1.7.2" "1.7.3" "1.7.4"
-        "1.7.5" "1.7.6" "1.7.7" "1.7.8" "1.7.9" "1.8.0" "1.8.1" "1.9.0" "1.9.1" {}
+        "1.7.5" "1.7.6" "1.7.7" "1.7.8" "1.7.9" "1.8.0" "1.8.1" "1.9.0" "1.9.1" {
+}
 
-version "1.15.0" {
+version "1.15.0" "1.16.0" {
   source = "https://github.com/Zxilly/go-size-analyzer/releases/download/v${version}/go-size-analyzer_${version}_${os}_${arch}.tar.gz"
 
   auto-version {
@@ -217,4 +218,8 @@ sha256sums = {
   "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.15.0/go-size-analyzer_1.15.0_darwin_arm64.tar.gz": "9dcdd3228a8a73a05d8e763996ebcb321f077016a83bc532f2f8b4c325a7cae5",
   "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.15.0/go-size-analyzer_1.15.0_linux_amd64.tar.gz": "951dbf1cb21abb0229969d3e855b07cba05d5309d80b13babb57120fc5cf7f1f",
   "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.15.0/go-size-analyzer_1.15.0_linux_arm64.tar.gz": "2b5f39cb7abee3d5824eb3e479ebf994c67b8dfa1b7c4479fcc2cb47370c17b4",
+  "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.16.0/go-size-analyzer_1.16.0_linux_amd64.tar.gz": "c8f2ba28a24c121aa226804db4457ca2ec22c7694a4445034001cf8bdc8a3d7f",
+  "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.16.0/go-size-analyzer_1.16.0_darwin_amd64.tar.gz": "91d5c18e02b6a6100f5f8784d34e0514da32dc8871a2c6bd80c010df5dcf0747",
+  "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.16.0/go-size-analyzer_1.16.0_darwin_arm64.tar.gz": "a2f01890ad5d8cc7076b65694ef1b44bd7b5ccd4e7dc5d4f4effff21ad56b2a5",
+  "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.16.0/go-size-analyzer_1.16.0_linux_arm64.tar.gz": "14f4aa8a528a1d340050bb0377f88a9d798dda1e0b5320c797d66a2d04f7dc84",
 }
