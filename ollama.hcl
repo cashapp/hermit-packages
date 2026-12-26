@@ -18,7 +18,7 @@ version "0.6.0" "0.6.1" "0.6.2" "0.6.3" "0.6.4" "0.6.5" "0.6.6" "0.6.7" "0.6.8" 
   }
 }
 
-version "0.40.23" "0.40.25" {
+version "0.40.23" "0.40.25" "0.40.26" {
   auto-version {
     github-release = "ollama/ollama"
   }
@@ -289,4 +289,7 @@ sha256sums = {
   "https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-linux-amd64.tar.zst": "48dae470e2cf4a5d42d36dcf8a9364facef4bd277bf2a7a5e7518a9991d4ef99",
   "https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-darwin.tgz": "156f23311c9c6fe4c103f9f8dcbb9333856993d670991ab77205cfe23eadd988",
   "https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-linux-arm64.tar.zst": "cdc2e8b70f6550fc42979eafc2dc1b8d1d2ed9343f430660696bb0a81027c373",
+  "https://github.com/ollama/ollama/releases/download/v0.40.26/ollama-darwin.tgz": "9398294c675959cbe0e01aa87682dc01efd36a38d307eaa7ce1ba4bae040ab3c",
+  "https://github.com/ollama/ollama/releases/download/v0.40.26/ollama-linux-arm64.tar.zst": "9be76f2e6c315b9d60b4a4bdcf6620e91bb742ab238f0daffb71a4c8e110aaaa",
+  "https://github.com/ollama/ollama/releases/download/v0.40.26/ollama-linux-amd64.tar.zst": "af4d3fd9162092b20626fcf1c28903d45fffe4b32a58a10343121467122a802d",
 }

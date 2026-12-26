@@ -4,7 +4,7 @@ test = "usql --version"
 source = "https://github.com/xo/usql/releases/download/v${version}/usql-${version}-${os}-${arch}.tar.bz2"
 
 version "0.19.26" "0.20.0" "0.20.4" "0.20.6" "0.20.8" "0.21.1" "0.21.3" "0.21.4"
-        "0.21.5" "0.21.6" {
+        "0.21.5" "0.21.6" "0.22.1" {
   auto-version {
     github-release = "xo/usql"
   }
@@ -51,4 +51,8 @@ sha256sums = {
   "https://github.com/xo/usql/releases/download/v0.21.6/usql-0.21.6-linux-amd64.tar.bz2": "b3046140f8f2add0e2afaaa595b824d445e933d400a00d50a1c038760d4ce13c",
   "https://github.com/xo/usql/releases/download/v0.21.6/usql-0.21.6-darwin-amd64.tar.bz2": "ece7442e062d25e54fa8f32b9de959a5444830b4d613ced89ac08fb2b17d79c8",
   "https://github.com/xo/usql/releases/download/v0.21.6/usql-0.21.6-linux-arm64.tar.bz2": "52bb8a1b9d1643ccdb79348d63626b75694d9fd3667b3f62f97f43cf51be0bab",
+  "https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-linux-amd64.tar.bz2": "78c3a9601ffbc03527c50e6efd99b19572562e095e2493e93029650ccc23bf43",
+  "https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-darwin-amd64.tar.bz2": "dbfddca98b2a4e6f04cacb36a8457be6ddd4ce1a0caac33cfff5d5e47b3c7d0d",
+  "https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-darwin-arm64.tar.bz2": "c7bc0e7606af6e54fe1766ef348400ea981f598ca737c0fadb3d7221271a82a4",
+  "https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-linux-arm64.tar.bz2": "0ab474cd4872ac8864d412bc6476dbc20dc3927a194aeaf093858ca990334feb",
 }
