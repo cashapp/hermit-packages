@@ -16,7 +16,7 @@ platform "linux" "arm64" {
 }
 
 version "0.11.0" "0.11.2" "0.11.3" "0.12.0" "0.13.0" "0.14.0" "0.15.0" "0.15.1"
-        "0.16.0" "0.17.0" "0.18.0" "0.19.0" "0.20.0" "0.21.0" {
+        "0.16.0" "0.17.0" "0.18.0" "0.19.0" "0.20.0" "0.21.0" "0.22.0" {
   auto-version {
     github-release = "block/spirit"
   }
@@ -65,4 +65,7 @@ sha256sums = {
   "https://github.com/block/spirit/releases/download/v0.21.0/spirit_0.21.0_linux_amd64.tar.gz": "3089966d9b7b74745a973b6aa213094b570246e50d24cf650560e8cdc478daff",
   "https://github.com/block/spirit/releases/download/v0.21.0/spirit_0.21.0_darwin_arm64.tar.gz": "59c6abce82cedefd60b6c20962b7a0968e1c2b659cc446caa2949ee72efac099",
   "https://github.com/block/spirit/releases/download/v0.21.0/spirit_0.21.0_linux_arm64.tar.gz": "87826dd57882d9a4faecc6189868141c6e50a35430d406f601f67b639fecdb7b",
+  "https://github.com/block/spirit/releases/download/v0.22.0/spirit_0.22.0_linux_amd64.tar.gz": "ffd1c4a4e3105180ceca86518c35fd211538d6042743283de4db6fc4152eb437",
+  "https://github.com/block/spirit/releases/download/v0.22.0/spirit_0.22.0_darwin_arm64.tar.gz": "f3935cb1f8e93135411c9b4974fe59aafe6bb7abd5a4fdfec3dc9e56e1d7dc35",
+  "https://github.com/block/spirit/releases/download/v0.22.0/spirit_0.22.0_linux_arm64.tar.gz": "f8358623efc15e506a06584341aa97942ea5c3eea303f7f1fae0dc1d4e05fd43",
 }

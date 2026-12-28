@@ -29,7 +29,8 @@ on "unpack" {
   }
 }
 
-version "4.0.5" "4.1.0" "4.1.1" "4.1.2" "4.1.4" "4.2.0" "4.3.0" "4.3.1" "4.3.2" "4.4.0" {
+version "4.0.5" "4.1.0" "4.1.1" "4.1.2" "4.1.4" "4.2.0" "4.3.0" "4.3.1" "4.3.2" "4.4.0"
+        "4.4.1" {
   auto-version {
     github-release = "leoafarias/fvm"
   }
@@ -76,4 +77,8 @@ sha256sums = {
   "https://github.com/leoafarias/fvm/releases/download/4.4.0/fvm-4.4.0-linux-arm64.tar.gz": "adf8648a6172a22d4b393902dc7cefe78e0c12c41f6d2878131858851f7ffb1e",
   "https://github.com/leoafarias/fvm/releases/download/4.4.0/fvm-4.4.0-macos-arm64.tar.gz": "60da6ec968c0743720ccaca8bddd702285bebd645d19756f7b48b4dd9cfe3a9a",
   "https://github.com/leoafarias/fvm/releases/download/4.4.0/fvm-4.4.0-macos-x64.tar.gz": "ae8086d58f7645fa5463a2d407ea6cc5fd91bc3e81b695196426b49a7eebfb50",
+  "https://github.com/leoafarias/fvm/releases/download/4.4.1/fvm-4.4.1-macos-arm64.tar.gz": "f32ed0970962be9ef45e0da06ccc5b8fdd3c291e9846d10406ae23243a221726",
+  "https://github.com/leoafarias/fvm/releases/download/4.4.1/fvm-4.4.1-macos-x64.tar.gz": "4105a4d9ed84176bbbd5dba77eb7d9aaf336b3bff77e52990634aa26ab4d33d4",
+  "https://github.com/leoafarias/fvm/releases/download/4.4.1/fvm-4.4.1-linux-x64.tar.gz": "a68a058d859378fbf94a0a84032f170ce67f87f35937eaf860f9a463f1f38a2e",
+  "https://github.com/leoafarias/fvm/releases/download/4.4.1/fvm-4.4.1-linux-arm64.tar.gz": "8d63d970a8f5aef1d8df0b94b34cfafccf93fc40e288eef417bdc4178fb6354b",
 }
