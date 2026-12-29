@@ -30,7 +30,7 @@ platform "darwin" "arm64" {
 }
 
 version "7.1.3-3" "7.1.3-6" "7.1.4-1" "7.1.4-2" "7.1.4-3" "8.1.2-4" "8.1.2-5"
-        "8.1.3-1" "8.1.3-2" {
+        "8.1.3-1" "8.1.3-2" "8.1.4-1" {
   auto-version {
     github-release = "jellyfin/jellyfin-ffmpeg"
     version-pattern = "v(.*)"
@@ -74,4 +74,8 @@ sha256sums = {
   "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg_8.1.3-2_portable_linuxarm64-gpl.tar.xz": "6522585818059cc886363fb1dee86ac9b8579fec3b914337fb92974ef9eb9884",
   "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg_8.1.3-2_portable_linux64-gpl.tar.xz": "1df84d04c4322902dba81c290508cdf3d89524d210b9fe03154bea6c4e3bfbb6",
   "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg_8.1.3-2_portable_macarm64-gpl.tar.xz": "d898cc819e7c4e9219d6410ddbdaada0838f14bec6ff89e283639915394cb43f",
+  "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_linux64-gpl.tar.xz": "76c57d490b07fdcba9b36f1537350a7dae02fc3680a11563b113e8a3057f3d55",
+  "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_mac64-gpl.tar.xz": "e91cdda8946919856b37df984298dedd7ef5ee41ab1f763236179af131e23cb5",
+  "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_macarm64-gpl.tar.xz": "351dd6c83ddf1645faf00e837160ee8f63f64b34722baf593aa10c84c6471d7f",
+  "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_linuxarm64-gpl.tar.xz": "78a8a7b1f7fd26fa963f90961fba5aa8d58dc944c352ede54b0629808d02dfc8",
 }

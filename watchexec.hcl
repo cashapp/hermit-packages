@@ -24,7 +24,7 @@ version "1.20.4" "1.20.5" {
 version "1.20.6" "1.21.0" "1.21.1" "1.22.0" "1.22.2" "1.22.3" "1.23.0" "1.24.0"
         "1.24.1" "1.24.2" "1.25.0" "1.25.1" "2.0.0" "2.1.0" "2.1.1" "2.1.2" "2.2.0" "2.2.1"
         "2.3.0" "2.3.1" "2.3.2" "2.3.3" "2.4.1" "2.4.3" "2.5.0" "2.5.1" "2.6.1" "2.7.0" "2.7.1"
-        "2.7.2" "2.7.3" "2.7.4" "2.8.0" "2.9.1" {
+        "2.7.2" "2.7.3" "2.7.4" "2.8.0" "2.9.1" "2.10.0" {
   auto-version {
     github-release = "watchexec/watchexec"
   }
@@ -141,4 +141,7 @@ sha256sums = {
   "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz": "ce659e463db82ac6b21bf848c6c9009980f1d13547e66ad52739384d221b81c2",
   "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz": "5b1dd5a5b0c64712ef5116edf7d88fbbd1bb0ae9caf28f234f0fddfb5a62bf78",
   "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz": "59d1698b9393c1596638dafbb52f01ee18fc4ca7845040e449e2473363041b8e",
+  "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz": "a7d2603f52c09da6ab3acc915e5b4e6cb1da645cb09ef4d7c128025966888ed7",
+  "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-apple-darwin.tar.xz": "a84cc6d836958e231b79d62b3cfecb9d8d84661fb2fb00d718e2ee2513553cfa",
+  "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz": "3d58ded3387bbb4e3a2b2527f8bf77b07a2b49e63195048085ad7b59ba8010ee",
 }

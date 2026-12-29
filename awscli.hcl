@@ -69,7 +69,7 @@ version "2.0.40" "2.1.26" "2.2.4" "2.4.2" "2.4.4" "2.4.7" "2.5.8" "2.6.4" "2.7.3
         "2.37.3" "2.37.4" "2.37.5" "2.37.8" "2.37.9" "2.37.11" "2.37.12" "2.38.1" "2.38.3"
         "2.38.5" "2.39.0" "2.39.2" "2.39.3" "2.39.4" "2.39.6" "2.40.0" "2.40.2" "2.40.3"
         "2.40.4" "2.41.1" "2.42.1" "2.42.3" "2.42.4" "2.42.5" "2.42.7" "2.43.2" "2.43.3"
-        "2.43.5" "2.43.7" "2.44.0" "2.44.2" "2.44.5" "2.44.7" "2.44.8" {
+        "2.43.5" "2.43.7" "2.44.0" "2.44.2" "2.44.5" "2.44.7" "2.44.8" "2.44.9" {
   auto-version {
     git-tags = "https://github.com/aws/aws-cli.git"
   }
@@ -1525,4 +1525,7 @@ sha256sums = {
   "https://awscli.amazonaws.com/AWSCLIV2-2.44.8.pkg": "acd55a7f008deb7d7e76a8e2bb6ea59e699f6765fa4af69a042d8db30b9d27b0",
   "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.8.zip": "6310548fa94e90bfa2a789495d841076a5997ae484ede67dca89c7e649a8e348",
   "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.8.zip": "26bcf80dd4a42ea441b4d0e6a993bc517814e4aa2af56d9b943996148cbeae32",
+  "https://awscli.amazonaws.com/AWSCLIV2-2.44.9.pkg": "7992d60074aeddef9f8f7e6c3a497e2c3d24ff458dffa1fe54e031c115c2f5dc",
+  "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.9.zip": "f00874927d78921320ca282a988ded2e776d176d26ba8f433cd3b2937690652f",
+  "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.9.zip": "a3284927f97774184de34af867452165dcd6382fdfce8a01fb9759acfbad08b7",
 }

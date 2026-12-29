@@ -21,7 +21,7 @@ version "16.18.0" "16.19.0" "16.20.0" "16.20.1" "16.20.2" "16.20.3" "16.20.4"
         "17.19.1" "17.20.0" "17.21.0" "17.22.0" "17.23.0" "17.24.0" "17.24.1" "17.25.0"
         "17.25.1" "17.27.0" "17.28.0" "17.29.1" "17.30.0" "17.30.1" "17.31.0" "17.31.1"
         "17.31.2" "17.32.0" "17.33.0" "17.34.0" "17.35.0" "17.35.1" "17.35.2" "17.36.1"
-        "17.37.0" {
+        "17.37.0" "17.37.1" {
   auto-version {
     github-release = "thought-machine/please"
   }
@@ -379,4 +379,8 @@ sha256sums = {
   "https://github.com/thought-machine/please/releases/download/v17.37.0/please_17.37.0_darwin_amd64": "7e59d6456bca231af29690727b172ab7ad893f16a24c2d49282be99cc648cdbb",
   "https://github.com/thought-machine/please/releases/download/v17.37.0/please_17.37.0_darwin_arm64": "90aed1a7291a96d7aa5cc664a1a688a49c83413b32758b44e72400de1231c15b",
   "https://github.com/thought-machine/please/releases/download/v17.37.0/please_17.37.0_linux_arm64": "eb541240f960ef86bf10417c1b5e05cad186e62f89a4ab85f952e1663023a41f",
+  "https://github.com/thought-machine/please/releases/download/v17.37.1/please_17.37.1_linux_amd64": "36665be6f84b0bfd3a4098d2674e5facc340b69a99eddbe483006f9e53ce5393",
+  "https://github.com/thought-machine/please/releases/download/v17.37.1/please_17.37.1_darwin_amd64": "a312480a218a3a1fe6701d1cbc9451de9b392a868baab5c60894a20828aaf04e",
+  "https://github.com/thought-machine/please/releases/download/v17.37.1/please_17.37.1_darwin_arm64": "7384ddf58ddb81f13285ec1ee199c2ddc60ab812af1d50d3faacb41c194ff3cc",
+  "https://github.com/thought-machine/please/releases/download/v17.37.1/please_17.37.1_linux_arm64": "eb8f7df2f86dacf0dea395c98c8ba7ef8ae67f3e606d4b2a6712203a2d38cb7f",
 }
