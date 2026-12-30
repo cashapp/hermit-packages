@@ -2,7 +2,7 @@ description = "Real-time SQL traffic viewer that acts as a transparent proxy bet
 binaries = ["sql-tap", "sql-tapd"]
 test = "sql-tap --help"
 
-version "0.2.7" "0.2.9" "0.3.0" "0.3.2" "0.4.0" "0.5.0" {
+version "0.2.7" "0.2.9" "0.3.0" "0.3.2" "0.4.0" "0.5.0" "0.6.0" {
   auto-version {
     github-release = "mickamy/sql-tap"
   }
@@ -35,4 +35,8 @@ sha256sums = {
   "https://github.com/mickamy/sql-tap/releases/download/v0.5.0/sql-tap_0.5.0_linux_arm64.tar.gz": "57a57262a4d165fe77037a1cfc0e70305a74df3b8978de5d2046b13827f2dd2c",
   "https://github.com/mickamy/sql-tap/releases/download/v0.5.0/sql-tap_0.5.0_linux_amd64.tar.gz": "53d8d7cf4645d7eaa9530f80385daebf3206ae7b868274b452c3211fddd690bf",
   "https://github.com/mickamy/sql-tap/releases/download/v0.5.0/sql-tap_0.5.0_darwin_amd64.tar.gz": "b423500a925f468304fbb66cc44be6b11e0e53694e7717b6a46762ef6a7167d2",
+  "https://github.com/mickamy/sql-tap/releases/download/v0.6.0/sql-tap_0.6.0_linux_amd64.tar.gz": "478eeb8563f4953649f5e3e242bb3dea683e0dc049df132b130d9fd56df1acd5",
+  "https://github.com/mickamy/sql-tap/releases/download/v0.6.0/sql-tap_0.6.0_darwin_amd64.tar.gz": "cc71814885d4ed7ddd21a8128bec35a7a37c0d8815f05cfb334a545ae5b7a266",
+  "https://github.com/mickamy/sql-tap/releases/download/v0.6.0/sql-tap_0.6.0_darwin_arm64.tar.gz": "d007694c70bdfdb489a7da6d8ec5144607cfe87c549979261e6dafc2436f4963",
+  "https://github.com/mickamy/sql-tap/releases/download/v0.6.0/sql-tap_0.6.0_linux_arm64.tar.gz": "3ca5396794c9571329d3dd161e9f0f035c46cf5b30b5380632ca7a8f4fbb7f38",
 }

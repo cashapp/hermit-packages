@@ -12,7 +12,7 @@ platform "linux" {
 }
 
 version "0.7.0" "0.7.1" "0.7.2" "0.7.3" "0.7.4" "0.7.5" "0.7.6" "0.7.7" "0.7.8"
-        "0.15.0" "0.16.0" "0.17.0" "0.18.0" {
+        "0.15.0" "0.16.0" "0.17.0" "0.18.0" "0.18.2" {
   auto-version {
     github-release = "hardbyte/pgroles"
   }
@@ -71,4 +71,8 @@ sha256sums = {
   "https://github.com/hardbyte/pgroles/releases/download/v0.18.0/pgroles-v0.18.0-x86_64-apple-darwin.tar.gz": "83fd6d1fe57f5379ec8a11561a41a0ac07caab81939d803fedcf63958b6d1b90",
   "https://github.com/hardbyte/pgroles/releases/download/v0.18.0/pgroles-v0.18.0-x86_64-unknown-linux-musl.tar.gz": "50c67345b057dd14108db534593251d917680caa072ffe5fbe113ccfc74a5bfb",
   "https://github.com/hardbyte/pgroles/releases/download/v0.18.0/pgroles-v0.18.0-aarch64-unknown-linux-musl.tar.gz": "a35741d809ae7c9a6f4ac3dc7bc9fdf4c239c1ca1003614ffd26bcdc9a06a2c6",
+  "https://github.com/hardbyte/pgroles/releases/download/v0.18.2/pgroles-v0.18.2-aarch64-unknown-linux-musl.tar.gz": "a5e02521df73d647fdd6fce2433a9149fce1796a4efbdc922a68a9303a35883a",
+  "https://github.com/hardbyte/pgroles/releases/download/v0.18.2/pgroles-v0.18.2-x86_64-unknown-linux-musl.tar.gz": "b4dbb52e5c73b1086862ac916484c32eb949c81916cef1a6de8bfdd027869b66",
+  "https://github.com/hardbyte/pgroles/releases/download/v0.18.2/pgroles-v0.18.2-x86_64-apple-darwin.tar.gz": "681a7cd440cec23afd4b02441fde3087d3bbd824baf69f3ccf28fa6f4c9cf97b",
+  "https://github.com/hardbyte/pgroles/releases/download/v0.18.2/pgroles-v0.18.2-aarch64-apple-darwin.tar.gz": "2ba108c298688b4aa7f50e0a1ad70f110f940addc5ef8d07efb4767428dfa087",
 }

@@ -16,7 +16,7 @@ platform "linux" "arm64" {
 }
 
 version "0.9.68" "0.9.143" "0.9.144" "0.9.145" "0.9.146" "0.9.148" "0.9.149"
-        "0.9.150" "0.9.151" "0.9.152" "0.9.154" {
+        "0.9.150" "0.9.151" "0.9.152" "0.9.154" "0.9.155" {
   auto-version {
     github-release = "nextest-rs/nextest"
     version-pattern = "cargo-nextest-(.*)"
@@ -57,4 +57,7 @@ sha256sums = {
   "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-aarch64-unknown-linux-gnu.tar.gz": "991bd6d0abb41769429936b95e3ae3f925e61a6098cc205d73aca3b1bffabe80",
   "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-universal-apple-darwin.tar.gz": "0418664e66de28e13d9e2cf8c3e0db947b2f59c6d5133c593538aef4e23f4ca8",
   "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-unknown-linux-musl.tar.gz": "20e8811cceb5e48aadaec635b5f8429933d358ab701891f2eebb31a8e1c080a1",
+  "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-linux-musl.tar.gz": "1fa5aff4abf87311a070010485aed1d71758181e6d520b9077558b0b2474ea64",
+  "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-universal-apple-darwin.tar.gz": "af610191a52cf5a939385b49f5bdb2eea2800235a19ec71ea2a0e4e34fe0fec2",
+  "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-unknown-linux-gnu.tar.gz": "5465383920850ab756b0f60e7fabac597413be404d0dc06eb1019553d8f579e5",
 }

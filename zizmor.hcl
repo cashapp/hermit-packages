@@ -12,7 +12,7 @@ platform "darwin" {
 }
 
 version "1.26.1" "1.27.0" "1.28.0" "1.29.0" "1.30.0" "1.30.1" "1.31.1" "1.32.0"
-        "1.33.1" {
+        "1.33.1" "1.34.0" {
   auto-version {
     github-release = "zizmorcore/zizmor"
   }
@@ -55,4 +55,8 @@ sha256sums = {
   "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-apple-darwin.tar.gz": "68516d45723aac36e9c87c47d56e8418009fcb919c6ceb44514d85b9d0c1c011",
   "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-apple-darwin.tar.gz": "8b609d38243c6dd6ddd29bf93d02d886eb507383fe4735b1cde73e66e4de4f29",
   "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-unknown-linux-gnu.tar.gz": "aa487c792a7cbbe86e4f8dccd3b66de33b3b51813c090aaa0842d7ea08a3fc35",
+  "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-aarch64-unknown-linux-gnu.tar.gz": "c150b694fae62a0e7f543dfac0ddb3d2662a2016d3948e5fb7c15ac28212f75f",
+  "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-x86_64-apple-darwin.tar.gz": "ac98b6446bc3bf7d47f977414ffb2f4a61f870bfcd6dc264a859f96b958923e0",
+  "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-x86_64-unknown-linux-gnu.tar.gz": "00033f081cb32597a3b65c1eb127d463fa2ea3a568ff3f0c0a0b7eeb4c0fed50",
+  "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-aarch64-apple-darwin.tar.gz": "11900d0d5422481b8991367e94ae4951f351060948e3ba8cd5d7436c6bc8ae0d",
 }
