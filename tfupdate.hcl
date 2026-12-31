@@ -4,7 +4,7 @@ test = "tfupdate --version"
 source = "https://github.com/minamijoyo/tfupdate/releases/download/v${version}/tfupdate_${version}_${os}_${arch}.tar.gz"
 sha256-source = "https://github.com/minamijoyo/tfupdate/releases/download/v${version}/tfupdate_${version}_checksums.txt"
 
-version "0.9.2" "0.9.3" "0.9.4" "0.10.0" "0.10.1" "0.10.2" "0.10.3" {
+version "0.9.2" "0.9.3" "0.9.4" "0.10.0" "0.10.1" "0.10.2" "0.10.3" "0.11.0" {
   auto-version {
     github-release = "minamijoyo/tfupdate"
   }
@@ -39,4 +39,8 @@ sha256sums = {
   "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.3/tfupdate_0.10.3_darwin_arm64.tar.gz": "3fa0da51fd1e0da6df8834e923094682239f1ee4aa382b6ac2717078c7f8db28",
   "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.3/tfupdate_0.10.3_linux_amd64.tar.gz": "0165a5e9326f3c426766bfa6fba0f6630127b1fffa5e1a6a557b6457884f7396",
   "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.3/tfupdate_0.10.3_linux_arm64.tar.gz": "fc61718091b5bb9bbcdcaefae6b5633514755d68eb628bb874287f9c73c1b572",
+  "https://github.com/minamijoyo/tfupdate/releases/download/v0.11.0/tfupdate_0.11.0_darwin_amd64.tar.gz": "d26654d4317fdb876110b76c79232be3c95461af041599bee8d74d7cb735604d",
+  "https://github.com/minamijoyo/tfupdate/releases/download/v0.11.0/tfupdate_0.11.0_linux_arm64.tar.gz": "941d0bf08002c8218a74d53b42024af7a3e1d779457d26a5eb4fb2edb65ca28c",
+  "https://github.com/minamijoyo/tfupdate/releases/download/v0.11.0/tfupdate_0.11.0_darwin_arm64.tar.gz": "6a06195981e033e346bfb770431bb19c10991e6ec5e0dd0334c8411a0c9e85c4",
+  "https://github.com/minamijoyo/tfupdate/releases/download/v0.11.0/tfupdate_0.11.0_linux_amd64.tar.gz": "9422ea4085f856d2b114848ca69b13e790d5764a8e84a44ca5ef52f384d619b1",
 }

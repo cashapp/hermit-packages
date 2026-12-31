@@ -42,7 +42,7 @@ version "2.10.6" "2.11.0" "2.12.0" "2.12.1" "2.12.2" "2.13.0-beta.1" "2.13.0"
         "2.53.2" "2.53.3" "3.0.0" "3.0.2" "3.1.0" "3.2.1" "3.2.2" "3.2.3" "3.2.4" "3.2.5"
         "2.53.4" "3.3.0" "3.3.1" "3.3.2" "3.3.4" "3.3.6" "3.4.0" "3.5.0" "3.5.1" "3.5.2" "3.5.3"
         "3.5.4" "3.5.5" "3.6.0" "3.6.1" "3.6.2" "3.6.3" "3.6.4" "2.53.6" "3.7.0" "3.7.1"
-        "3.7.2" "3.7.3" "3.7.4" "2.53.7" "3.8.0" "3.8.1" "3.9.0" "3.9.1" "3.9.2" {
+        "3.7.2" "3.7.3" "3.7.4" "2.53.7" "3.8.0" "3.8.1" "3.9.0" "3.9.1" "3.9.2" "3.10.0" {
   auto-version {
     github-release = "vektra/mockery"
   }
@@ -596,4 +596,8 @@ sha256sums = {
   "https://github.com/vektra/mockery/releases/download/v3.9.2/mockery_3.9.2_darwin_arm64.tar.gz": "9891afe0b5917a07a8acf5970996a05e4968e51cefdfb36ae4eb464846bdac0b",
   "https://github.com/vektra/mockery/releases/download/v3.9.2/mockery_3.9.2_linux_arm64.tar.gz": "1f92dc5b0c9adef1c423298a3ead843faa92f507fc4244f4a95464a62e8fed1f",
   "https://github.com/vektra/mockery/releases/download/v3.9.2/mockery_3.9.2_linux_x86_64.tar.gz": "cdb339d5cc71edd1683f0c60a98d987b3cced062b5b8ea460951d978e68785ec",
+  "https://github.com/vektra/mockery/releases/download/v3.10.0/mockery_3.10.0_darwin_x86_64.tar.gz": "64fe0bb442dbe32c1c1d19ada567c848d8ffa0227ed9a3fb134298f39f486693",
+  "https://github.com/vektra/mockery/releases/download/v3.10.0/mockery_3.10.0_linux_arm64.tar.gz": "0b1685bb72e06ef12bce577171a54efe435da40648f16c27635e4a2bc1b56216",
+  "https://github.com/vektra/mockery/releases/download/v3.10.0/mockery_3.10.0_linux_x86_64.tar.gz": "20c27ce89348837cb5a3bf7306f71576355bc7bd3bdb3b56994b095298f4f2bb",
+  "https://github.com/vektra/mockery/releases/download/v3.10.0/mockery_3.10.0_darwin_arm64.tar.gz": "9f4ea31cf7fbeb760911767d9dde8ea23c123ce96803b07e589e4939e8376920",
 }

@@ -32,7 +32,7 @@ platform "windows" {
   }
 }
 
-version "4.11.1" "4.12.0" "4.12.2" "4.14.8" "4.15.1" "4.16.9" "4.17.0" {
+version "4.11.1" "4.12.0" "4.12.2" "4.14.8" "4.15.1" "4.16.9" "4.17.0" "4.18.0" {
   auto-version {
     github-release = "tofuutils/tenv"
   }
@@ -67,4 +67,8 @@ sha256sums = {
   "https://github.com/tofuutils/tenv/releases/download/v4.17.0/tenv_v4.17.0_Linux_x86_64.tar.gz": "f2a07648c5202fb791473bcaae7c8ebe9ca92bfe10719a2ff4eab426c017b800",
   "https://github.com/tofuutils/tenv/releases/download/v4.17.0/tenv_v4.17.0_Darwin_x86_64.tar.gz": "d35e3808830d826fdc1bcd326a4258a74b373340bf32ef1d0ee80dc1c81bffa3",
   "https://github.com/tofuutils/tenv/releases/download/v4.17.0/tenv_v4.17.0_Linux_arm64.tar.gz": "aa714d845c1559b5358ece5ddd3583c23a29f6faa3f125ea4188122a8cf5cba7",
+  "https://github.com/tofuutils/tenv/releases/download/v4.18.0/tenv_v4.18.0_Darwin_arm64.tar.gz": "1e412d7bb31360bcf213fc2ff814aeab3b7b81afb5aead4620d60e50621151e8",
+  "https://github.com/tofuutils/tenv/releases/download/v4.18.0/tenv_v4.18.0_Linux_arm64.tar.gz": "e582abbc11f49f6c4c78ccff3e1c97b2d20e10fd11a3bf672116a69bae9c07b8",
+  "https://github.com/tofuutils/tenv/releases/download/v4.18.0/tenv_v4.18.0_Linux_x86_64.tar.gz": "e7adc5df468d1074aed7da81151ef53ef595de91971fd6bb698014111e8df1a3",
+  "https://github.com/tofuutils/tenv/releases/download/v4.18.0/tenv_v4.18.0_Darwin_x86_64.tar.gz": "26499f80a6f64ce97ba2b5ee27b9fd9f0e2def0dcd3fba4a787908275f7c1423",
 }

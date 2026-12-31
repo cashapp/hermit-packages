@@ -35,7 +35,7 @@ version "3.156.0" "3.157.0" "3.157.1" "3.157.2" "3.158.0" "3.159.0" "3.159.1"
         "3.263.0" "3.264.0" "3.267.0" "3.268.0" "3.270.0" "3.271.0" "3.273.0" "3.274.0"
         "3.278.0" "3.279.1" "3.280.0" "3.281.0" "3.282.0" "3.284.0" "3.285.0" "3.286.0"
         "3.287.0" "3.288.0" "3.290.0" "3.291.0" "3.291.2" "3.292.0" "3.294.0" "3.296.0"
-        "3.298.0" "3.299.0" "3.300.0" "3.300.1" "3.301.0" {
+        "3.298.0" "3.299.0" "3.300.0" "3.300.1" "3.301.0" "3.301.1" {
   auto-version {
     github-release = "metalbear-co/mirrord"
   }
@@ -438,4 +438,7 @@ sha256sums = {
   "https://github.com/metalbear-co/mirrord/releases/download/3.301.0/mirrord_mac_universal.zip": "09dbeba6504d037d634c36ddff1079aca7eff4d4cdb178fb1161a4a4b16f7dbb",
   "https://github.com/metalbear-co/mirrord/releases/download/3.301.0/mirrord_linux_aarch64": "a09d5ceabb1bce89d12bf22b4be069e07d8b8b416e86de947048b6bd5d041205",
   "https://github.com/metalbear-co/mirrord/releases/download/3.301.0/mirrord_linux_x86_64": "c72a1855e2d6337d2f6287d0aa91a7eabebc6ac961a2a147a1b4cce3e8c7aa2a",
+  "https://github.com/metalbear-co/mirrord/releases/download/3.301.1/mirrord_linux_x86_64": "25d16c14ad438be102c1f5e1e94268c744f6368c3baf875fa562198fb3339c35",
+  "https://github.com/metalbear-co/mirrord/releases/download/3.301.1/mirrord_linux_aarch64": "cb1918879143dc0a154db006adca804d5d32040c0697a612138c610c856aadd5",
+  "https://github.com/metalbear-co/mirrord/releases/download/3.301.1/mirrord_mac_universal.zip": "9278c8bd365b6446605bc78d55aa8f191b2f7159d1f4d149cc89e3260ed7f985",
 }
