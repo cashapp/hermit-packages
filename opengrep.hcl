@@ -54,11 +54,15 @@ version "1.2.2" "1.3.0" "1.3.1" "1.4.0" "1.4.1" "1.4.2" "1.5.0" "1.6.0" "1.7.0" 
         "1.18.0" "1.19.0" "1.20.0" "1.21.0" "1.22.0" "1.23.0" "1.24.0" "1.25.0" "1.26.0"
         "1.27.0" "1.27.1" "1.28.0" "1.29.0" "1.30.0" "1.30.2" "1.31.0" "1.32.0" "1.33.0"
         "1.33.1" {
-  vars = { "linux_name": "manylinux" }
+  vars = {
+    "linux_name": "manylinux",
+  }
 }
 
-version "2.2.0" {
-  vars = { "linux_name": "linux" }
+version "2.2.0" "2.3.0" {
+  vars = {
+    "linux_name": "linux",
+  }
 
   auto-version {
     github-release = "opengrep/opengrep"
@@ -298,4 +302,8 @@ sha256sums = {
   "https://github.com/opengrep/opengrep/releases/download/v2.2.0/opengrep_linux_x86": "c5c4eaa125fb86348107e90faedee4fb8dfcd69b02eede3d035a7dd798e73a74",
   "https://github.com/opengrep/opengrep/releases/download/v2.2.0/opengrep_osx_arm64": "d7883ca87e3f6370cf3c86719ac478c688bbc91a6a959b52ed513b4e55f26618",
   "https://github.com/opengrep/opengrep/releases/download/v2.2.0/opengrep_osx_x86": "764387bef0eab6ce0ce211c4e7c515530a772c1bd08c28e6863963bbe77035fc",
+  "https://github.com/opengrep/opengrep/releases/download/v2.3.0/opengrep_linux_aarch64": "421c14870117f5d49d39ff9b0b1104a66b43ab377b7f6e314ad39271fd1d48cd",
+  "https://github.com/opengrep/opengrep/releases/download/v2.3.0/opengrep_osx_arm64": "c402e38a0c79ce4bc5c809a4fa32763a88177917e8fdb55a6f92da1603ffa8ce",
+  "https://github.com/opengrep/opengrep/releases/download/v2.3.0/opengrep_osx_x86": "335c2640a4467d5c19793385fdeb384a9637d012cfece3830d59d5173eb71e16",
+  "https://github.com/opengrep/opengrep/releases/download/v2.3.0/opengrep_linux_x86": "d4bbf1f13eb9d56aca7b4d61a1976fa81008bfe948745852c9d42f93053e9f07",
 }

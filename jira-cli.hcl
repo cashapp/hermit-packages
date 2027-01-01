@@ -29,7 +29,7 @@ on "unpack" {
   }
 }
 
-version "1.5.1" "1.5.2" "1.6.0" "1.7.0" {
+version "1.5.1" "1.5.2" "1.6.0" "1.7.0" "1.8.0" {
   auto-version {
     github-release = "ankitpokhrel/jira-cli"
   }
@@ -52,4 +52,8 @@ sha256sums = {
   "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.7.0/jira_1.7.0_linux_arm64.tar.gz": "80aa3cc02790892b29e1580a8e49eb49a6550815b362c5ef8c05aea1dee73a95",
   "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.7.0/jira_1.7.0_linux_x86_64.tar.gz": "b5e0ba4804f3f11f92c483d9a6ea9ebccec1c735cd2e12b0440cab9d7afd626a",
   "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.7.0/jira_1.7.0_macOS_arm64.tar.gz": "f9c75d1b242a4cbd78fc49c00c9854c3856f1bd421bdf196c567b3bb71ccf527",
+  "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_macOS_arm64.tar.gz": "248aa02c79ccb5ac858af6c8b6ecc4785b29e18fa165d9c62947e35ada3920e0",
+  "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_macOS_x86_64.tar.gz": "0c4b70211b2129fa3733c82160650c62786a52166adc032b917b5d54b8374ded",
+  "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_linux_arm64.tar.gz": "11e6a45a046c4c512848ac15b30342881af9ec380db2dd3a50b2d13a505d8927",
+  "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_linux_x86_64.tar.gz": "8de0106ad3c551316d17e07355170560e2dd467504021d0c98cc71e70c7cea27",
 }

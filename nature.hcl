@@ -10,7 +10,7 @@ version "0.5.0" "0.6.0" "0.7.0" "0.7.1" "0.7.2" "0.7.3" {
   }
 }
 
-version "2026.51" "2026.52" {
+version "2026.51" "2026.52" "2026.53" {
   source = "https://github.com/naxlang/nax/releases/download/weekly.${version}/nax-weekly.${version}-${os}-${arch}.tar.gz"
   env = {
     "NAX_ROOT": "${root}",
@@ -62,4 +62,8 @@ sha256sums = {
   "https://github.com/naxlang/nax/releases/download/weekly.2026.52/nax-weekly.2026.52-linux-arm64.tar.gz": "61bafc0d484b0613db4d8eaa9778ca87b961a20a18f1e696485240dde0fd3868",
   "https://github.com/naxlang/nax/releases/download/weekly.2026.52/nax-weekly.2026.52-darwin-arm64.tar.gz": "dda4f83d7552eda313a50ffafad2f36650f3be37d94ca2eeb91bc2e97eba4d83",
   "https://github.com/naxlang/nax/releases/download/weekly.2026.52/nax-weekly.2026.52-darwin-amd64.tar.gz": "5587cebe3c1a85132119340c8d85cadb431665e2cd9b55a762062469da222caa",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.53/nax-weekly.2026.53-darwin-amd64.tar.gz": "486326897f385fed3b590507687bcb73bc24ff59bc56245fee116ea492bf70ff",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.53/nax-weekly.2026.53-linux-arm64.tar.gz": "ff555a442eb5228be4e5c6e6eadc3cc2af2488228db74ce7711634862b814ee3",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.53/nax-weekly.2026.53-linux-amd64.tar.gz": "da7c2e381b2664a00d2405815812fed10c7bc175ea724b2f9e1d4483feaf2264",
+  "https://github.com/naxlang/nax/releases/download/weekly.2026.53/nax-weekly.2026.53-darwin-arm64.tar.gz": "6d196a5ca786ed0ecc987bd56b899d9abd6be01b05f3f9e04dad8867d7913c86",
 }

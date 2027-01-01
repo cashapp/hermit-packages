@@ -25,7 +25,7 @@ darwin {
 }
 
 version "0.22.2" "0.23.0" "0.23.1" "0.24.0" "0.24.1" "0.25.0" "0.25.3" "0.26.1"
-        "0.26.2" "0.26.3" {
+        "0.26.2" "0.26.3" "0.26.4" {
   auto-version {
     github-release = "ducaale/xh"
   }
@@ -72,4 +72,8 @@ sha256sums = {
   "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz": "cbbf53bd76007d57d95e4bed8ba7fb3b7fcec22af4bdfc1ff119cd5de351e74f",
   "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-apple-darwin.tar.gz": "b1c07e42238485bdcbed0982766f58b4daa631f0a33870100054ef5fbb4a3c4b",
   "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-aarch64-apple-darwin.tar.gz": "50d61bd755942752b054297a1612ec191654f137f8939673cda83c686cb5b0f2",
+  "https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-aarch64-apple-darwin.tar.gz": "1547ec794126a1a81f17eeb3210026a4f01c31c1605cd180b0c6964568869d68",
+  "https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-x86_64-unknown-linux-musl.tar.gz": "9c5a7e80b07585c74a4447f6729946c14cabcc23acdcf7106ca305e812b56bc9",
+  "https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-aarch64-unknown-linux-musl.tar.gz": "e6f00c36412c53e41d066a334751b62ff74a63801ca0afa451423d52e4e2dd01",
+  "https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-x86_64-apple-darwin.tar.gz": "633979708bda3379a0947c222effa39308bae0f0bb6815579c7b4ffdc5929531",
 }

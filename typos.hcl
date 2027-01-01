@@ -32,7 +32,7 @@ version "1.38.1" "1.39.0" "1.39.1" "1.39.2" "1.40.0" "1.40.1" "1.41.0" "1.42.0"
         "1.42.1" "1.42.2" "1.42.3" "1.43.0" "1.43.1" "1.43.2" "1.43.3" "1.43.4" "1.43.5"
         "1.44.0" "1.45.0" "1.45.1" "1.45.2" "1.46.0" "1.46.1" "1.46.2" "1.46.3" "1.47.0"
         "1.47.2" "1.48.0" "1.49.0" "1.49.1" "1.50.0" "1.50.1" "1.50.2" "1.50.3" "1.51.1"
-        "1.52.0" "1.52.2" "1.53.0" {
+        "1.52.0" "1.52.2" "1.53.0" "1.54.0" {
   auto-version {
     github-release = "crate-ci/typos"
   }
@@ -191,4 +191,8 @@ sha256sums = {
   "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz": "836dc050ba38f728ec8ed35ecb6d47d2959a8a6a9f22003c2dac0e08e605f7e6",
   "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz": "e9f7ad767336661a22b4977e929bdb8fef3d3d1ddb630e0cace651058e762681",
   "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-apple-darwin.tar.gz": "5324d78ad8e0ee0579e515fdfb473c5730b5c76ebbc3da99832f5c48bd08e3b2",
+  "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-aarch64-unknown-linux-musl.tar.gz": "a3a39e4f0c108e27ec38a984f9b0c7fab28f2beca5152b764c9df7e77b3c9242",
+  "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-aarch64-apple-darwin.tar.gz": "eecafd50439ba793156a847aaef03595e8b9f3484229a903f7f9052eb9151687",
+  "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-x86_64-apple-darwin.tar.gz": "519380682edb203636deb7636b17c1afc328544f213f4ca6e136ba4368df0616",
+  "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-x86_64-unknown-linux-musl.tar.gz": "12111285386a5aac0785547f4472f20d82194b95fe0db5bdf525eae20bb9c52b",
 }

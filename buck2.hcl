@@ -34,7 +34,7 @@ on "unpack" {
   }
 }
 
-version "2024-03-15" "2024-09-16" "2026-12-15" {
+version "2024-03-15" "2024-09-16" "2026-12-15" "2027-01-01" {
   auto-version {
     github-release = "facebook/buck2"
     ignore-invalid-versions = true
@@ -55,4 +55,8 @@ sha256sums = {
   "https://github.com/facebook/buck2/releases/download/2026-12-15/buck2-aarch64-unknown-linux-gnu.zst": "9be5b9c9b362a78907d9b5b9c824b43c9af3c3bead76e3851c2630b8e60b4d94",
   "https://github.com/facebook/buck2/releases/download/2026-12-15/buck2-x86_64-apple-darwin.zst": "7089413196aa1740221f11baee7ca3631ae7cd00aef340eb72ff94fb0a7c518b",
   "https://github.com/facebook/buck2/releases/download/2026-12-15/buck2-x86_64-unknown-linux-gnu.zst": "1b30ef9c93a93c8df3db43c24f80a4f92e1f2caa2bbb5a7476d940e4c9465370",
+  "https://github.com/facebook/buck2/releases/download/2027-01-01/buck2-x86_64-unknown-linux-gnu.zst": "88a4c3a3ac1e3960a75fdccb252a126f558f6a50db5ceb720d2c3e4445497e39",
+  "https://github.com/facebook/buck2/releases/download/2027-01-01/buck2-x86_64-apple-darwin.zst": "3e1b7614ac9ef5489b698c9fbdc2a6d484ac85abbe0478d366c7e757422506fc",
+  "https://github.com/facebook/buck2/releases/download/2027-01-01/buck2-aarch64-unknown-linux-gnu.zst": "39c4b3f0ac902dc74269845259c68a14b43fd4f2a1175ff8290df40ce08c541c",
+  "https://github.com/facebook/buck2/releases/download/2027-01-01/buck2-aarch64-apple-darwin.zst": "385c6a4466b96e8e9c93318c7697748205db62fd02ee2211ad705aa7e55009c6",
 }

@@ -26,7 +26,7 @@ version "0.7.16" "0.7.19" "0.7.23" "0.7.29" "0.8.0" {
   }
 }
 
-version "0.34.2" "0.34.3" "0.34.4" "0.35.1" "0.35.2" {
+version "0.34.2" "0.34.3" "0.34.4" "0.35.1" "0.35.2" "0.35.7" {
   source = "https://github.com/anzellai/sky/releases/download/v${version}/sky-${os}-${arch_}.tar.gz"
   vars = {
     "arch_": "${arch}",
@@ -90,4 +90,7 @@ sha256sums = {
   "https://github.com/anzellai/sky/releases/download/v0.35.2/sky-darwin-arm64.tar.gz": "9a781e680b504b3495d99a1f5ca25e17614cce011a9dd90de4f903193141db5d",
   "https://github.com/anzellai/sky/releases/download/v0.35.2/sky-linux-x64.tar.gz": "dda7b5f54ede1d9d6919017bec5bf3ba0dfcc6c0461734c3b9b71c08c3576583",
   "https://github.com/anzellai/sky/releases/download/v0.35.2/sky-linux-arm64.tar.gz": "3ab668cf23b78dfd25b28910e7c17a6dc10bf2c15f8fdb55319f4e808dfed1ff",
+  "https://github.com/anzellai/sky/releases/download/v0.35.7/sky-darwin-arm64.tar.gz": "260ee8e47ccf5b1207a73e8658d5ab505a461b8e3c003734be557b439a7edf2b",
+  "https://github.com/anzellai/sky/releases/download/v0.35.7/sky-linux-x64.tar.gz": "8e2e4f7437187d5c6fbe3daf015bbc7eb1365456011bf88f9c38c45c9d69ea52",
+  "https://github.com/anzellai/sky/releases/download/v0.35.7/sky-linux-arm64.tar.gz": "3a23331e46af1e0af7134c08582594eb056bd2b80276a242d5b5ee9a5e3457c8",
 }
