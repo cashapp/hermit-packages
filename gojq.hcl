@@ -14,7 +14,7 @@ darwin {
 
 version "0.12.5" "0.12.6" "0.12.7" "0.12.8" "0.12.9" "0.12.10" "0.12.11" "0.12.12"
         "0.12.13" "0.12.14" "0.12.15" "0.12.16" "0.12.17" "0.12.18" "0.12.19" "0.12.20"
-        "0.12.21" {
+        "0.12.21" "0.12.22" {
   auto-version {
     github-release = "itchyny/gojq"
   }
@@ -89,4 +89,8 @@ sha256sums = {
   "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_linux_amd64.tar.gz": "065ba52401a5fdc1f3e475ba392c55783c5752a4779c0a1e8359fc94a7b53e5f",
   "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_darwin_arm64.zip": "9b011774ce2593d8248a19047b54b5f400ba3eb36c6d0eab783594d3ce8f2a29",
   "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_linux_arm64.tar.gz": "5744531e1a09dfad12547c6a828d4e132753a45a97485b9ea61e1caa88743ba0",
+  "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_linux_amd64.tar.gz": "5975d84a24810d1f91d0a1dac7f636c481e711b2553117068cd68880d2e1dfb8",
+  "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_darwin_arm64.zip": "e4b5612b41bae25f4bca62bd7a5cb2d7faa85f57b2e0262715464e33c3e8f62e",
+  "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_linux_arm64.tar.gz": "e1e6224213a1e666862172ebfb0e64c3d14d411e6b0c50b138fcdf5056527254",
+  "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_darwin_amd64.zip": "24e805a5c93d3113a8c5818be18c0704b226420594454785b7e18af8d012a573",
 }

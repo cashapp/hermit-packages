@@ -26,7 +26,8 @@ platform "windows" {
   source = "https://github.com/gabrie30/ghorg/releases/download/v${version}/ghorg_${version}_Windows_${arch_}.tar.gz"
 }
 
-version "1.11.13" "1.11.14" "1.11.15" "1.11.16" "1.11.17" "1.11.18" "1.11.19" {
+version "1.11.13" "1.11.14" "1.11.15" "1.11.16" "1.11.17" "1.11.18" "1.11.19"
+        "1.11.22" {
   auto-version {
     github-release = "gabrie30/ghorg"
   }
@@ -61,4 +62,8 @@ sha256sums = {
   "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Darwin_x86_64.tar.gz": "0a3a41a61799300c480143924249b50c4bbb83c4db71f609557a52455334a033",
   "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Linux_arm64.tar.gz": "43acabb62e98d77864d0d56f2759d111625f6c886960b183c1d7464371e7fa04",
   "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Darwin_arm64.tar.gz": "35c330850da770a58c13ea5c279ebc2f02f65aa1594d3eadb4b54d42b1b3b7d3",
+  "https://github.com/gabrie30/ghorg/releases/download/v1.11.22/ghorg_1.11.22_Darwin_x86_64.tar.gz": "1b834fdbaf09e4cee458729bf3599a0ab5fa46716770dd1f4b18af2b5ab53b22",
+  "https://github.com/gabrie30/ghorg/releases/download/v1.11.22/ghorg_1.11.22_Linux_x86_64.tar.gz": "9408ef0192216f3f04defee1029aaf41dd6df9405d2fa93b56f6622171abc579",
+  "https://github.com/gabrie30/ghorg/releases/download/v1.11.22/ghorg_1.11.22_Darwin_arm64.tar.gz": "4348142bbeb3abf9acb45b367f207f1590e091118301dd7565c6adadcd3e14b5",
+  "https://github.com/gabrie30/ghorg/releases/download/v1.11.22/ghorg_1.11.22_Linux_arm64.tar.gz": "e3d9099a54475ff900d2d9682ff67c130e1bd6cbc9a60c5a223a03af0bf400ae",
 }

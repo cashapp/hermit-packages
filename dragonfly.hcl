@@ -23,7 +23,7 @@ version "1.3.0" "1.2.1" "1.4.0" "1.6.0" "1.6.1" "1.6.2" "1.7.1" "1.8.0" "1.9.0"
         "1.29.0" "1.30.0" "1.30.1" "1.30.2" "1.30.3" "1.31.0" "1.31.1" "1.31.2" "1.32.0"
         "1.33.0" "1.33.1" "1.34.0" "1.34.1" "1.34.2" "1.35.0" "1.35.1" "1.36.0" "1.37.0"
         "1.37.2" "1.38.0" "1.38.1" "1.39.0" "1.40.0" "1.40.1" "1.40.2" "2.0.0" "2.0.2" "2.1"
-        "2.2.0" "2.2.1" {
+        "2.2.0" "2.2.1" "2.2.3" {
   auto-version {
     github-release = "dragonflydb/dragonfly"
   }
@@ -216,4 +216,6 @@ sha256sums = {
   "https://github.com/dragonflydb/dragonfly/releases/download/v2.2.0/dragonfly-x86_64.tar.gz": "532f86e3a6b6ba87bad41a2600640f7b589d627200a074a26da6da558bec11d8",
   "https://github.com/dragonflydb/dragonfly/releases/download/v2.2.1/dragonfly-aarch64.tar.gz": "0cf7cb578a017235806ee7fd1e1ea35fce35c97817279cb720db378cb75451db",
   "https://github.com/dragonflydb/dragonfly/releases/download/v2.2.1/dragonfly-x86_64.tar.gz": "1a2aa305387a8797218a8824be7d3af9f77961479f41c1453bc16fbc5aa3c88b",
+  "https://github.com/dragonflydb/dragonfly/releases/download/v2.2.3/dragonfly-aarch64.tar.gz": "bb863256adc1fd58d7352925a1892bb0eb3a455e75ba37d73b3e1706609e82de",
+  "https://github.com/dragonflydb/dragonfly/releases/download/v2.2.3/dragonfly-x86_64.tar.gz": "de0663978b72c3766c3778282c75a6a6d52c4a15e639e8aac299f05f14464442",
 }
